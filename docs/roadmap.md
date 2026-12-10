@@ -2,7 +2,11 @@
 
 ## Fundação
 
-Inicializar Git e pnpm, configurar TypeScript estrito e as verificações locais, organizar diretórios e documentar arquitetura, produção e orçamento.
+Concluída. Git e pnpm inicializados, TypeScript estrito e verificações locais configurados, diretórios organizados e arquitetura, produção e orçamento documentados.
+
+## Etapa 3 — Identidade visual oficial
+
+Documentação e organização concluídas. O pato antropomórfico é a identidade compartilhada pelos três canais. O [manual de marca](../brand/guidelines.md), a [paleta](../brand/colors/palette.json), as [diretrizes tipográficas](../brand/typography/guidelines.md) e o [manifesto](../brand/manifest.json) estão definidos. As fontes oficiais foram incluídas com suas licenças e conferidas nos três idiomas. As 16 imagens fornecidas foram verificadas. A ficha geral em WebP segue pendente e a prancha de cenas está disponível em seu caminho original.
 
 ## Etapas propostas
 

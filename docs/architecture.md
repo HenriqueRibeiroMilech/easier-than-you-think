@@ -6,7 +6,7 @@ O projeto usa um único pacote Node.js com pnpm e TypeScript estrito. O ambiente
 
 | Caminho                               | Responsabilidade                                                                            |
 | ------------------------------------- | ------------------------------------------------------------------------------------------- |
-| `brand/`                              | Diretrizes e futuras definições de personagem, cores, tipografia e referências              |
+| `brand/`                              | Identidade oficial do pato, cores, tipografia, logos, banners e referências                 |
 | `assets/`                             | Personagens, fundos, objetos, músicas e efeitos sonoros reutilizados em mais de um episódio |
 | `episodes/`                           | Pesquisa, storyboard e dados de produção por episódio e idioma                              |
 | `src/components/` e `src/animations/` | Elementos visuais e movimentos reutilizáveis                                                |
@@ -17,6 +17,8 @@ O projeto usa um único pacote Node.js com pnpm e TypeScript estrito. O ambiente
 | `scripts/` e `output/`                | Operação local e resultados das renderizações                                               |
 
 O motor de edição receberá o storyboard validado, os dados do idioma e os assets locais. Uma cena poderá usar componentes reutilizáveis ou código específico. Identificadores estáveis permitirão revisar, renderizar ou substituir uma cena sem regenerar os insumos das demais. Para corrigir duração em um idioma, ajuste sua sincronização e remonte a composição correspondente.
+
+O [manifesto da marca](../brand/manifest.json) reúne os arquivos oficiais para uso futuro pelo motor e pelas skills. Resolva os caminhos a partir da pasta do manifesto, `brand/`. As variações de logo e banner usam as chaves `pt-BR`, `en-US` e `es`.
 
 ## Estrutura de um episódio
 

@@ -2,8 +2,8 @@
 
 ## Escopo desta etapa
 
-- Limite o trabalho à estrutura, documentação e ferramentas locais de desenvolvimento. Aguarde autorização antes de iniciar outra etapa.
-- Deixe para etapas posteriores a instalação do Remotion, a implementação do motor de edição e do personagem, a criação de imagens ou vídeos, as integrações externas e a implementação das skills. Nesta etapa, abstenha-se de instalar MCPs ou plugins, fazer chamadas pagas, criar aplicações web e repositórios remotos ou executar push.
+- Limite a Etapa 3 à identidade visual. Inspecione e preserve os materiais aprovados, formalize o pato antropomórfico como personagem oficial dos três canais e documente o manual, a paleta, a tipografia e o manifesto. Obtenha fontes gratuitas de origem oficial com suas licenças. Aguarde autorização antes de iniciar outra etapa.
+- Deixe para etapas posteriores a instalação do Remotion, o motor de edição, a implementação do personagem em SVG, as animações, a criação de imagens ou vídeos, as integrações externas e a implementação das skills. Nesta etapa, abstenha-se de instalar MCPs ou plugins, fazer chamadas pagas, criar aplicações web e repositórios remotos ou executar push.
 - Confira o estado do repositório e leia arquivos existentes antes de alterá-los. Preserve mudanças do usuário. Use `.gitkeep` somente em diretórios vazios cuja estrutura precise ser versionada.
 
 ## Arquitetura

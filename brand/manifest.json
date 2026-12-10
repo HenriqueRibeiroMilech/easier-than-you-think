@@ -1,0 +1,54 @@
+{
+  "languages": ["pt-BR", "en-US", "es"],
+  "character": {
+    "neutral": "character/character-neutral.png",
+    "turnaround": "character/character-turnaround.png",
+    "expressions": "character/character-expressions.png",
+    "poses": "character/character-poses.png",
+    "costumes": "character/character-costumes.png",
+    "parts": "character/character-parts.png",
+    "mouths": "character/character-mouths.png"
+  },
+  "colors": {
+    "palette": "colors/palette.json"
+  },
+  "typography": {
+    "guidelines": "typography/guidelines.md",
+    "families": {
+      "bangers": {
+        "regular": "typography/bangers/Bangers-Regular.ttf",
+        "license": "typography/bangers/OFL.txt"
+      },
+      "inter": {
+        "variable": "typography/inter/Inter[opsz,wght].ttf",
+        "variableItalic": "typography/inter/Inter-Italic[opsz,wght].ttf",
+        "license": "typography/inter/OFL.txt"
+      },
+      "kalam": {
+        "light": "typography/kalam/Kalam-Light.ttf",
+        "regular": "typography/kalam/Kalam-Regular.ttf",
+        "bold": "typography/kalam/Kalam-Bold.ttf",
+        "license": "typography/kalam/OFL.txt"
+      }
+    }
+  },
+  "logos": {
+    "icon": "logos/logo-icon.png",
+    "localized": {
+      "pt-BR": "logos/logo-pt.png",
+      "en-US": "logos/logo-en.png",
+      "es": "logos/logo-es.png"
+    }
+  },
+  "banners": {
+    "localized": {
+      "pt-BR": "banners/banner-pt.png",
+      "en-US": "banners/banner-en.png",
+      "es": "banners/banner-es.png"
+    }
+  },
+  "visualReferences": {
+    "characterScenes": "character/character-scenes.png",
+    "thumbnailStyle": "references/thumbnail-style.png"
+  }
+}

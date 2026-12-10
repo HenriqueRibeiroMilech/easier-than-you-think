@@ -10,7 +10,7 @@ Sistema semiautomatizado para produzir vídeos educativos, dinâmicos e bem-humo
 
 A meta é produzir dois temas originais por semana, cada um adaptado aos três idiomas. Cada vídeo longo terá cerca de 6 a 10 minutos e dará origem a três cortes verticais. Em quatro semanas, isso equivale a 24 vídeos longos e 72 cortes.
 
-A identidade visual combina um personagem original de traços desenhados à mão, expressões exageradas e humor sarcástico com uma paleta predominantemente preta e branca e detalhes amarelos.
+O personagem oficial dos três canais é um pato antropomórfico, ainda sem nome próprio, com corpo branco, bico e pés amarelos e contornos escuros marcantes. O traço 2D desenhado à mão, as expressões exageradas e o humor sarcástico dão unidade às três versões.
 
 ## Ambiente
 
@@ -50,4 +50,5 @@ Use `pnpm format` para aplicar a formatação. A fundação funciona sem configu
 - [Fluxo de produção](docs/production-workflow.md)
 - [Orçamento](docs/budget.md)
 - [Diretrizes de marca](brand/guidelines.md)
+- [Manifesto dos materiais oficiais](brand/manifest.json)
 - [Regras operacionais](AGENTS.md)
