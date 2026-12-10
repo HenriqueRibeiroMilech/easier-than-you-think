@@ -1,0 +1,53 @@
+# Easier Than You Think
+
+Sistema semiautomatizado para produzir vídeos educativos, dinâmicos e bem-humorados sobre tecnologia, inteligência artificial, psicologia, comportamento, finanças, produtividade e curiosidades.
+
+| Idioma  | Canal                        |
+| ------- | ---------------------------- |
+| `pt-BR` | Mais Fácil do Que Você Pensa |
+| `en-US` | Easier Than You Think        |
+| `es`    | Más Fácil de lo Que Crees    |
+
+A meta é produzir dois temas originais por semana, cada um adaptado aos três idiomas. Cada vídeo longo terá cerca de 6 a 10 minutos e dará origem a três cortes verticais. Em quatro semanas, isso equivale a 24 vídeos longos e 72 cortes.
+
+A identidade visual combina um personagem original de traços desenhados à mão, expressões exageradas e humor sarcástico com uma paleta predominantemente preta e branca e detalhes amarelos.
+
+## Ambiente
+
+O ambiente principal é Windows com PowerShell e VS Code. Os comandos de desenvolvimento também se aplicam ao macOS.
+
+- Node.js 26 LTS e pnpm 12.28.0.
+- Git para versionamento e FFmpeg no PATH quando começar a produção audiovisual.
+- TypeScript em modo estrito, ESLint e Prettier para as verificações locais.
+
+Se precisar instalar a versão de pnpm usada pelo projeto, execute `npm install -g pnpm@12.28.0`. No diretório do projeto, execute os comandos abaixo.
+
+```sh
+pnpm install --frozen-lockfile
+pnpm lint
+pnpm format:check
+pnpm typecheck
+```
+
+Use `pnpm format` para aplicar a formatação. A fundação funciona sem configurar credenciais. O arquivo `.env.example` reserva os nomes das variáveis para as futuras integrações.
+
+## Organização
+
+| Diretório         | Responsabilidade                                                        |
+| ----------------- | ----------------------------------------------------------------------- |
+| `brand/`          | Identidade visual e referências                                         |
+| `assets/`         | Materiais reutilizáveis entre episódios                                 |
+| `src/`            | Componentes, animações, cenas, composições, modelos e schemas           |
+| `episodes/`       | Pesquisa, storyboard e materiais de cada idioma, agrupados por episódio |
+| `integrations/`   | Futuras conexões com Higgsfield e ElevenLabs                            |
+| `scripts/`        | Comandos locais de produção e manutenção                                |
+| `output/`         | Renderizações e exportações locais                                      |
+| `.agents/skills/` | Espaço reservado às skills de produção                                  |
+| `docs/`           | Decisões técnicas e procedimentos                                       |
+
+- [Arquitetura](docs/architecture.md)
+- [Roadmap e responsabilidades das skills](docs/roadmap.md)
+- [Fluxo de produção](docs/production-workflow.md)
+- [Orçamento](docs/budget.md)
+- [Diretrizes de marca](brand/guidelines.md)
+- [Regras operacionais](AGENTS.md)

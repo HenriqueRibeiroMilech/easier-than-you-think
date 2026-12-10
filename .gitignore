@@ -1,0 +1,38 @@
+# Dependências e artefatos locais
+node_modules/
+.pnpm-store/
+dist/
+coverage/
+*.tsbuildinfo
+*.log
+
+# Credenciais
+.env
+.env.*
+!.env.example
+
+# Renderizações e mídia pesada
+/output/*
+!/output/.gitkeep
+/.local-media/
+*.mp3
+*.wav
+*.flac
+*.aac
+*.m4a
+*.ogg
+*.opus
+*.aif
+*.aiff
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
+*.mpeg
+*.mpg
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db

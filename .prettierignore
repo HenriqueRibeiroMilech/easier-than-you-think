@@ -1,0 +1,5 @@
+.local-media/
+coverage/
+dist/
+output/
+pnpm-lock.yaml
