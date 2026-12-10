@@ -75,10 +75,10 @@ Os materiais abaixo foram fornecidos para esta etapa. Todos os 16 arquivos foram
 | [`banner-pt.png`](banners/banner-pt.png)                           | 1672 × 941     | Banner em português         |
 | [`banner-en.png`](banners/banner-en.png)                           | 1671 × 941     | Banner em inglês            |
 | [`banner-es.png`](banners/banner-es.png)                           | 1672 × 941     | Banner em espanhol          |
-| [`character-scenes.png`](character/character-scenes.png)           | 1446 × 1088    | Exemplos de direção de arte |
+| [`character-scenes.png`](references/character-scenes.png)          | 1446 × 1088    | Exemplos de direção de arte |
 | [`thumbnail-style.png`](references/thumbnail-style.png)            | 1448 × 1086    | Exemplos de thumbnails      |
 
-A ficha `character/character-sheet.webp` ainda está pendente. A prancha de cenas permanece em `character/character-scenes.png`. O caminho previsto `references/character-scenes.png` está ausente.
+A ficha `character/character-sheet.webp` ainda está pendente.
 
 ## Requisitos para futuras animações SVG
 

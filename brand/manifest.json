@@ -48,7 +48,7 @@
     }
   },
   "visualReferences": {
-    "characterScenes": "character/character-scenes.png",
+    "characterScenes": "references/character-scenes.png",
     "thumbnailStyle": "references/thumbnail-style.png"
   }
 }
