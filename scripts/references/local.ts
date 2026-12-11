@@ -125,7 +125,9 @@ export async function removeCacheDirectory(
   if (
     relative(await realpath(parent), parent) ||
     dirname(path) !== parent ||
-    !/^(?:[a-f0-9]{16}|\.prepare-[a-zA-Z0-9]+)$/.test(basename(path))
+    !/^(?:[a-f0-9]{16}|\.(?:prepare|transcribe)-[a-zA-Z0-9]+)$/.test(
+      basename(path),
+    )
   ) {
     throw new Error(`Diretório de cache inválido: ${repoPath(path)}.`);
   }
@@ -141,9 +143,13 @@ export function videoInput(path: string): string[] | null {
 }
 
 export async function run(
-  executable: 'ffmpeg' | 'ffprobe',
+  executable: string,
   args: string[],
-  options: { cwd?: string; onLine?: (line: string) => void } = {},
+  options: {
+    cwd?: string;
+    onLine?: (line: string) => void;
+    onErrorLine?: (line: string) => void;
+  } = {},
 ): Promise<string> {
   const child = spawn(executable, args, {
     cwd: options.cwd,
@@ -151,9 +157,18 @@ export async function run(
     windowsHide: true,
   });
   let stderr = '';
-  child.stderr.setEncoding('utf8').on('data', (text) => {
-    stderr = (stderr + text).slice(-8000);
-  });
+  const readError = async () => {
+    let pending = '';
+    for await (const chunk of child.stderr.setEncoding('utf8')) {
+      stderr = (stderr + chunk).slice(-8000);
+      if (options.onErrorLine) {
+        const lines = (pending + chunk).split(/\r\n|\r|\n/);
+        pending = lines.pop() ?? '';
+        for (const line of lines) options.onErrorLine(line);
+      }
+    }
+    if (pending) options.onErrorLine?.(pending);
+  };
   const exit = new Promise<void>((resolve, reject) => {
     child.once('error', (error) => {
       reject(
@@ -188,6 +203,6 @@ export async function run(
     if (options.onLine && pending) options.onLine(pending.trimEnd());
     return options.onLine ? '' : pending;
   };
-  const [, stdout] = await Promise.all([exit, read()]);
+  const [, stdout] = await Promise.all([exit, read(), readError()]);
   return stdout;
 }

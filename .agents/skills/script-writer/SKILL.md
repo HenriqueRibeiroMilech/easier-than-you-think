@@ -21,6 +21,8 @@ Use o [manual audiovisual](../../../brand/audiovisual-guidelines.md#estilo-narra
 2. Abra com a pergunta ou consequência mais interessante. Construa a resposta com exemplos, analogias e viradas que esclareçam a ideia. Use o sarcasmo do pato para questionar ou reagir e mantenha os fatos distinguíveis das piadas.
 3. Leia o texto em voz alta quando possível. Estime a duração com pausas e momentos visuais, visando cerca de 6 a 10 minutos. Termine entregando o que o gancho prometeu.
 
+Quando o argumento depender de uma objeção inicial, teste a [retomada depois da explicação](../../../references/techniques/storytelling.md#story-answer-returning-objection) no roteiro próprio.
+
 ## Saída e critérios de qualidade
 
 Entregue o roteiro na pasta do idioma e mantenha a pesquisa compartilhada. Sinalize momentos que dependem de um visual, ressalvas factuais e a duração estimada. A fala deve soar natural e manter o encadeamento da explicação.

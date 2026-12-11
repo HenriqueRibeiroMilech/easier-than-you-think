@@ -3,7 +3,7 @@
 ## Escopo desta etapa
 
 - Limite a Etapa 4 às skills de produção, à biblioteca de referências e à documentação da identidade audiovisual, incluindo o planejamento do backlog. Preserve os materiais aprovados e use o [manual da marca](brand/guidelines.md) como autoridade visual e o [manual audiovisual](brand/audiovisual-guidelines.md) como autoridade de roteiro, atuação, montagem, voz e som.
-- Aguarde autorização para implementar ferramentas de análise audiovisual ou avançar à próxima etapa. Nesta etapa, ficam fora do escopo a instalação de Remotion, React, Zod, plugins e MCPs externos, o motor de edição, o personagem SVG, as integrações com Higgsfield e ElevenLabs, as chamadas pagas e o download de vídeos de terceiros. Commit e push dependem de solicitação explícita.
+- Use as [ferramentas locais de referências](references/README.md#preparação-local) para preparar, transcrever e comparar evidências audiovisuais. Aguarde autorização para avançar à Etapa 5. Nesta etapa, ficam fora do escopo a instalação de Remotion, React, Zod, plugins e MCPs externos, o motor de edição, o personagem SVG, as integrações com Higgsfield e ElevenLabs, as chamadas pagas e o download de vídeos de terceiros. Commit e push dependem de solicitação explícita.
 - Confira o estado do repositório e leia arquivos existentes antes de alterá-los. Preserve mudanças do usuário. Use `.gitkeep` somente em diretórios vazios cuja estrutura precise ser versionada.
 
 ## Seleção de skills

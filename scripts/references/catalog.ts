@@ -25,6 +25,7 @@ interface ProbeStream {
   channel_layout?: string;
   sample_rate?: string;
   bit_rate?: string;
+  start_time?: string;
   tags?: { language?: string };
   disposition?: { attached_pic?: number; default?: number };
 }
@@ -74,7 +75,10 @@ export interface LocalVideo {
   record: CatalogVideo;
 }
 
-export type Transcript = { path: string; format: 'txt' | 'srt' | 'vtt' };
+export type Transcript = {
+  path: string;
+  format: 'txt' | 'srt' | 'vtt' | 'json';
+};
 
 const catalogPath = join(library, 'catalog.json');
 const idPattern = /^ref-(\d{3,})$/;
@@ -246,16 +250,18 @@ function videoRate(video: ProbeStream): {
   return { fps: null, frameRate: null };
 }
 
-export async function probe(
-  video: LocalVideo,
-): Promise<{ durationSeconds: number | null; media: MediaMetadata }> {
+export async function probe(video: LocalVideo): Promise<{
+  durationSeconds: number | null;
+  videoStartSeconds: number | null;
+  media: MediaMetadata;
+}> {
   if (!(await localStat(video.path))?.isFile())
     throw new Error('Arquivo de vídeo indisponível.');
   const raw = await run('ffprobe', [
     '-v',
     'error',
     '-show_entries',
-    'format=duration,format_name:stream=index,codec_type,codec_name,width,height,avg_frame_rate,r_frame_rate,channels,channel_layout,sample_rate,bit_rate:stream_tags=language:stream_disposition=attached_pic,default',
+    'format=duration,format_name:stream=index,codec_type,codec_name,width,height,avg_frame_rate,r_frame_rate,channels,channel_layout,sample_rate,bit_rate,start_time:stream_tags=language:stream_disposition=attached_pic,default',
     '-of',
     'json',
     ...video.input,
@@ -272,6 +278,10 @@ export async function probe(
   if (!stream) throw new Error('O arquivo não contém uma faixa de vídeo.');
   return {
     durationSeconds: safeNumber(result.format?.duration),
+    videoStartSeconds:
+      stream.start_time && Number.isFinite(Number(stream.start_time))
+        ? Number(stream.start_time)
+        : null,
     media: {
       container: result.format?.format_name ?? null,
       video: {

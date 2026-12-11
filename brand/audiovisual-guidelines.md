@@ -42,6 +42,8 @@ Use o corte direto para mudanças claras de plano, ação ou ideia. Preserve uma
 
 ## Humor verbal e visual
 
+Quando uma expressão tiver sentido figurado reconhecível, o objeto em cena pode levá-la ao pé da letra e acrescentar uma consequência. Preserve a leitura no idioma de cada versão e concentre o exagero na situação ou no objeto. [Sentido figurado com consequência material](../references/techniques/humor.md#humor-literalized-phrase)
+
 - **Verbal.** Escreva frases naturais e curtas. Deixe o sarcasmo recair sobre a situação, uma promessa exagerada ou a reação do próprio pato. Distinga dados de exageros e adapte o registro e os jogos de palavras ao idioma.
 - **Visual.** Trabalhe com mudança de escala, contraste entre desenho e objeto realista, alteração de olhar ou uma anotação que dá novo sentido ao quadro. O humor pode ser discreto. Faça a imagem devolver o foco à explicação depois da piada.
 
@@ -50,6 +52,8 @@ O humor falado segue a personalidade oficial e precisa de leitura em voz alta no
 ## Timing cômico
 
 Dê tempo para perceber a situação antes de mudar a expectativa. A segunda informação pode entrar num espaço já reservado, depois de um olhar, ou surgir num corte que deixa o resultado claro. Reserve a reação para quando ela puder ser lida e retome a ideia na sequência. Teste a mesma cena com e sem uma pausa curta ou um efeito. Julgue o ponto de entrada com voz, imagem e som sincronizados na versão do idioma. [Revelação tardia](../references/techniques/humor.md#humor-delayed-second-reveal) · [Escuta comparativa de pausas](../references/techniques/sound-design.md#sound-audition-reaction-gap)
+
+Se a fala prepara a graça, permita que o objeto continue legível enquanto ela avança. Marque o primeiro quadro em que se entende a revelação e a palavra ou gesto que completa a piada. Ajuste a reação do pato depois de ver e ouvir a versão localizada. [Comparação da amostra](../references/techniques/editing.md#classificação-e-consulta)
 
 ## Expressividade do pato
 
@@ -124,4 +128,4 @@ Classifique problemas como críticos quando impedem uso ou publicação, importa
 
 ## Evidência e aplicação
 
-As 15 análises disponíveis foram incorporadas à biblioteca. A cobertura parcial documenta principalmente quadros, enquadramentos, mudanças internas, algumas transições e medições selecionadas de nível de áudio. As referências não confirmam a formulação falada, a mixagem ou o efeito real sobre retenção. Use as observações para escolher o que testar. Valide no material próprio as decisões que dependem de escuta, movimento contínuo, legibilidade ou audiência. [Comparação entre canais](../references/techniques/editing.md#comparação-da-amostra) · [Catálogo das análises](../references/catalog.json)
+As 15 análises disponíveis foram incorporadas à biblioteca. Quadros, transcrição temporizada e medições da mixagem permitem localizar mudanças e comparar a ordem da fala com a ordem das imagens. A revisão humana ajuda a confirmar palavras, interpretações da voz e timing fino. Use essas observações para escolher o que testar e valide em material próprio as decisões que dependem de escuta, movimento contínuo, legibilidade ou audiência. [Comparação entre canais](../references/techniques/editing.md#comparação-da-amostra) · [Revisão de referências](../docs/reference-transcription.md#revisão-humana) · [Catálogo das análises](../references/catalog.json)

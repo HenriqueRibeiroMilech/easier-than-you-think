@@ -21,6 +21,8 @@ Use o [manual audiovisual](../../../brand/audiovisual-guidelines.md#ritmo-de-edi
 2. Alterne planos simples com composições elaboradas. Reserve tempo para ler textos e gráficos e para absorver informações densas.
 3. Use a locução para orientar entradas de texto, movimentos e pausas. Deixe a reação ou o efeito ocupar espaço quando carregar a informação ou a piada.
 
+Em uma revelação, registre o ponto em que a informação fica legível e a frase ou ação que completa o momento. Compare os dois na prévia. Use a fala transcrita de referências para localizar possibilidades e a voz própria para validar o encaixe. [Timing cômico](../../../brand/audiovisual-guidelines.md#timing-cômico)
+
 ## Saída e critérios de qualidade
 
 Entregue decisões por cena ou trecho, com a intenção de cada mudança de plano, os pontos de sincronização e o tempo de leitura previsto. Confira a continuidade do olhar e da ação, a variação de ritmo e a hierarquia da informação.

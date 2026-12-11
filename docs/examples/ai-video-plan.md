@@ -104,17 +104,17 @@ Para a primeira prévia, variações das poses oficiais, máscaras simples e tra
 
 ### `ai-paper-payoff` · `00:46`–`00:54` · O diagnóstico saiu
 
-> Uma resposta pode soar certa e estar errada. O papel tá aqui. Já o diagnóstico saiu pra almoçar.
+> Sem papel? A frase encaixa. A pilha discorda. Caso arquivado.
 
 - **Objetivo narrativo.** Responder ao gancho mostrando a diferença entre uma continuação plausível e um fato observado.
 - **Composição visual.** A moldura do monitor mantém `Está sem papel.` num canto. O papel já visto domina o outro lado. Quando chega a piada, o pato empurra a resposta para fora do quadro como uma ficha, deixando a bandeja e seu rosto.
 - **Expressão e pose do pato.** Pálpebras baixas, uma sobrancelha levantada e postura quase imóvel. Uma asa repousa sobre a borda da bandeja.
-- **Movimentos do personagem.** Olhar rápido para a folha, meio tempo de repouso e empurrão curto só depois de «diagnóstico». Retorno ao olhar frontal.
+- **Movimentos do personagem.** Olha para a pilha em «a pilha discorda», volta o olhar para a câmera e empurra a ficha em «caso arquivado». A pilha continua legível durante a fala.
 - **Movimentos de câmera.** Plano médio curto. Se a bandeja e a sobrancelha não lerem juntas, corte para a bandeja antes da última frase e volte ao rosto no fim.
 - **Textos na tela.** `Está sem papel.` com `Simulação`. `Plausível ≠ verificado` entra apenas depois da piada, com leitura curta.
 - **Efeitos sonoros.** Som de papel no gesto e ambiência baixa. Teste se o gesto e a fala funcionam melhor deixando o papel em silêncio.
 - **Transição.** Ao sair do quadro, a ficha deixa o foco na moldura da tela. O pato se vira para ela na próxima cena.
-- **Técnica audiovisual.** Retorno ao mesmo objeto com uma leitura nova e anotação que muda o sentido. [Retorno ao modelo](../../references/techniques/storytelling.md#story-revisit-state) · [Anotação](../../references/techniques/humor.md#humor-annotation-reframes-meaning)
+- **Técnica audiovisual.** Retomada do diagnóstico inicial com uma resposta material. A cartela final explicita a diferença entre plausibilidade e verificação depois da piada. [Retomada de uma objeção](../../references/techniques/storytelling.md#story-answer-returning-objection) · [Anotação](../../references/techniques/humor.md#humor-annotation-reframes-meaning)
 - **Assets necessários.** Reaproveitar impressora e foto ou desenho do papel, monitor, ficha e sobrancelha da abertura.
 - **Tecnologia recomendada.** React para retomar as camadas, SVG para ficha e anotação e Remotion para movimento e timing.
 - **Geração externa.** Dispensável. O retorno recompõe os materiais da primeira cena.
@@ -150,6 +150,8 @@ Para a primeira prévia, variações das poses oficiais, máscaras simples e tra
 | `00:46`–`01:00` | A bandeja fecha a pergunta inicial. A abertura seguinte promete mostrar o que o treino permite fazer com uma pergunta nova. | Se a piada competir com o fechamento, dê prioridade à comparação entre frase e bandeja.                     |
 
 As hipóteses sobre curiosidade e permanência devem ser revistas em prévia e, se houver publicação, com dados de audiência. Use as técnicas de orientação e entrega intermediária de acordo com o tema. [Retenção](../../references/techniques/retention.md)
+
+Na prévia de `00:46`–`00:54`, compare a fala contínua com uma breve pausa depois de «a frase encaixa», mantendo o mesmo enquadramento. Confira se a pessoa consegue dizer o que verificou a resposta antes de avaliar a graça do gesto. Teste o som da ficha em uma comparação separada. [Revelação tardia](../../references/techniques/humor.md#humor-delayed-second-reveal) · [Escuta comparativa](../../references/techniques/sound-design.md#verificação-do-piloto)
 
 ## Conceito de thumbnail
 

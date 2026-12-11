@@ -1,6 +1,6 @@
 # Design de som
 
-As análises registram medição de nível de sinal em trechos selecionados e quadros que permitem localizar mudanças de ação. Faltam escuta sincronizada e transcrições. Portanto, o desenho da mixagem, a trilha, os efeitos e o timing em relação à voz permanecem indeterminados. As três entradas abaixo são propostas para escuta e revisão do piloto. [Critérios de evidência e prioridades](editing.md#classificação-e-consulta)
+As timelines sincronizadas permitem aproximar medidas da mixagem, trechos transcritos e mudanças de ação. Em `ref-001`, o intervalo de baixo nível em `00:14,880`–`00:15,107` fica entre dois segmentos estimados. É um ponto para escuta de voz, música e efeitos. As três entradas abaixo descrevem propostas para a revisão do áudio do piloto próprio. [Complemento de ref-001](../channels/bem-facil-na-real/analysis/ref-001.md#medições-acústicas) · [Critérios de evidência e prioridades](editing.md#classificação-e-consulta)
 
 ## Técnicas
 
@@ -77,5 +77,7 @@ Trabalhe com voz, música, ambiente e efeitos em faixas separadas. Use ganho e a
 **Limites e confiança.** A presença de um marcador visual não revela som associado. Mixagens de referência e ausência de detecção de baixo nível não indicam ganho de voz, incidência de efeitos ou inteligibilidade. Prática proposta para o piloto, sem observação auditiva que confirme uso pelos canais.
 
 ## Verificação do piloto
+
+Nos primeiros 30 s dos 15 vídeos, o detector marcou 12 intervalos de baixo nível, distribuídos por quatro referências. O cálculo usa a faixa mista, limiar de −45 dBFS e duração mínima de 0,20 s. Parte dos intervalos está em transições promocionais, como em `ref-015`. A amostra ajuda a localizar pontos de escuta. Para comparar duas versões de uma piada do pato, mantenha o quadro e a ação constantes e varie primeiro a entrada da fala. Se testar um efeito, compare em separado. [Medição do piloto](../channels/bem-facil-na-real/analysis/ref-001.md#medições-acústicas) · [Transição em ref-015](../channels/oversimplified/analysis/ref-015.md#complemento-de-fala-e-mixagem)
 
 Escute voz sozinha e depois a mixagem, conferindo emendas, inteligibilidade e se cada efeito ajuda a entender a ação. Teste com locução própria, marque o que depende de idioma e anote a fonte de cada asset. Se usar métricas do FFmpeg, combine-as com escuta para interpretar o resultado. [Armazenamento e licenças](../../docs/architecture.md#reprodução-e-armazenamento)

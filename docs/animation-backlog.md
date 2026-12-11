@@ -18,6 +18,8 @@ Teste uma cena curta que tenha evidência, demonstração e reação do pato. Us
 
 **Critério do piloto.** A cena pode ser revisada sozinha e remontada com os planos vizinhos. O pato continua reconhecível, o objeto e a evidência são legíveis e a reação faz sentido depois da revelação. Confira `1920 × 1080` e `1080 × 1920` no tamanho de uso. Marque as verificações de locução final de cada idioma como pendentes quando o áudio disponível for temporário.
 
+No `SceneCue`, associe os retornos narrativos à marca da fala e à ação que devolve o foco ao objeto, com revisão por idioma. Para uma revelação tardia, compare o resultado com fala em curso e com um respiro curto. Teste o encaixe em prévia com a voz do projeto. [Retomada de uma objeção](../references/techniques/storytelling.md#story-answer-returning-objection) · [Revelação tardia](../references/techniques/humor.md#humor-delayed-second-reveal)
+
 ## Importantes para produção regular
 
 Use os resultados do piloto e uma segunda ocorrência real antes de generalizar os controles. Registre ajustes de tempo, recorte e assets pelo identificador da cena.

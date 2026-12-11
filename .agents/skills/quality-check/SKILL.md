@@ -28,3 +28,5 @@ Entregue os achados por severidade e a ação corretiva, com verificações real
 ## Restrições e ferramentas indisponíveis
 
 Revise somente o que as fontes e os materiais permitem observar. Sem prévia, áudio, licença, registro de custo ou render, indique as verificações afetadas como pendentes e identifique a evidência necessária.
+
+Para uma análise apoiada por Whisper, confira a [revisão humana](../../../docs/reference-transcription.md#revisão-humana). Compare gírias, nomes e marcações de fala com o áudio disponível antes de usar a transcrição para decisões de timing.

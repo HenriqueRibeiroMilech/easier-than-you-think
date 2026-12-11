@@ -11,11 +11,11 @@
   "videos": [
     {
       "id": "ref-001",
-      "title": "ref-001",
-      "originalUrl": null,
+      "title": "Virar PROGRAMADOR (na era da IA) é bem fácil, na real",
+      "originalUrl": "https://www.youtube.com/watch?v=D4v3PmamFDY",
       "source": {
         "origin": "local-file",
-        "notes": null
+        "notes": "Publicação identificada na página oficial do canal. Título do assunto em 00:32 e correspondência com a duração pública. A forma de obtenção do arquivo local segue sem comprovação."
       },
       "permissions": {
         "status": "unknown",
@@ -65,6 +65,12 @@
           "endSeconds": 1485.833,
           "evidenceType": "frame",
           "note": "Quadros da montagem final com interface de chat e chamada de inscrição."
+        },
+        {
+          "startSeconds": 29.3,
+          "endSeconds": 33.18,
+          "evidenceType": "transcript",
+          "note": "O texto estimado introduz o tema enquanto o título se completa no quadro."
         }
       ],
       "analysisPath": "references/channels/bem-facil-na-real/analysis/ref-001.md",
@@ -94,15 +100,15 @@
           }
         ]
       },
-      "transcriptStatus": "pending"
+      "transcriptStatus": "available"
     },
     {
       "id": "ref-002",
-      "title": "ref-002",
-      "originalUrl": null,
+      "title": "PASSAR em CONCURSO PÚBLICO é bem fácil, na real",
+      "originalUrl": "https://www.youtube.com/watch?v=UwZz-HRAa9M",
       "source": {
         "origin": "local-file",
-        "notes": null
+        "notes": "Publicação identificada na página oficial do canal. Tema de concurso público e correspondência com a duração pública. A forma de obtenção do arquivo local segue sem comprovação."
       },
       "permissions": {
         "status": "unknown",
@@ -140,6 +146,12 @@
           "endSeconds": 362.967,
           "evidenceType": "frame",
           "note": "Tabela com assuntos, contagens, percentuais e chamadas visuais."
+        },
+        {
+          "startSeconds": 348.06,
+          "endSeconds": 355.44,
+          "evidenceType": "transcript",
+          "note": "A explicação verbal discrimina a organização da tabela de estudos."
         }
       ],
       "analysisPath": "references/channels/bem-facil-na-real/analysis/ref-002.md",
@@ -169,15 +181,15 @@
           }
         ]
       },
-      "transcriptStatus": "pending"
+      "transcriptStatus": "available"
     },
     {
       "id": "ref-003",
-      "title": "ref-003",
-      "originalUrl": null,
+      "title": "EMPREENDER (sem vender curso) é bem fácil, na real",
+      "originalUrl": "https://www.youtube.com/watch?v=s3ITx5AxrAs",
       "source": {
         "origin": "local-file",
-        "notes": null
+        "notes": "Publicação identificada na página oficial do canal. Tema de empreendedorismo e correspondência com a duração pública. A forma de obtenção do arquivo local segue sem comprovação."
       },
       "permissions": {
         "status": "unknown",
@@ -203,6 +215,12 @@
           "endSeconds": 522.433,
           "evidenceType": "frame",
           "note": "Comparação visual de duas categorias de custo por objetos e painéis."
+        },
+        {
+          "startSeconds": 498.56,
+          "endSeconds": 522.2,
+          "evidenceType": "transcript",
+          "note": "O texto transcrito separa custos recorrentes e custos por venda no exemplo dos recipientes."
         }
       ],
       "analysisPath": "references/channels/bem-facil-na-real/analysis/ref-003.md",
@@ -232,15 +250,15 @@
           }
         ]
       },
-      "transcriptStatus": "pending"
+      "transcriptStatus": "available"
     },
     {
       "id": "ref-004",
-      "title": "ref-004",
-      "originalUrl": null,
+      "title": "Ser RESPEITADO (de verdade) é bem fácil, na real",
+      "originalUrl": "https://www.youtube.com/watch?v=FSNNyb38dLA",
       "source": {
         "origin": "local-file",
-        "notes": null
+        "notes": "Publicação identificada na página oficial do canal. Tema de respeito nas relações e correspondência com a duração pública. A forma de obtenção do arquivo local segue sem comprovação."
       },
       "permissions": {
         "status": "unknown",
@@ -272,6 +290,12 @@
           "endSeconds": 412.208,
           "evidenceType": "frame",
           "note": "Capítulo, insert e retorno à figura sobre preto."
+        },
+        {
+          "startSeconds": 406.5,
+          "endSeconds": 408.98,
+          "evidenceType": "transcript",
+          "note": "O texto transcrito nomeia o quarto capítulo no intervalo do cartão visual."
         }
       ],
       "analysisPath": "references/channels/bem-facil-na-real/analysis/ref-004.md",
@@ -301,15 +325,15 @@
           }
         ]
       },
-      "transcriptStatus": "pending"
+      "transcriptStatus": "available"
     },
     {
       "id": "ref-005",
-      "title": "ref-005",
-      "originalUrl": null,
+      "title": "ACABAR com ESPINHAS é bem fácil, na real",
+      "originalUrl": "https://www.youtube.com/watch?v=pLk8q--u-zs",
       "source": {
         "origin": "local-file",
-        "notes": null
+        "notes": "Publicação identificada na página oficial do canal. Tema de acne, capítulos de cuidados com a pele e correspondência com a duração pública. A forma de obtenção do arquivo local segue sem comprovação."
       },
       "permissions": {
         "status": "unknown",
@@ -341,6 +365,12 @@
           "endSeconds": 462,
           "evidenceType": "frame",
           "note": "Troca de recortes e mudança de poses no encerramento."
+        },
+        {
+          "startSeconds": 22.64,
+          "endSeconds": 28.06,
+          "evidenceType": "transcript",
+          "note": "A fala estimada passa de resignação à promessa do vídeo."
         }
       ],
       "analysisPath": "references/channels/bem-facil-na-real/analysis/ref-005.md",
@@ -370,15 +400,15 @@
           }
         ]
       },
-      "transcriptStatus": "pending"
+      "transcriptStatus": "available"
     },
     {
       "id": "ref-006",
-      "title": "ref-006",
-      "originalUrl": null,
+      "title": "PLANEJAR seu 2027 (usando a ciência) é bem fácil, na real",
+      "originalUrl": "https://www.youtube.com/watch?v=tLI-IfKCRhw",
       "source": {
         "origin": "local-file",
-        "notes": null
+        "notes": "Publicação identificada na página oficial do canal. Abertura com virada do ano e demonstração de planejamento, com duração correspondente. A forma de obtenção do arquivo local segue sem comprovação."
       },
       "permissions": {
         "status": "unknown",
@@ -410,6 +440,12 @@
           "endSeconds": 882.433,
           "evidenceType": "frame",
           "note": "Menu de escolhas seguido por diagrama circular e retorno ao personagem."
+        },
+        {
+          "startSeconds": 278.5,
+          "endSeconds": 287.44,
+          "evidenceType": "transcript",
+          "note": "A fala estimada passa do diagnóstico de lacunas à busca de opções."
         }
       ],
       "analysisPath": "references/channels/bem-facil-na-real/analysis/ref-006.md",
@@ -439,15 +475,15 @@
           }
         ]
       },
-      "transcriptStatus": "pending"
+      "transcriptStatus": "available"
     },
     {
       "id": "ref-009",
-      "title": "ref-009",
-      "originalUrl": null,
+      "title": "Casually Explained: Wallstreetbets",
+      "originalUrl": "https://www.youtube.com/watch?v=sWVKiBsdvRA",
       "source": {
         "origin": "local-file",
-        "notes": null
+        "notes": "Publicação identificada na página oficial do canal. Nome da comunidade exibido no vídeo, gráficos financeiros e duração correspondente. A forma de obtenção do arquivo local segue sem comprovação."
       },
       "permissions": {
         "status": "unknown",
@@ -473,6 +509,12 @@
           "endSeconds": 209.9,
           "evidenceType": "frame",
           "note": "Comparação visual em dois tempos e mudança posterior de expressão."
+        },
+        {
+          "startSeconds": 17.02,
+          "endSeconds": 27.58,
+          "evidenceType": "transcript",
+          "note": "A fala contrapõe dois exemplos antes do contraponto visual."
         }
       ],
       "analysisPath": "references/channels/casually-explained/analysis/ref-009.md",
@@ -502,15 +544,15 @@
           }
         ]
       },
-      "transcriptStatus": "pending"
+      "transcriptStatus": "available"
     },
     {
       "id": "ref-010",
-      "title": "ref-010",
-      "originalUrl": null,
+      "title": "Casually Explained: Billionaires",
+      "originalUrl": "https://www.youtube.com/watch?v=8HzW94z0MjU",
       "source": {
         "origin": "local-file",
-        "notes": null
+        "notes": "Publicação identificada na página oficial do canal. Tema, escala de 1 bilhão e duração correspondente. A forma de obtenção do arquivo local segue sem comprovação."
       },
       "permissions": {
         "status": "unknown",
@@ -536,6 +578,12 @@
           "endSeconds": 468.733,
           "evidenceType": "frame",
           "note": "Reenquadramento de imagem aérea, corte de reação e entrada tardia de foto."
+        },
+        {
+          "startSeconds": 459.88,
+          "endSeconds": 471.74,
+          "evidenceType": "transcript",
+          "note": "A fala prepara a pergunta enquanto o quadro permanece estável. A foto aparece perto da conclusão."
         }
       ],
       "analysisPath": "references/channels/casually-explained/analysis/ref-010.md",
@@ -565,15 +613,15 @@
           }
         ]
       },
-      "transcriptStatus": "pending"
+      "transcriptStatus": "available"
     },
     {
       "id": "ref-011",
-      "title": "ref-011",
-      "originalUrl": null,
+      "title": "Did the AI bubble just pop?",
+      "originalUrl": "https://www.youtube.com/watch?v=nEaJMdM1djM",
       "source": {
         "origin": "local-file",
-        "notes": null
+        "notes": "Publicação identificada na página oficial do canal. Abertura sobre as três semanas anteriores, diagrama de financiamento e duração correspondente. A forma de obtenção do arquivo local segue sem comprovação."
       },
       "permissions": {
         "status": "unknown",
@@ -599,6 +647,12 @@
           "endSeconds": 112.029,
           "evidenceType": "frame",
           "note": "Diagrama em etapas com entradas de caixas, relações e reação periférica."
+        },
+        {
+          "startSeconds": 82.98,
+          "endSeconds": 116.98,
+          "evidenceType": "transcript",
+          "note": "O texto estimado acompanha a entrada das partes e relações em um diagrama."
         }
       ],
       "analysisPath": "references/channels/fireship/analysis/ref-011.md",
@@ -628,15 +682,15 @@
           }
         ]
       },
-      "transcriptStatus": "pending"
+      "transcriptStatus": "available"
     },
     {
       "id": "ref-012",
-      "title": "ref-012",
-      "originalUrl": null,
+      "title": "The wild world of tech in 2027...",
+      "originalUrl": "https://www.youtube.com/watch?v=sPGzM3ktJVE",
       "source": {
         "origin": "local-file",
-        "notes": null
+        "notes": "Publicação identificada na página oficial do canal. Abertura com Alan Kay, retrospectiva de tecnologia e duração correspondente. A forma de obtenção do arquivo local segue sem comprovação."
       },
       "permissions": {
         "status": "unknown",
@@ -662,6 +716,12 @@
           "endSeconds": 95.053,
           "evidenceType": "frame",
           "note": "Sequência de gráficos com realces e corte para chamada escrita."
+        },
+        {
+          "startSeconds": 7.96,
+          "endSeconds": 18.96,
+          "evidenceType": "transcript",
+          "note": "O texto transcrito vira a citação inicial em uma situação de trabalho exagerada."
         }
       ],
       "analysisPath": "references/channels/fireship/analysis/ref-012.md",
@@ -691,15 +751,15 @@
           }
         ]
       },
-      "transcriptStatus": "pending"
+      "transcriptStatus": "available"
     },
     {
       "id": "ref-015",
-      "title": "ref-015",
-      "originalUrl": null,
+      "title": "The Pig War - OverSimplified",
+      "originalUrl": "https://www.youtube.com/watch?v=QLq6GEiHqR8",
       "source": {
         "origin": "local-file",
-        "notes": null
+        "notes": "Publicação identificada na página oficial do canal. Narrativa da ilha de San Juan, patrocínio indicado na publicação e duração correspondente. A forma de obtenção do arquivo local segue sem comprovação."
       },
       "permissions": {
         "status": "unknown",
@@ -743,6 +803,12 @@
           "endSeconds": 2190.588,
           "evidenceType": "frame",
           "note": "Revisita ao mapa com mudança de estado e retorno ao terreno."
+        },
+        {
+          "startSeconds": 563.28,
+          "endSeconds": 585.44,
+          "evidenceType": "transcript",
+          "note": "A fala transcrita solicita a redação do tratado e convida o espectador a interpretar o mapa."
         }
       ],
       "analysisPath": "references/channels/oversimplified/analysis/ref-015.md",
@@ -772,15 +838,15 @@
           }
         ]
       },
-      "transcriptStatus": "pending"
+      "transcriptStatus": "available"
     },
     {
       "id": "ref-013",
-      "title": "ref-013",
-      "originalUrl": null,
+      "title": "Timothy Dexter: The Dumbest Rags-to-Riches Story",
+      "originalUrl": "https://www.youtube.com/watch?v=ChSUvdU_Sbk",
       "source": {
         "origin": "local-file",
-        "notes": null
+        "notes": "Publicação identificada na página oficial do canal. Intertítulo em 00:08 e correspondência com a duração pública. A forma de obtenção do arquivo local segue sem comprovação."
       },
       "permissions": {
         "status": "unknown",
@@ -818,6 +884,12 @@
           "endSeconds": 434,
           "evidenceType": "frame",
           "note": "Passagem da cena de escrita para palavras isoladas e reação."
+        },
+        {
+          "startSeconds": 411.1,
+          "endSeconds": 423.1,
+          "evidenceType": "transcript",
+          "note": "O texto enumera características da escrita que os quadros mostram como exemplos."
         }
       ],
       "analysisPath": "references/channels/sam-onella-academy/analysis/ref-013.md",
@@ -847,15 +919,15 @@
           }
         ]
       },
-      "transcriptStatus": "pending"
+      "transcriptStatus": "available"
     },
     {
       "id": "ref-014",
-      "title": "ref-014",
-      "originalUrl": null,
+      "title": "Banned and Controversial Foods",
+      "originalUrl": "https://www.youtube.com/watch?v=4vvk7i-M6V0",
       "source": {
         "origin": "local-file",
-        "notes": null
+        "notes": "Publicação identificada na página oficial do canal. Intertítulo coincidente e correspondência com a duração pública. A forma de obtenção do arquivo local segue sem comprovação."
       },
       "permissions": {
         "status": "unknown",
@@ -887,6 +959,12 @@
           "endSeconds": 185.333,
           "evidenceType": "frame",
           "note": "Fonte escrita, palavras isoladas, foto e reação ilustrada."
+        },
+        {
+          "startSeconds": 23.36,
+          "endSeconds": 34.88,
+          "evidenceType": "transcript",
+          "note": "A fala repete a estrutura de causa e consequência antes de aplicá-la a um caso humano por exagero."
         }
       ],
       "analysisPath": "references/channels/sam-onella-academy/analysis/ref-014.md",
@@ -916,15 +994,15 @@
           }
         ]
       },
-      "transcriptStatus": "pending"
+      "transcriptStatus": "available"
     },
     {
       "id": "ref-007",
-      "title": "ref-007",
-      "originalUrl": null,
+      "title": "Ancient Greek Myths That Turned Out to Be True",
+      "originalUrl": "https://www.youtube.com/watch?v=j_QS5rvQVBk",
       "source": {
         "origin": "local-file",
-        "notes": null
+        "notes": "Publicação identificada na página oficial do canal. Capítulos sobre o Minotauro e o monstro de Troia e duração correspondente. A forma de obtenção do arquivo local segue sem comprovação."
       },
       "permissions": {
         "status": "unknown",
@@ -950,6 +1028,12 @@
           "endSeconds": 309.9,
           "evidenceType": "frame",
           "note": "Diagrama, retorno à grade e passagem para o capítulo seguinte."
+        },
+        {
+          "startSeconds": 10.72,
+          "endSeconds": 27.94,
+          "evidenceType": "transcript",
+          "note": "A fala passa do mito à escavação e explica a semelhança visual com o labirinto."
         }
       ],
       "analysisPath": "references/channels/the-paint-explainer/analysis/ref-007.md",
@@ -979,15 +1063,15 @@
           }
         ]
       },
-      "transcriptStatus": "pending"
+      "transcriptStatus": "available"
     },
     {
       "id": "ref-008",
-      "title": "ref-008",
-      "originalUrl": null,
+      "title": "The Most Disturbing Creatures in Each Ocean Layer",
+      "originalUrl": "https://www.youtube.com/watch?v=MBug25H5Eys",
       "source": {
         "origin": "local-file",
-        "notes": null
+        "notes": "Publicação identificada na página oficial do canal. Painel de camadas oceânicas, primeiro verbete sobre o parasita da língua e duração correspondente. A forma de obtenção do arquivo local segue sem comprovação."
       },
       "permissions": {
         "status": "unknown",
@@ -1013,6 +1097,12 @@
           "endSeconds": 428,
           "evidenceType": "frame",
           "note": "Retorno ao painel inicial e progressão visual de um novo verbete."
+        },
+        {
+          "startSeconds": 11.78,
+          "endSeconds": 24.8,
+          "evidenceType": "transcript",
+          "note": "A fala estimada descreve a sequência que a ilustração representa em perfil e corte."
         }
       ],
       "analysisPath": "references/channels/the-paint-explainer/analysis/ref-008.md",
@@ -1042,7 +1132,7 @@
           }
         ]
       },
-      "transcriptStatus": "pending"
+      "transcriptStatus": "available"
     }
   ]
 }

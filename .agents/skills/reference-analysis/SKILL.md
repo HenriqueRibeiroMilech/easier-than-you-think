@@ -15,6 +15,8 @@ Use as convenções da [biblioteca](../../../references/README.md), o [catálogo
 
 Consulte a [evidência e aplicação no manual audiovisual](../../../brand/audiovisual-guidelines.md#evidência-e-aplicação) e o [catálogo de técnicas](../../../references/techniques/catalog.json) ao propor aplicação ou comparar casos. Use as referências para reconhecer mecanismos de produção e preserve a identidade própria do projeto.
 
+Para a análise com fala transcrita, siga o [guia local de transcrição e revisão](../../../docs/reference-transcription.md). Compare passagens e quadros com a folga documentada. Marque a leitura de ironia ou sarcasmo como interpretação contextual. Registre a entonação e a sincronização fina somente quando houver escuta.
+
 ## Procedimento
 
 1. Registre a cobertura da análise, com o tipo de material consultado, a origem e os intervalos observados. Preserve a diferença entre um ponto do vídeo, um trecho e uma sequência completa.

@@ -13,7 +13,9 @@
     "format:check": "prettier --check .",
     "typecheck": "tsc --noEmit",
     "reference:scan": "node scripts/references/cli.ts scan",
-    "reference:prepare": "node scripts/references/cli.ts prepare"
+    "reference:prepare": "node scripts/references/cli.ts prepare",
+    "reference:transcribe": "node scripts/references/cli.ts transcribe",
+    "reference:timeline": "node scripts/references/cli.ts timeline"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

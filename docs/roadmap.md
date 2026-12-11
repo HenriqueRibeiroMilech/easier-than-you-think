@@ -12,7 +12,7 @@ Documentação e organização concluídas. O pato antropomórfico é a identida
 
 As 19 [skills de produção](../.agents/skills/) consultam o [manual de identidade audiovisual](../brand/audiovisual-guidelines.md) e as técnicas pertinentes ao seu trabalho. O [fluxo entre skills](skills-workflow.md) define responsabilidades, entradas e entregas. O [backlog de animação](animation-backlog.md) prioriza os itens para o primeiro piloto, a produção regular e as melhorias futuras.
 
-A [biblioteca de referências](../references/README.md) reúne 15 análises parciais em seis canais e um [catálogo de 20 técnicas](../references/techniques/catalog.json). Os comandos locais preparam quadros, folhas de contato, timelines e áudio opcional. Transcrição, escuta sincronizada e dados de audiência entram como evidência adicional quando disponíveis. As referências visuais informam o piloto. Som e timing de locução precisam de verificação no material próprio.
+A [biblioteca de referências](../references/README.md) reúne 15 análises parciais em seis canais e um [catálogo de 22 técnicas](../references/techniques/catalog.json). O [fluxo de transcrição local](reference-transcription.md) foi validado com dois modelos em `ref-001` e aplicado aos 15 vídeos em lotes. Os complementos comparam a fala estimada, os quadros, anotações da revisão visual e medições da mixagem. A revisão auditiva continua necessária para caracterizar entonação, efeitos e timing fino. As referências de ritmo, narrativa e atuação documentadas são suficientes para orientar a primeira cena da Etapa 5.
 
 ## Etapas propostas
 

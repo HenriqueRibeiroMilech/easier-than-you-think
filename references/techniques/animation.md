@@ -21,6 +21,8 @@ Organize a atuação em repouso, foco do olhar, pose de ação e reação. Comec
 
 **Exemplo com o pato.** O pato espera uma leitura no visor, move primeiro a pupila e em seguida inclina a cabeça. Uma sobrancelha sobe quando o número se estabiliza. A asa fica em repouso até apontar o valor.
 
+Use uma marca para a descoberta do objeto e outra para a reação esperada. Em `ref-001`, a imagem já mostra um close entre `00:19,267` e `00:20,400` enquanto o segmento estimado ainda prepara a conclusão. Isso ajuda a distinguir a função do olhar da próxima virada verbal. [Fala e imagem](../channels/bem-facil-na-real/analysis/ref-001.md#fala-estimada-e-evidência-visual)
+
 **Implementação possível.** SVG com `viewBox`, pivôs e ordem de camadas estáveis. React recebe poses semânticas e o alvo do olhar. Remotion interpola entre marcas aprovadas e aceita estados de bico por versão. Comece com repouso, olhar lateral, apontar e uma reação discreta.
 
 **Biblioteca futura.** `DuckRig` (componente), `DuckReaction` (animação).

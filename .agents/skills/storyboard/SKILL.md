@@ -22,6 +22,8 @@ Consulte o [manual audiovisual](../../../brand/audiovisual-guidelines.md#estilo-
 3. Identifique elementos compartilhados e os que variam por idioma. Mantenha fala, texto e tempos específicos nas pastas `pt-BR`, `en-US` e `es` e associe-os à cena pelo mesmo identificador.
 4. Confira ordem, duração total, entradas e saídas. Quando revisar uma cena, identifique as emendas e os tempos afetados em cada versão.
 
+Quando a cena depender do encaixe entre revelação e reação, anote o gatilho visual e a frase ou ação correspondente. Registre como estimados os tempos que ainda dependem da locução. [Timing cômico](../../../brand/audiovisual-guidelines.md#timing-cômico)
+
 ## Saída e critérios de qualidade
 
 Entregue `storyboard.json` compartilhado e a ligação com os dados locais por cena. A equipe deve conseguir identificar o que entra, o que acontece e quais materiais ou decisões ainda faltam para cada cena.

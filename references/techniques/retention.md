@@ -2,6 +2,8 @@
 
 Os quadros permitem reconhecer a abertura, a entrega de informação e os marcos de orientação. O material não inclui dados de audiência. As finalidades abaixo são hipóteses editoriais a testar em cenas próprias, com tempo de leitura e clareza da promessa como critérios de revisão. [Critérios de evidência e prioridades](editing.md#classificação-e-consulta)
 
+Cotejar a fala permite localizar quando a promessa fica explícita. Em `ref-001`, o texto estimado sobre o tema ocupa `00:29,300`–`00:33,180` e coincide com a entrada do título. Em `ref-006`, a lista de objetivos ocupa os primeiros nove segundos e a dificuldade aparece na passagem do calendário. O interesse depende do que cada problema anuncia para o espectador e da entrega observável na prévia do projeto. [Abertura de ref-001](../channels/bem-facil-na-real/analysis/ref-001.md#fala-estimada-e-evidência-visual) · [Abertura de ref-006](../channels/bem-facil-na-real/analysis/ref-006.md#complemento-de-fala-e-mixagem)
+
 ## Técnicas
 
 ### retention-visual-question

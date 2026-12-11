@@ -40,7 +40,7 @@ interface SceneCandidate {
   afterFrame: number | null;
 }
 
-interface Timeline {
+export interface Timeline {
   version: number;
   referenceId: string;
   sourcePath: string | null;

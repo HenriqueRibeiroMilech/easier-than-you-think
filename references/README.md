@@ -30,7 +30,9 @@ Se o arquivo tiver um nome único como `ref-001.mp4`, a varredura aproveita esse
 
 ### Transcrições locais
 
-Em `transcripts/`, use o ID ou o nome-base do vídeo, com extensão `.txt`, `.srt` ou `.vtt`. Um sufixo de idioma antes da extensão é opcional, como `ref-001.pt-BR.srt`. Se usar o nome-base de um vídeo em uma subpasta, espelhe a subpasta em `transcripts/`. A preparação associa os caminhos encontrados sem ler ou copiar o conteúdo. Quando nenhum arquivo correspondente existe, `transcriptStatus` fica como `pending`. Estes comandos de FFmpeg apenas extraem áudio. A obtenção de uma transcrição é uma etapa adicional.
+Em `transcripts/`, use o ID ou o nome-base do vídeo, com extensão `.txt`, `.srt` ou `.vtt`, para fornecer uma transcrição própria. Um sufixo de idioma antes da extensão é opcional, como `ref-001.pt-BR.srt`. Se usar o nome-base de um vídeo em uma subpasta, espelhe a subpasta em `transcripts/`. A preparação associa esses caminhos sem copiar o conteúdo. A [transcrição automática local](../docs/reference-transcription.md) também associa JSON, SRT e TXT. Quando nenhum arquivo correspondente existe, `transcriptStatus` fica como `pending`.
+
+Use `pnpm reference:transcribe --id ref-001` para transcrever no Whisper.cpp e `pnpm reference:timeline --id ref-001` para cruzar a fala transcrita com a timeline visual e as medições da mixagem. O [guia de transcrição](../docs/reference-transcription.md) descreve a instalação, seleção de idioma e modelo, cache, base de tempo e revisão humana.
 
 ### Arquivos gerados e cache
 
@@ -70,6 +72,8 @@ Os identificadores em `channels` correspondem aos nomes das pastas. Cada entrada
 | `transcriptStatus` | `available` quando há correspondência local ou `pending` enquanto falta transcrição. Os caminhos são listados na timeline local.                                                                                |
 
 Em `evidenceType`, use `frame`, `transcript`, `metadata`, `human-note`, `audio` ou `video`, conforme o material efetivamente examinado.
+
+As análises preservam as seções da revisão visual original. Os complementos de fala e mixagem registram os trechos cotejados depois. O estado `available` indica presença de transcrição local, e a cobertura editorial continua registrada em `analysisStatus`.
 
 ## Registro de técnicas
 

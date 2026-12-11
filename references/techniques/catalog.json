@@ -191,6 +191,63 @@
       ]
     },
     {
+      "id": "humor-literalized-phrase",
+      "name": "Sentido figurado com consequência material",
+      "category": "humor",
+      "description": "Faça um objeto ou uma ação concretizar o sentido figurado de uma expressão da fala.",
+      "narrativePurpose": "Dar forma legível a uma contradição ou a um exagero.",
+      "pattern": "withinChannel",
+      "priority": "p2",
+      "complexity": "low",
+      "confidence": "medium",
+      "externalGeneration": "none",
+      "proposedLibraryItems": [
+        {
+          "id": "LayeredReveal",
+          "kind": "component"
+        },
+        {
+          "id": "PropAnchor",
+          "kind": "component"
+        }
+      ],
+      "documentation": "humor.md#humor-literalized-phrase",
+      "references": [
+        {
+          "videoId": "ref-001",
+          "startSeconds": 21.58,
+          "endSeconds": 22.4,
+          "evidenceType": "transcript",
+          "evidenceRole": "observation",
+          "note": "A transcrição registra a conclusão figurada enquanto a lápide ocupa o quadro."
+        },
+        {
+          "videoId": "ref-001",
+          "startSeconds": 20.433,
+          "endSeconds": 22.633,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "A ideia abstrata é rotulada e ganha consequência material em cena."
+        },
+        {
+          "videoId": "ref-005",
+          "startSeconds": 0,
+          "endSeconds": 9.12,
+          "evidenceType": "transcript",
+          "evidenceRole": "observation",
+          "note": "Os apelidos inferidos no início dão sentido às texturas exageradas."
+        },
+        {
+          "videoId": "ref-005",
+          "startSeconds": 0.5,
+          "endSeconds": 3.5,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Recortes e texturas traduzem comparações sobre o retrato."
+        }
+      ]
+    },
+    {
       "id": "humor-material-and-scale-contrast",
       "name": "Contraste entre o desenho e um objeto realista",
       "category": "humor",
@@ -489,6 +546,47 @@
           "evidenceType": "frame",
           "evidenceRole": "observation",
           "note": "O mapa volta, muda de estado e retorna a uma cena no terreno."
+        }
+      ]
+    },
+    {
+      "id": "story-answer-returning-objection",
+      "name": "Retomada de uma objeção com resposta",
+      "category": "storytelling",
+      "description": "Formule cedo uma objeção concreta e volte a ela quando o espectador tiver os elementos para acompanhar a resposta.",
+      "narrativePurpose": "Demonstrar o que a explicação mudou e fechar uma pergunta reconhecível.",
+      "pattern": "isolated",
+      "priority": "p2",
+      "complexity": "low",
+      "confidence": "medium",
+      "externalGeneration": "none",
+      "proposedLibraryItems": [
+        {
+          "id": "EvidencePanel",
+          "kind": "component"
+        },
+        {
+          "id": "SceneCue",
+          "kind": "data"
+        }
+      ],
+      "documentation": "storytelling.md#story-answer-returning-objection",
+      "references": [
+        {
+          "videoId": "ref-001",
+          "startSeconds": 53.86,
+          "endSeconds": 65.28,
+          "evidenceType": "transcript",
+          "evidenceRole": "observation",
+          "note": "A transcrição automática local registra objeções a emprego e experiência."
+        },
+        {
+          "videoId": "ref-001",
+          "startSeconds": 1444.78,
+          "endSeconds": 1459.72,
+          "evidenceType": "transcript",
+          "evidenceRole": "observation",
+          "note": "A transcrição registra o retorno das objeções e suas respostas. Os tempos são estimados."
         }
       ]
     },

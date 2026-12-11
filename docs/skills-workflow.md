@@ -43,4 +43,4 @@ Leia a seção do manual audiovisual indicada pela skill. Quando a cena pedir um
 
 ## Alcance da Etapa 4
 
-As skills, o manual audiovisual, o catálogo e o backlog orientam o planejamento. Use os [comandos da biblioteca](../references/README.md#preparação-local) para preparar referências audiovisuais locais. A [Etapa 5](roadmap.md#etapa-5--motor-de-edição-com-remotion) propõe verificar esses critérios numa primeira cena, quando autorizada. O motor, o personagem SVG, as integrações e as chamadas pagas pertencem a etapas futuras.
+As skills, o manual audiovisual, o catálogo e o backlog orientam o planejamento. Use os [comandos da biblioteca](../references/README.md#preparação-local) para preparar referências audiovisuais locais. Quando houver transcrição, consulte a [timeline sincronizada e o guia de revisão](reference-transcription.md) para cruzar fala estimada, quadros e medições. A [Etapa 5](roadmap.md#etapa-5--motor-de-edição-com-remotion) propõe verificar os critérios de produção numa primeira cena, quando autorizada. O motor, o personagem SVG, as integrações e as chamadas pagas pertencem a etapas futuras.

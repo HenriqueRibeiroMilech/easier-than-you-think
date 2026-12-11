@@ -28,3 +28,5 @@ Entregue um mapa de cues com função, tempo ou gatilho, asset, licença e trata
 ## Restrições e ferramentas indisponíveis
 
 Use somente materiais com uso autorizado na versão final. Sem áudio ou ferramenta de escuta, planeje os cues pela fala e pelo storyboard e deixe balanço, níveis e sincronização pendentes.
+
+Para referências, use as [convenções de revisão da timeline](../../../docs/reference-transcription.md#revisão-humana) para documentar o que foi ouvido. As métricas da faixa mista ajudam a localizar trechos para escuta. Voz, efeitos, música e intenção exigem revisão auditiva.

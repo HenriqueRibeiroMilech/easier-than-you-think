@@ -21,6 +21,8 @@ Use o [manual audiovisual](../../../brand/audiovisual-guidelines.md#humor-verbal
 2. Planeje a preparação, a pausa ou mudança de olhar e a reação. Use sobrancelhas, pupilas, inclinação e exagero corporal para revelar a intenção.
 3. Faça a piada ceder espaço à próxima informação. Revise as falas e referências culturais com a localização quando elas sustentarem o efeito.
 
+Ao estudar uma referência com transcrição automática, localize a preparação e a virada pelo sentido da frase e confira o detalhe visual. Valide pausa, ênfase ou trocadilho por [escuta](../../../docs/reference-transcription.md#revisão-humana) quando a graça depender desses elementos.
+
 ## Saída e critérios de qualidade
 
 Entregue a ação cômica por cena, com pose, expressão, enquadramento, ponto de entrada e relação com fala, silêncio ou som. A preparação precisa ser reconhecível e o público deve conseguir acompanhar a ideia depois da reação.

@@ -27,7 +27,7 @@ Apresente um registro concreto, destaque o elemento relevante e passe para uma r
 
 **Geração externa.** Prefira captação e diagrama revisado. Só considere mídia gerada para uma visualização inacessível com função ilustrativa identificada. Uma geração não serve como prova do mecanismo.
 
-**Limites e confiança.** A regra de correspondência entre as partes do modelo e o fenômeno precisa ser explicada. Indique onde a analogia deixa de valer. Há transições documentadas de dado ou objeto para representação em quatro vídeos. A explicação falada original não foi cotejada.
+**Limites e confiança.** A regra de correspondência entre as partes do modelo e o fenômeno precisa ser explicada. Indique onde a analogia deixa de valer. Há transições documentadas de dado ou objeto para representação em quatro vídeos. Em `ref-008`, o cotejo com segmentos de fala confirma a ordem do percurso apresentado. A sincronização de palavras individuais ainda depende de escuta. [Complemento de `ref-008`](../channels/the-paint-explainer/analysis/ref-008.md#complemento-de-fala-e-mixagem)
 
 ### story-aligned-comparison
 
@@ -79,3 +79,25 @@ Reapresente o mesmo mapa, objeto, cenário ou tabela em pontos distantes. Preser
 **Geração externa.** Renderize os estados a partir do mesmo conjunto de assets locais.
 
 **Limites e confiança.** Repetição só acrescenta valor quando o novo estado é relevante. O carro recorrente confirma retomadas visuais, enquanto a mudança de estado fica mais diretamente verificável no mapa de OverSimplified. Há recorrência documentada. A proposta combina o retorno de um objeto em Bem Fácil com atualização verificável de um mapa no segundo canal.
+
+### story-answer-returning-objection
+
+**Retomada de uma objeção com resposta.** Observação isolada · P2 · complexidade baixa · confiança média.
+
+Formule no início uma dúvida concreta que o espectador poderia ter. Retome a mesma dúvida depois de apresentar a informação que permite respondê-la. Volte ao objeto, à situação ou ao quadro em que ela apareceu, caso isso ajude a lembrar a premissa.
+
+**Finalidade e uso.** Demonstrar o que a explicação mudou e dar um ponto de fechamento. Funciona quando a nova resposta exige um passo que o espectador já viu. Para uma dúvida que bloqueia o entendimento, resolva a parte imediata e guarde o desdobramento para o retorno.
+
+**Referências e timestamps**
+
+- `00:53,860`–`01:05,280`. A transcrição contém objeções sobre emprego e experiência. Em `24:04,780`–`24:19,720`, o assunto retorna com um encaminhamento e a fala dá outra função a essas objeções. Os limites são estimados pelo Whisper. [Complemento de fala de `ref-001`](../channels/bem-facil-na-real/analysis/ref-001.md#complemento-de-fala-e-mixagem)
+
+**Exemplo com o pato.** No começo, o pato pergunta se vidro de janela entra no mesmo cesto que garrafas. No fim, volta aos dois objetos e aponta a regra de recebimento do local que acabou de explicar.
+
+**Implementação possível.** Mantenha o mesmo identificador de objeto nas duas cenas. React e SVG reaproveitam o quadro e deixam a nova informação entrar em camada própria. Remotion liga o retorno ao texto e à locução de cada versão. FFmpeg prepara uma foto ou um som local quando necessário.
+
+**Biblioteca futura.** Use `EvidencePanel` e `SceneCue`, já previstos. A técnica é uma relação entre partes do roteiro.
+
+**Geração externa.** Dispensável. Use objetos do episódio ou desenhos próprios conferidos.
+
+**Limites e confiança.** A estrutura aparece no conteúdo transcrito em dois trechos de um episódio. Gírias e limites de fala ainda requerem escuta. Uma retomada repetitiva ou tardia pode atrasar a resposta ao público. A evidência ainda não mostra frequência entre canais ou efeito sobre retenção.

@@ -1,8 +1,31 @@
-# Humor visual
+# Humor verbal e visual
 
-Dê ao pato uma razão para reagir e preserve a clareza da ideia depois da reação. O contraste de acabamento é particularmente útil na amostra de Bem Fácil. Casually Explained contribui com a espera visual e Sam O’Nella com o detalhe tipográfico. A sequência visível permite estudar preparação e consequência, com humor falado e timing de voz pendentes. [Critérios de evidência e prioridades](editing.md#classificação-e-consulta)
+Dê ao pato uma razão para reagir e preserve a clareza da ideia depois da reação. O contraste de acabamento é particularmente útil na amostra de Bem Fácil. Casually Explained contribui com a espera visual e Sam O’Nella com o detalhe tipográfico. Os trechos com transcrição permitem comparar preparação e consequência no texto e nos quadros. A entonação e as pausas finas pedem escuta. [Critérios de evidência e prioridades](editing.md#classificação-e-consulta)
 
 ## Técnicas
+
+### humor-literalized-phrase
+
+**Sentido figurado com consequência material.** Recorrente em um canal · P2 · complexidade baixa com objetos simples · confiança média.
+
+Estabeleça uma expressão figurada ou um rótulo usado pela fala. A cena responde com um objeto ou ação que leva a expressão a sério no sentido concreto. Dê à imagem espaço para acrescentar a consequência sem explicar a piada pela segunda vez.
+
+**Finalidade e uso.** Dar imagem memorável a uma contradição ou exagero. Funciona quando a expressão soa natural no idioma e o objeto pode ser reconhecido rapidamente.
+
+**Referências e timestamps**
+
+- `00:21,580`–`00:22,400` na transcrição e `00:20,433`–`00:22,633` nos quadros. Uma conclusão figurada ganha uma lápide em cena. [`ref-001`](../channels/bem-facil-na-real/analysis/ref-001.md#fala-estimada-e-evidência-visual)
+- `00:00`–`00:09,120`. Comparações sobre aparência são materializadas com texturas sobre a mesma imagem e a fala passa a nomear sua função como apelidos. [`ref-005`](../channels/bem-facil-na-real/analysis/ref-005.md#complemento-de-fala-e-mixagem)
+
+**Exemplo com o pato.** Em um episódio sobre orçamento, o pato diz que o dinheiro foi por água abaixo. Uma moedinha desenhada passa por um ralo transparente e volta num diagrama que mostra a pequena despesa repetida. O objeto comunica o mecanismo e a reação recai sobre a própria conta.
+
+**Implementação possível.** React escolhe o objeto e seu estado, SVG constrói o recorte e a sobreposição, e Remotion liga a revelação à fala. FFmpeg prepara uma captação própria se a ação pedir textura real.
+
+**Biblioteca futura.** Reaproveite `LayeredReveal` e uma âncora de adereço quando o objeto encostar no personagem.
+
+**Geração externa.** Dispensável com desenho, adereços e captação disponíveis.
+
+**Limites e confiança.** Dois episódios do mesmo canal mostram a ligação do texto com a imagem. Os tempos da fala são estimados. Evite transformar aparência de pessoas em alvo. Na localização, reescreva expressão e imagem juntas quando o sentido figurado mudar.
 
 ### humor-material-and-scale-contrast
 
@@ -39,7 +62,7 @@ Deixe a primeira informação formar uma expectativa. Preserve um espaço para a
 **Referências e timestamps**
 
 - `03:14,067`–`03:25,333`. A comparação começa com um lado preenchido e ganha o contraste depois. [`ref-009`](../channels/casually-explained/analysis/ref-009.md)
-- `07:39,833`–`07:48,733`. A figura mantém pose semelhante entre amostras antes da entrada tardia da foto. [`ref-010`](../channels/casually-explained/analysis/ref-010.md)
+- `07:39,833`–`07:48,733`. A figura mantém pose semelhante entre amostras antes da entrada tardia da foto. O texto estimado prepara a pergunta nesse intervalo. A duração visual pode acomodar fala. [Complemento de `ref-010`](../channels/casually-explained/analysis/ref-010.md#complemento-de-fala-e-mixagem)
 
 **Exemplo com o pato.** O pato apruma uma régua para medir quanto sobraria de uma prateleira. O segundo lado revela um encaixe de dois milímetros. Ele estreita as pálpebras antes de reposicionar a régua.
 
