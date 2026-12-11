@@ -35,20 +35,27 @@ Use `pnpm format` para aplicar a formatação. A fundação funciona sem configu
 
 | Diretório         | Responsabilidade                                                        |
 | ----------------- | ----------------------------------------------------------------------- |
-| `brand/`          | Identidade visual e referências                                         |
+| `brand/`          | Identidade visual, manual audiovisual e referências                     |
 | `assets/`         | Materiais reutilizáveis entre episódios                                 |
 | `src/`            | Componentes, animações, cenas, composições, modelos e schemas           |
 | `episodes/`       | Pesquisa, storyboard e materiais de cada idioma, agrupados por episódio |
 | `integrations/`   | Futuras conexões com Higgsfield e ElevenLabs                            |
 | `scripts/`        | Comandos locais de produção e manutenção                                |
 | `output/`         | Renderizações e exportações locais                                      |
-| `.agents/skills/` | Espaço reservado às skills de produção                                  |
+| `.agents/skills/` | Skills de produção e revisão                                            |
+| `references/`     | Catálogo e análises originais de referências audiovisuais               |
 | `docs/`           | Decisões técnicas e procedimentos                                       |
 
 - [Arquitetura](docs/architecture.md)
-- [Roadmap e responsabilidades das skills](docs/roadmap.md)
+- [Roadmap](docs/roadmap.md)
 - [Fluxo de produção](docs/production-workflow.md)
+- [Fluxo entre skills](docs/skills-workflow.md)
+- [Biblioteca de referências](references/README.md)
+- [Catálogo de técnicas audiovisuais](references/techniques/catalog.json)
 - [Orçamento](docs/budget.md)
 - [Diretrizes de marca](brand/guidelines.md)
+- [Manual de identidade audiovisual](brand/audiovisual-guidelines.md)
 - [Manifesto dos materiais oficiais](brand/manifest.json)
+- [Backlog de animação](docs/animation-backlog.md)
+- [Exemplo de planejamento criativo](docs/examples/ai-video-plan.md)
 - [Regras operacionais](AGENTS.md)

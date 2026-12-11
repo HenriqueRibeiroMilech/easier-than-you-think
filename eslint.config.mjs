@@ -3,7 +3,15 @@ import { defineConfig, globalIgnores } from 'eslint/config';
 import tseslint from 'typescript-eslint';
 
 export default defineConfig(
-  globalIgnores(['.local-media/', 'coverage/', 'dist/', 'output/']),
+  globalIgnores([
+    '.local-media/',
+    'coverage/',
+    'dist/',
+    'output/',
+    'references/channels/*/frames/',
+    'references/channels/*/transcripts/',
+    'references/channels/*/videos/',
+  ]),
   js.configs.recommended,
   {
     files: ['**/*.{ts,tsx,mts,cts}'],

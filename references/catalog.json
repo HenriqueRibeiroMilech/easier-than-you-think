@@ -1,0 +1,1048 @@
+{
+  "channels": [
+    "bem-facil-na-real",
+    "the-paint-explainer",
+    "casually-explained",
+    "fireship",
+    "kurzgesagt",
+    "sam-onella-academy",
+    "oversimplified"
+  ],
+  "videos": [
+    {
+      "id": "ref-001",
+      "title": "ref-001",
+      "originalUrl": null,
+      "source": {
+        "origin": "local-file",
+        "notes": null
+      },
+      "permissions": {
+        "status": "unknown",
+        "scope": null,
+        "evidence": null
+      },
+      "analysisStatus": "partial",
+      "timeReferences": [
+        {
+          "startSeconds": 0,
+          "endSeconds": 30,
+          "evidenceType": "frame",
+          "note": "Abertura revisada por amostragem densa, com conferência dos quadros adjacentes aos 12 candidatos de mudança visual."
+        },
+        {
+          "startSeconds": 14.878435,
+          "endSeconds": 15.106417,
+          "evidenceType": "audio",
+          "note": "Intervalo de baixo nível na mixagem do MP4, medido com silencedetect a -45 dB e duração mínima de 0,20 s."
+        },
+        {
+          "startSeconds": 32,
+          "endSeconds": 32,
+          "evidenceType": "frame",
+          "note": "Título completo visível após a abertura."
+        },
+        {
+          "startSeconds": 408,
+          "endSeconds": 408,
+          "evidenceType": "frame",
+          "note": "Mapa narrativo de três etapas com destaque para a primeira."
+        },
+        {
+          "startSeconds": 717,
+          "endSeconds": 717,
+          "evidenceType": "frame",
+          "note": "Reaparição do mapa, com a primeira etapa marcada como concluída."
+        },
+        {
+          "startSeconds": 786,
+          "endSeconds": 786,
+          "evidenceType": "frame",
+          "note": "Mapa com duas etapas concluídas e destaque para o primeiro emprego."
+        },
+        {
+          "startSeconds": 1464.3,
+          "endSeconds": 1485.833,
+          "evidenceType": "frame",
+          "note": "Quadros da montagem final com interface de chat e chamada de inscrição."
+        }
+      ],
+      "analysisPath": "references/channels/bem-facil-na-real/analysis/ref-001.md",
+      "channelId": "bem-facil-na-real",
+      "localPath": "references/channels/bem-facil-na-real/videos/ref-001.mp4",
+      "durationSeconds": 1490.767528,
+      "media": {
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "video": {
+          "index": 0,
+          "codec": "h264",
+          "width": 640,
+          "height": 360,
+          "fps": 30,
+          "frameRate": "30/1"
+        },
+        "audioTracks": [
+          {
+            "index": 1,
+            "codec": "aac",
+            "channels": 2,
+            "channelLayout": "stereo",
+            "sampleRateHz": 44100,
+            "bitRate": 95999,
+            "language": "eng",
+            "default": true
+          }
+        ]
+      },
+      "transcriptStatus": "pending"
+    },
+    {
+      "id": "ref-002",
+      "title": "ref-002",
+      "originalUrl": null,
+      "source": {
+        "origin": "local-file",
+        "notes": null
+      },
+      "permissions": {
+        "status": "unknown",
+        "scope": null,
+        "evidence": null
+      },
+      "analysisStatus": "partial",
+      "timeReferences": [
+        {
+          "startSeconds": 0,
+          "endSeconds": 12.5,
+          "evidenceType": "frame",
+          "note": "Título, colagem de retratos, sobreposição de comentários e isolamento de um cartão."
+        },
+        {
+          "startSeconds": 5.183832,
+          "endSeconds": 5.646327,
+          "evidenceType": "audio",
+          "note": "Primeiro intervalo de baixo nível da mixagem na abertura, medido a -45 dB e mínimo de 0,20 s."
+        },
+        {
+          "startSeconds": 5.702608,
+          "endSeconds": 6.028957,
+          "evidenceType": "audio",
+          "note": "Segundo intervalo de baixo nível da mixagem no mesmo recorte e com o mesmo limiar."
+        },
+        {
+          "startSeconds": 13.533,
+          "endSeconds": 18.5,
+          "evidenceType": "frame",
+          "note": "Quadros adjacentes mostram entrada e saída da cena de mesa."
+        },
+        {
+          "startSeconds": 348.1,
+          "endSeconds": 362.967,
+          "evidenceType": "frame",
+          "note": "Tabela com assuntos, contagens, percentuais e chamadas visuais."
+        }
+      ],
+      "analysisPath": "references/channels/bem-facil-na-real/analysis/ref-002.md",
+      "channelId": "bem-facil-na-real",
+      "localPath": "references/channels/bem-facil-na-real/videos/ref-002.mp4",
+      "durationSeconds": 575.436916,
+      "media": {
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "video": {
+          "index": 0,
+          "codec": "h264",
+          "width": 640,
+          "height": 360,
+          "fps": 30,
+          "frameRate": "30/1"
+        },
+        "audioTracks": [
+          {
+            "index": 1,
+            "codec": "aac",
+            "channels": 2,
+            "channelLayout": "stereo",
+            "sampleRateHz": 44100,
+            "bitRate": 96004,
+            "language": "eng",
+            "default": true
+          }
+        ]
+      },
+      "transcriptStatus": "pending"
+    },
+    {
+      "id": "ref-003",
+      "title": "ref-003",
+      "originalUrl": null,
+      "source": {
+        "origin": "local-file",
+        "notes": null
+      },
+      "permissions": {
+        "status": "unknown",
+        "scope": null,
+        "evidence": null
+      },
+      "analysisStatus": "partial",
+      "timeReferences": [
+        {
+          "startSeconds": 4.4,
+          "endSeconds": 6.833,
+          "evidenceType": "frame",
+          "note": "Entrada do quarto e reenquadramento até a vista inclinada."
+        },
+        {
+          "startSeconds": 7.5,
+          "endSeconds": 17.4,
+          "evidenceType": "frame",
+          "note": "Conteúdo vertical inserido no telefone, com retorno intermediário ao quarto."
+        },
+        {
+          "startSeconds": 502,
+          "endSeconds": 522.433,
+          "evidenceType": "frame",
+          "note": "Comparação visual de duas categorias de custo por objetos e painéis."
+        }
+      ],
+      "analysisPath": "references/channels/bem-facil-na-real/analysis/ref-003.md",
+      "channelId": "bem-facil-na-real",
+      "localPath": "references/channels/bem-facil-na-real/videos/ref-003.mp4",
+      "durationSeconds": 899.332063,
+      "media": {
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "video": {
+          "index": 0,
+          "codec": "h264",
+          "width": 640,
+          "height": 360,
+          "fps": 30,
+          "frameRate": "30/1"
+        },
+        "audioTracks": [
+          {
+            "index": 1,
+            "codec": "aac",
+            "channels": 2,
+            "channelLayout": "stereo",
+            "sampleRateHz": 44100,
+            "bitRate": 96004,
+            "language": "eng",
+            "default": true
+          }
+        ]
+      },
+      "transcriptStatus": "pending"
+    },
+    {
+      "id": "ref-004",
+      "title": "ref-004",
+      "originalUrl": null,
+      "source": {
+        "origin": "local-file",
+        "notes": null
+      },
+      "permissions": {
+        "status": "unknown",
+        "scope": null,
+        "evidence": null
+      },
+      "analysisStatus": "partial",
+      "timeReferences": [
+        {
+          "startSeconds": 0,
+          "endSeconds": 13.208,
+          "evidenceType": "frame",
+          "note": "Abertura em cenário borrado, identificação e reação em composição conjunta."
+        },
+        {
+          "startSeconds": 13.25,
+          "endSeconds": 13.667,
+          "evidenceType": "frame",
+          "note": "Interrupção colorida entre a primeira situação e a loja."
+        },
+        {
+          "startSeconds": 21.625,
+          "endSeconds": 22.042,
+          "evidenceType": "frame",
+          "note": "Repetição da interrupção gráfica na troca para a praça."
+        },
+        {
+          "startSeconds": 408,
+          "endSeconds": 412.208,
+          "evidenceType": "frame",
+          "note": "Capítulo, insert e retorno à figura sobre preto."
+        }
+      ],
+      "analysisPath": "references/channels/bem-facil-na-real/analysis/ref-004.md",
+      "channelId": "bem-facil-na-real",
+      "localPath": "references/channels/bem-facil-na-real/videos/ref-004.mp4",
+      "durationSeconds": 589.810068,
+      "media": {
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "video": {
+          "index": 0,
+          "codec": "h264",
+          "width": 640,
+          "height": 360,
+          "fps": 24,
+          "frameRate": "24/1"
+        },
+        "audioTracks": [
+          {
+            "index": 1,
+            "codec": "aac",
+            "channels": 2,
+            "channelLayout": "stereo",
+            "sampleRateHz": 44100,
+            "bitRate": 95999,
+            "language": "und",
+            "default": true
+          }
+        ]
+      },
+      "transcriptStatus": "pending"
+    },
+    {
+      "id": "ref-005",
+      "title": "ref-005",
+      "originalUrl": null,
+      "source": {
+        "origin": "local-file",
+        "notes": null
+      },
+      "permissions": {
+        "status": "unknown",
+        "scope": null,
+        "evidence": null
+      },
+      "analysisStatus": "partial",
+      "timeReferences": [
+        {
+          "startSeconds": 0.5,
+          "endSeconds": 3.5,
+          "evidenceType": "frame",
+          "note": "Retrato com substituições de textura em posição mantida."
+        },
+        {
+          "startSeconds": 16.708,
+          "endSeconds": 17.667,
+          "evidenceType": "frame",
+          "note": "Passagem com sobreposição entre dois espaços e corte para outro ambiente."
+        },
+        {
+          "startSeconds": 132,
+          "endSeconds": 136.042,
+          "evidenceType": "frame",
+          "note": "Demonstração por recortes de objetos, marcadores e cartão numerado."
+        },
+        {
+          "startSeconds": 444,
+          "endSeconds": 462,
+          "evidenceType": "frame",
+          "note": "Troca de recortes e mudança de poses no encerramento."
+        }
+      ],
+      "analysisPath": "references/channels/bem-facil-na-real/analysis/ref-005.md",
+      "channelId": "bem-facil-na-real",
+      "localPath": "references/channels/bem-facil-na-real/videos/ref-005.mp4",
+      "durationSeconds": 470.087982,
+      "media": {
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "video": {
+          "index": 0,
+          "codec": "h264",
+          "width": 640,
+          "height": 360,
+          "fps": 24,
+          "frameRate": "24/1"
+        },
+        "audioTracks": [
+          {
+            "index": 1,
+            "codec": "aac",
+            "channels": 2,
+            "channelLayout": "stereo",
+            "sampleRateHz": 44100,
+            "bitRate": 95999,
+            "language": "und",
+            "default": true
+          }
+        ]
+      },
+      "transcriptStatus": "pending"
+    },
+    {
+      "id": "ref-006",
+      "title": "ref-006",
+      "originalUrl": null,
+      "source": {
+        "origin": "local-file",
+        "notes": null
+      },
+      "permissions": {
+        "status": "unknown",
+        "scope": null,
+        "evidence": null
+      },
+      "analysisStatus": "partial",
+      "timeReferences": [
+        {
+          "startSeconds": 2.933,
+          "endSeconds": 9.367,
+          "evidenceType": "frame",
+          "note": "Lista cumulativa em papel, com ícones substituídos por tema."
+        },
+        {
+          "startSeconds": 18.7,
+          "endSeconds": 27.133,
+          "evidenceType": "frame",
+          "note": "Calendário e retorno ao personagem com mudanças de pose."
+        },
+        {
+          "startSeconds": 278.567,
+          "endSeconds": 291,
+          "evidenceType": "frame",
+          "note": "Tabela, foco na coluna de lacunas, busca e retorno à tabela."
+        },
+        {
+          "startSeconds": 876.533,
+          "endSeconds": 882.433,
+          "evidenceType": "frame",
+          "note": "Menu de escolhas seguido por diagrama circular e retorno ao personagem."
+        }
+      ],
+      "analysisPath": "references/channels/bem-facil-na-real/analysis/ref-006.md",
+      "channelId": "bem-facil-na-real",
+      "localPath": "references/channels/bem-facil-na-real/videos/ref-006.mp4",
+      "durationSeconds": 991.120544,
+      "media": {
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "video": {
+          "index": 0,
+          "codec": "h264",
+          "width": 640,
+          "height": 360,
+          "fps": 30,
+          "frameRate": "30/1"
+        },
+        "audioTracks": [
+          {
+            "index": 1,
+            "codec": "aac",
+            "channels": 2,
+            "channelLayout": "stereo",
+            "sampleRateHz": 44100,
+            "bitRate": 96003,
+            "language": "eng",
+            "default": true
+          }
+        ]
+      },
+      "transcriptStatus": "pending"
+    },
+    {
+      "id": "ref-009",
+      "title": "ref-009",
+      "originalUrl": null,
+      "source": {
+        "origin": "local-file",
+        "notes": null
+      },
+      "permissions": {
+        "status": "unknown",
+        "scope": null,
+        "evidence": null
+      },
+      "analysisStatus": "partial",
+      "timeReferences": [
+        {
+          "startSeconds": 2.6,
+          "endSeconds": 16.933,
+          "evidenceType": "frame",
+          "note": "Base branca com elementos em adição progressiva."
+        },
+        {
+          "startSeconds": 16.933,
+          "endSeconds": 27.367,
+          "evidenceType": "frame",
+          "note": "Comparação preenchida em duas etapas e corte para gráfico."
+        },
+        {
+          "startSeconds": 194.067,
+          "endSeconds": 209.9,
+          "evidenceType": "frame",
+          "note": "Comparação visual em dois tempos e mudança posterior de expressão."
+        }
+      ],
+      "analysisPath": "references/channels/casually-explained/analysis/ref-009.md",
+      "channelId": "casually-explained",
+      "localPath": "references/channels/casually-explained/videos/ref-009.mp4",
+      "durationSeconds": 614.49288,
+      "media": {
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "video": {
+          "index": 0,
+          "codec": "h264",
+          "width": 640,
+          "height": 360,
+          "fps": 30,
+          "frameRate": "30/1"
+        },
+        "audioTracks": [
+          {
+            "index": 1,
+            "codec": "aac",
+            "channels": 2,
+            "channelLayout": "stereo",
+            "sampleRateHz": 44100,
+            "bitRate": 48008,
+            "language": "eng",
+            "default": true
+          }
+        ]
+      },
+      "transcriptStatus": "pending"
+    },
+    {
+      "id": "ref-010",
+      "title": "ref-010",
+      "originalUrl": null,
+      "source": {
+        "origin": "local-file",
+        "notes": null
+      },
+      "permissions": {
+        "status": "unknown",
+        "scope": null,
+        "evidence": null
+      },
+      "analysisStatus": "partial",
+      "timeReferences": [
+        {
+          "startSeconds": 2,
+          "endSeconds": 7.633,
+          "evidenceType": "frame",
+          "note": "Comparação inicial de valores com círculo acrescentado."
+        },
+        {
+          "startSeconds": 13.667,
+          "endSeconds": 25.5,
+          "evidenceType": "frame",
+          "note": "Exemplos desenhados entram em etapas no fundo branco."
+        },
+        {
+          "startSeconds": 457.333,
+          "endSeconds": 468.733,
+          "evidenceType": "frame",
+          "note": "Reenquadramento de imagem aérea, corte de reação e entrada tardia de foto."
+        }
+      ],
+      "analysisPath": "references/channels/casually-explained/analysis/ref-010.md",
+      "channelId": "casually-explained",
+      "localPath": "references/channels/casually-explained/videos/ref-010.mp4",
+      "durationSeconds": 591.249705,
+      "media": {
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "video": {
+          "index": 0,
+          "codec": "h264",
+          "width": 640,
+          "height": 360,
+          "fps": 30,
+          "frameRate": "30/1"
+        },
+        "audioTracks": [
+          {
+            "index": 1,
+            "codec": "aac",
+            "channels": 2,
+            "channelLayout": "stereo",
+            "sampleRateHz": 44100,
+            "bitRate": 96007,
+            "language": "eng",
+            "default": true
+          }
+        ]
+      },
+      "transcriptStatus": "pending"
+    },
+    {
+      "id": "ref-011",
+      "title": "ref-011",
+      "originalUrl": null,
+      "source": {
+        "origin": "local-file",
+        "notes": null
+      },
+      "permissions": {
+        "status": "unknown",
+        "scope": null,
+        "evidence": null
+      },
+      "analysisStatus": "partial",
+      "timeReferences": [
+        {
+          "startSeconds": 0,
+          "endSeconds": 12.262,
+          "evidenceType": "frame",
+          "note": "Entradas de legenda, recortes e manchetes antes da entrevista."
+        },
+        {
+          "startSeconds": 12.262,
+          "endSeconds": 18.894,
+          "evidenceType": "frame",
+          "note": "Da entrevista à colagem, ao gráfico anotado e ao corte para reação."
+        },
+        {
+          "startSeconds": 82.04,
+          "endSeconds": 112.029,
+          "evidenceType": "frame",
+          "note": "Diagrama em etapas com entradas de caixas, relações e reação periférica."
+        }
+      ],
+      "analysisPath": "references/channels/fireship/analysis/ref-011.md",
+      "channelId": "fireship",
+      "localPath": "references/channels/fireship/videos/ref-011.mp4",
+      "durationSeconds": 324.754286,
+      "media": {
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "video": {
+          "index": 0,
+          "codec": "h264",
+          "width": 640,
+          "height": 360,
+          "fps": 23.976023976023978,
+          "frameRate": "24000/1001"
+        },
+        "audioTracks": [
+          {
+            "index": 1,
+            "codec": "aac",
+            "channels": 2,
+            "channelLayout": "stereo",
+            "sampleRateHz": 44100,
+            "bitRate": 95999,
+            "language": "eng",
+            "default": true
+          }
+        ]
+      },
+      "transcriptStatus": "pending"
+    },
+    {
+      "id": "ref-012",
+      "title": "ref-012",
+      "originalUrl": null,
+      "source": {
+        "origin": "local-file",
+        "notes": null
+      },
+      "permissions": {
+        "status": "unknown",
+        "scope": null,
+        "evidence": null
+      },
+      "analysisStatus": "partial",
+      "timeReferences": [
+        {
+          "startSeconds": 0,
+          "endSeconds": 9.259,
+          "evidenceType": "frame",
+          "note": "Recorte de arquivo, identificação, citação por blocos e colagem antes do gráfico."
+        },
+        {
+          "startSeconds": 9.259,
+          "endSeconds": 18.018,
+          "evidenceType": "frame",
+          "note": "Gráfico com sobreposição, corte para pessoa no computador e borrão de passagem."
+        },
+        {
+          "startSeconds": 80.038,
+          "endSeconds": 95.053,
+          "evidenceType": "frame",
+          "note": "Sequência de gráficos com realces e corte para chamada escrita."
+        }
+      ],
+      "analysisPath": "references/channels/fireship/analysis/ref-012.md",
+      "channelId": "fireship",
+      "localPath": "references/channels/fireship/videos/ref-012.mp4",
+      "durationSeconds": 696.621859,
+      "media": {
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "video": {
+          "index": 0,
+          "codec": "h264",
+          "width": 640,
+          "height": 360,
+          "fps": 23.976023976023978,
+          "frameRate": "24000/1001"
+        },
+        "audioTracks": [
+          {
+            "index": 1,
+            "codec": "aac",
+            "channels": 2,
+            "channelLayout": "stereo",
+            "sampleRateHz": 44100,
+            "bitRate": 95999,
+            "language": "eng",
+            "default": true
+          }
+        ]
+      },
+      "transcriptStatus": "pending"
+    },
+    {
+      "id": "ref-015",
+      "title": "ref-015",
+      "originalUrl": null,
+      "source": {
+        "origin": "local-file",
+        "notes": null
+      },
+      "permissions": {
+        "status": "unknown",
+        "scope": null,
+        "evidence": null
+      },
+      "analysisStatus": "partial",
+      "timeReferences": [
+        {
+          "startSeconds": 9.443,
+          "endSeconds": 23.457,
+          "evidenceType": "frame",
+          "note": "Passagem por live action e apresentação de produto antes da narrativa ilustrada."
+        },
+        {
+          "startSeconds": 22.099048,
+          "endSeconds": 23.475714,
+          "evidenceType": "audio",
+          "note": "Maior intervalo de baixo nível da mixagem na abertura, medido a -45 dB e mínimo de 0,20 s."
+        },
+        {
+          "startSeconds": 23.457,
+          "endSeconds": 44.011,
+          "evidenceType": "frame",
+          "note": "Sala em plano de grupo, aproximação e mudança de expressões."
+        },
+        {
+          "startSeconds": 562.028,
+          "endSeconds": 592.025,
+          "evidenceType": "frame",
+          "note": "Mapa, documento, linhas de percurso e retorno como objeto de cena."
+        },
+        {
+          "startSeconds": 1016.983,
+          "endSeconds": 1036.002,
+          "evidenceType": "frame",
+          "note": "Alternância entre geografia regional e indivíduo no terreno."
+        },
+        {
+          "startSeconds": 2174.939,
+          "endSeconds": 2190.588,
+          "evidenceType": "frame",
+          "note": "Revisita ao mapa com mudança de estado e retorno ao terreno."
+        }
+      ],
+      "analysisPath": "references/channels/oversimplified/analysis/ref-015.md",
+      "channelId": "oversimplified",
+      "localPath": "references/channels/oversimplified/videos/ref-015.mp4",
+      "durationSeconds": 2322.506304,
+      "media": {
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "video": {
+          "index": 0,
+          "codec": "h264",
+          "width": 640,
+          "height": 360,
+          "fps": 29.97002997002997,
+          "frameRate": "30000/1001"
+        },
+        "audioTracks": [
+          {
+            "index": 1,
+            "codec": "aac",
+            "channels": 2,
+            "channelLayout": "stereo",
+            "sampleRateHz": 44100,
+            "bitRate": 128000,
+            "language": "eng",
+            "default": true
+          }
+        ]
+      },
+      "transcriptStatus": "pending"
+    },
+    {
+      "id": "ref-013",
+      "title": "ref-013",
+      "originalUrl": null,
+      "source": {
+        "origin": "local-file",
+        "notes": null
+      },
+      "permissions": {
+        "status": "unknown",
+        "scope": null,
+        "evidence": null
+      },
+      "analysisStatus": "partial",
+      "timeReferences": [
+        {
+          "startSeconds": 2.167,
+          "endSeconds": 10.083,
+          "evidenceType": "frame",
+          "note": "Troca para preto, crescimento da identificação e entrada da figura em branco."
+        },
+        {
+          "startSeconds": 2.117891,
+          "endSeconds": 2.359637,
+          "evidenceType": "audio",
+          "note": "Intervalo de baixo nível da mixagem perto da troca para preto, medido a -45 dB e mínimo de 0,20 s."
+        },
+        {
+          "startSeconds": 14.792,
+          "endSeconds": 19.958,
+          "evidenceType": "frame",
+          "note": "Entrada das quatro fotos e corte para composição de exagero."
+        },
+        {
+          "startSeconds": 218.917,
+          "endSeconds": 240,
+          "evidenceType": "frame",
+          "note": "Escala de objeto, anotação periférica e reação em enquadramentos distintos."
+        },
+        {
+          "startSeconds": 410,
+          "endSeconds": 434,
+          "evidenceType": "frame",
+          "note": "Passagem da cena de escrita para palavras isoladas e reação."
+        }
+      ],
+      "analysisPath": "references/channels/sam-onella-academy/analysis/ref-013.md",
+      "channelId": "sam-onella-academy",
+      "localPath": "references/channels/sam-onella-academy/videos/ref-013.mp4",
+      "durationSeconds": 546.295873,
+      "media": {
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "video": {
+          "index": 0,
+          "codec": "h264",
+          "width": 640,
+          "height": 360,
+          "fps": 24,
+          "frameRate": "24/1"
+        },
+        "audioTracks": [
+          {
+            "index": 1,
+            "codec": "aac",
+            "channels": 2,
+            "channelLayout": "stereo",
+            "sampleRateHz": 44100,
+            "bitRate": 95999,
+            "language": "eng",
+            "default": true
+          }
+        ]
+      },
+      "transcriptStatus": "pending"
+    },
+    {
+      "id": "ref-014",
+      "title": "ref-014",
+      "originalUrl": null,
+      "source": {
+        "origin": "local-file",
+        "notes": null
+      },
+      "permissions": {
+        "status": "unknown",
+        "scope": null,
+        "evidence": null
+      },
+      "analysisStatus": "partial",
+      "timeReferences": [
+        {
+          "startSeconds": 7.542,
+          "endSeconds": 10.708,
+          "evidenceType": "frame",
+          "note": "Da figura isolada ao plano de paisagem, em quadros adjacentes."
+        },
+        {
+          "startSeconds": 10.708,
+          "endSeconds": 29.5,
+          "evidenceType": "frame",
+          "note": "Mudanças internas na paisagem e passagem a duas comparações em formato repetido."
+        },
+        {
+          "startSeconds": 114,
+          "endSeconds": 125.833,
+          "evidenceType": "frame",
+          "note": "Cena com detalhe ampliado e transição para novo verbete."
+        },
+        {
+          "startSeconds": 168,
+          "endSeconds": 185.333,
+          "evidenceType": "frame",
+          "note": "Fonte escrita, palavras isoladas, foto e reação ilustrada."
+        }
+      ],
+      "analysisPath": "references/channels/sam-onella-academy/analysis/ref-014.md",
+      "channelId": "sam-onella-academy",
+      "localPath": "references/channels/sam-onella-academy/videos/ref-014.mp4",
+      "durationSeconds": 413.431293,
+      "media": {
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "video": {
+          "index": 0,
+          "codec": "h264",
+          "width": 640,
+          "height": 360,
+          "fps": 24,
+          "frameRate": "24/1"
+        },
+        "audioTracks": [
+          {
+            "index": 1,
+            "codec": "aac",
+            "channels": 2,
+            "channelLayout": "stereo",
+            "sampleRateHz": 44100,
+            "bitRate": 128009,
+            "language": "eng",
+            "default": true
+          }
+        ]
+      },
+      "transcriptStatus": "pending"
+    },
+    {
+      "id": "ref-007",
+      "title": "ref-007",
+      "originalUrl": null,
+      "source": {
+        "origin": "local-file",
+        "notes": null
+      },
+      "permissions": {
+        "status": "unknown",
+        "scope": null,
+        "evidence": null
+      },
+      "analysisStatus": "partial",
+      "timeReferences": [
+        {
+          "startSeconds": 0,
+          "endSeconds": 6.833,
+          "evidenceType": "frame",
+          "note": "Grade inicial, entrada no capítulo, corredor e mudança para localização geográfica."
+        },
+        {
+          "startSeconds": 20.967,
+          "endSeconds": 29.5,
+          "evidenceType": "frame",
+          "note": "Detalhes do corredor e mudança de expressão no retorno da figura."
+        },
+        {
+          "startSeconds": 294,
+          "endSeconds": 309.9,
+          "evidenceType": "frame",
+          "note": "Diagrama, retorno à grade e passagem para o capítulo seguinte."
+        }
+      ],
+      "analysisPath": "references/channels/the-paint-explainer/analysis/ref-007.md",
+      "channelId": "the-paint-explainer",
+      "localPath": "references/channels/the-paint-explainer/videos/ref-007.mp4",
+      "durationSeconds": 669.384853,
+      "media": {
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "video": {
+          "index": 0,
+          "codec": "h264",
+          "width": 640,
+          "height": 360,
+          "fps": 30,
+          "frameRate": "30/1"
+        },
+        "audioTracks": [
+          {
+            "index": 1,
+            "codec": "aac",
+            "channels": 2,
+            "channelLayout": "stereo",
+            "sampleRateHz": 44100,
+            "bitRate": 95999,
+            "language": "eng",
+            "default": true
+          }
+        ]
+      },
+      "transcriptStatus": "pending"
+    },
+    {
+      "id": "ref-008",
+      "title": "ref-008",
+      "originalUrl": null,
+      "source": {
+        "origin": "local-file",
+        "notes": null
+      },
+      "permissions": {
+        "status": "unknown",
+        "scope": null,
+        "evidence": null
+      },
+      "analysisStatus": "partial",
+      "timeReferences": [
+        {
+          "startSeconds": 0,
+          "endSeconds": 11.7,
+          "evidenceType": "frame",
+          "note": "Quadro de zonas, aproximação, foto e entrada no desenho."
+        },
+        {
+          "startSeconds": 11.7,
+          "endSeconds": 29.5,
+          "evidenceType": "frame",
+          "note": "Alternância de perfil ilustrado, corte, vista ampla e rótulos."
+        },
+        {
+          "startSeconds": 405.4,
+          "endSeconds": 428,
+          "evidenceType": "frame",
+          "note": "Retorno ao painel inicial e progressão visual de um novo verbete."
+        }
+      ],
+      "analysisPath": "references/channels/the-paint-explainer/analysis/ref-008.md",
+      "channelId": "the-paint-explainer",
+      "localPath": "references/channels/the-paint-explainer/videos/ref-008.mp4",
+      "durationSeconds": 917.582948,
+      "media": {
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "video": {
+          "index": 0,
+          "codec": "h264",
+          "width": 640,
+          "height": 360,
+          "fps": 30,
+          "frameRate": "30/1"
+        },
+        "audioTracks": [
+          {
+            "index": 1,
+            "codec": "aac",
+            "channels": 2,
+            "channelLayout": "stereo",
+            "sampleRateHz": 44100,
+            "bitRate": 95999,
+            "language": "eng",
+            "default": true
+          }
+        ]
+      },
+      "transcriptStatus": "pending"
+    }
+  ]
+}

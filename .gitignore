@@ -5,6 +5,13 @@ dist/
 coverage/
 *.tsbuildinfo
 *.log
+*.tmp
+*.temp
+*.part
+*.crdownload
+*.swp
+*.bak
+*~
 
 # Credenciais
 .env
@@ -15,23 +22,39 @@ coverage/
 /output/*
 !/output/.gitkeep
 /.local-media/
-*.mp3
-*.wav
-*.flac
-*.aac
-*.m4a
-*.ogg
-*.opus
-*.aif
-*.aiff
-*.mp4
-*.mov
-*.mkv
-*.webm
-*.avi
-*.m4v
-*.mpeg
-*.mpg
+*.[mM][pP]3
+*.[wW][aA][vV]
+*.[fF][lL][aA][cC]
+*.[aA][aA][cC]
+*.[mM]4[aA]
+*.[oO][gG][gG]
+*.[oO][pP][uU][sS]
+*.[aA][iI][fF]
+*.[aA][iI][fF][fF]
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[mM][kK][vV]
+*.[wW][eE][bB][mM]
+*.[aA][vV][iI]
+*.[mM]4[vV]
+*.[mM][pP][eE][gG]
+*.[mM][pP][gG]
+
+# Biblioteca de referências externas
+/references/channels/*/*
+!/references/channels/*/videos/
+!/references/channels/*/frames/
+!/references/channels/*/transcripts/
+!/references/channels/*/analysis/
+/references/channels/*/videos/*
+!/references/channels/*/videos/.gitkeep
+/references/channels/*/frames/*
+!/references/channels/*/frames/.gitkeep
+/references/channels/*/transcripts/*
+!/references/channels/*/transcripts/.gitkeep
+/references/channels/*/analysis/*
+!/references/channels/*/analysis/.gitkeep
+!/references/channels/*/analysis/*.md
 
 # Arquivos do sistema operacional
 .DS_Store

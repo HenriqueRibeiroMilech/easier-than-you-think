@@ -1,5 +1,9 @@
 {
   "languages": ["pt-BR", "en-US", "es"],
+  "guidelines": {
+    "visual": "guidelines.md",
+    "audiovisual": "audiovisual-guidelines.md"
+  },
   "character": {
     "neutral": "character/character-neutral.png",
     "turnaround": "character/character-turnaround.png",

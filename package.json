@@ -11,7 +11,9 @@
     "lint": "eslint . --max-warnings 0",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "reference:scan": "node scripts/references/cli.ts scan",
+    "reference:prepare": "node scripts/references/cli.ts prepare"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

@@ -2,9 +2,16 @@
 
 ## Escopo desta etapa
 
-- Limite a Etapa 3 à identidade visual. Inspecione e preserve os materiais aprovados, formalize o pato antropomórfico como personagem oficial dos três canais e documente o manual, a paleta, a tipografia e o manifesto. Obtenha fontes gratuitas de origem oficial com suas licenças. Aguarde autorização antes de iniciar outra etapa.
-- Deixe para etapas posteriores a instalação do Remotion, o motor de edição, a implementação do personagem em SVG, as animações, a criação de imagens ou vídeos, as integrações externas e a implementação das skills. Nesta etapa, abstenha-se de instalar MCPs ou plugins, fazer chamadas pagas, criar aplicações web e repositórios remotos ou executar push.
+- Limite a Etapa 4 às skills de produção, à biblioteca de referências e à documentação da identidade audiovisual, incluindo o planejamento do backlog. Preserve os materiais aprovados e use o [manual da marca](brand/guidelines.md) como autoridade visual e o [manual audiovisual](brand/audiovisual-guidelines.md) como autoridade de roteiro, atuação, montagem, voz e som.
+- Aguarde autorização para implementar ferramentas de análise audiovisual ou avançar à próxima etapa. Nesta etapa, ficam fora do escopo a instalação de Remotion, React, Zod, plugins e MCPs externos, o motor de edição, o personagem SVG, as integrações com Higgsfield e ElevenLabs, as chamadas pagas e o download de vídeos de terceiros. Commit e push dependem de solicitação explícita.
 - Confira o estado do repositório e leia arquivos existentes antes de alterá-los. Preserve mudanças do usuário. Use `.gitkeep` somente em diretórios vazios cuja estrutura precise ser versionada.
+
+## Seleção de skills
+
+- Selecione em [`.agents/skills/`](.agents/skills/) as skills cujas descrições correspondam à entrega solicitada. Use o [fluxo entre skills](docs/skills-workflow.md) para localizar a responsável e o material de entrada.
+- Leia as referências da skill selecionada conforme a tarefa. Para uma revisão pontual, parta da etapa e dos materiais disponíveis. Registre verificações pendentes quando faltar ferramenta ou evidência.
+- Use a [biblioteca de referências](references/README.md) para técnicas e análises originais. Preserve os insumos de terceiros fora do Git e registre a cobertura das análises.
+- Escolha as técnicas pela função da cena. Consulte o [catálogo de técnicas](references/techniques/catalog.json) para localizar evidências e o [backlog](docs/animation-backlog.md) para priorizar trabalho quando a implementação estiver autorizada.
 
 ## Arquitetura
 

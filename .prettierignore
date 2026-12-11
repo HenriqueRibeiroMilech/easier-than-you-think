@@ -3,3 +3,6 @@ coverage/
 dist/
 output/
 pnpm-lock.yaml
+references/channels/*/frames/
+references/channels/*/transcripts/
+references/channels/*/videos/

@@ -1,0 +1,962 @@
+{
+  "schemaVersion": 1,
+  "referenceCatalog": "../catalog.json",
+  "primaryChannelId": "bem-facil-na-real",
+  "techniques": [
+    {
+      "id": "edit-guided-focus",
+      "name": "Foco guiado em uma evidência",
+      "category": "editing",
+      "description": "Preserve a fonte visível e destaque a menor região que sustenta a afirmação. Use recorte, contraste, contorno ou seta em etapas. Deixe o contexto e a atribuição reaparecerem sempre que a leitura precisar deles.",
+      "narrativePurpose": "Levar o olhar até a relação que importa e permitir o cotejo com a fonte.",
+      "pattern": "crossChannel",
+      "priority": "p1",
+      "complexity": "medium",
+      "confidence": "high",
+      "externalGeneration": "none",
+      "proposedLibraryItems": [
+        {
+          "id": "EvidencePanel",
+          "kind": "component"
+        },
+        {
+          "id": "FocusOverlay",
+          "kind": "component"
+        }
+      ],
+      "documentation": "editing.md#edit-guided-focus",
+      "references": [
+        {
+          "videoId": "ref-001",
+          "startSeconds": 0,
+          "endSeconds": 3.1,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "A matéria recebe recorte e duas camadas de texto."
+        },
+        {
+          "videoId": "ref-002",
+          "startSeconds": 348.1,
+          "endSeconds": 362.967,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "A tabela ganha colunas e setas para orientar a leitura."
+        },
+        {
+          "videoId": "ref-012",
+          "startSeconds": 80.038,
+          "endSeconds": 95.053,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Gráficos sucessivos recebem destaques localizados."
+        },
+        {
+          "videoId": "ref-015",
+          "startSeconds": 566.032,
+          "endSeconds": 578.011,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "O documento é marcado enquanto o traçado se desenvolve no mapa."
+        }
+      ]
+    },
+    {
+      "id": "edit-layered-reveal",
+      "name": "Revelação dentro de uma composição estável",
+      "category": "editing",
+      "description": "Mantenha o quadro base e acrescente, substitua ou retire uma camada por vez quando a informação mudar. Use a permanência de posição para facilitar a comparação entre estados.",
+      "narrativePurpose": "Controlar a ordem de leitura e dar movimento sem perder a referência espacial.",
+      "pattern": "crossChannel",
+      "priority": "p1",
+      "complexity": "low",
+      "confidence": "high",
+      "externalGeneration": "none",
+      "proposedLibraryItems": [
+        {
+          "id": "LayeredReveal",
+          "kind": "component"
+        }
+      ],
+      "documentation": "editing.md#edit-layered-reveal",
+      "references": [
+        {
+          "videoId": "ref-001",
+          "startSeconds": 22.667,
+          "endSeconds": 27.8,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Papel e posição de leitura persistem durante sucessivas trocas de ícones e rótulos."
+        },
+        {
+          "videoId": "ref-003",
+          "startSeconds": 17.433,
+          "endSeconds": 29.5,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "A moldura do telefone permanece enquanto mudam os conteúdos e as chamadas."
+        },
+        {
+          "videoId": "ref-006",
+          "startSeconds": 2.933,
+          "endSeconds": 9.333,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "A lista se completa e o ícone lateral troca de acordo com o item."
+        },
+        {
+          "videoId": "ref-011",
+          "startSeconds": 82.04,
+          "endSeconds": 112.029,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Caixas, setas e rótulos surgem sobre a mesma base."
+        }
+      ]
+    },
+    {
+      "id": "edit-motivated-reframe",
+      "name": "Reenquadramento orientado pela ação",
+      "category": "editing",
+      "description": "Escolha plano aberto para situar, detalhe para ler e close quando a reação passar a carregar informação. Preserve uma âncora espacial, como a posição de um objeto ou de um olhar, ao mudar a escala.",
+      "narrativePurpose": "Trocar a função do plano com clareza, mantendo continuidade de espaço e ação.",
+      "pattern": "crossChannel",
+      "priority": "p1",
+      "complexity": "medium",
+      "confidence": "high",
+      "externalGeneration": "none",
+      "proposedLibraryItems": [
+        {
+          "id": "CameraFrame",
+          "kind": "component"
+        }
+      ],
+      "documentation": "editing.md#edit-motivated-reframe",
+      "references": [
+        {
+          "videoId": "ref-001",
+          "startSeconds": 18.4,
+          "endSeconds": 20.4,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Do telefone em vista superior, corta para o rosto. O close cresce com o ambiente ao fundo."
+        },
+        {
+          "videoId": "ref-004",
+          "startSeconds": 4.5,
+          "endSeconds": 13.208,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "O recorte aproxima duas figuras e coloca gestos de reação no centro."
+        },
+        {
+          "videoId": "ref-008",
+          "startSeconds": 5.9,
+          "endSeconds": 11.7,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "O painel geral é ampliado e antecede a foto e o novo plano de detalhe."
+        }
+      ]
+    },
+    {
+      "id": "edit-marked-section-transition",
+      "name": "Transição gráfica que marca mudança de situação",
+      "category": "editing",
+      "description": "Use um marcador gráfico reconhecível para uma mudança de situação quando locais ou tempos sucessivos possam se confundir. O marcador pode ser um quadro, um corte gráfico ou uma mudança breve de estado.",
+      "narrativePurpose": "Sinalizar a emenda entre situações de uma série curta de exemplos.",
+      "pattern": "isolated",
+      "priority": "p3",
+      "complexity": "low",
+      "confidence": "medium",
+      "externalGeneration": "none",
+      "proposedLibraryItems": [],
+      "documentation": "editing.md#edit-marked-section-transition",
+      "references": [
+        {
+          "videoId": "ref-004",
+          "startSeconds": 13.25,
+          "endSeconds": 13.667,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Primeira interrupção gráfica verificada entre ambientes."
+        },
+        {
+          "videoId": "ref-004",
+          "startSeconds": 21.625,
+          "endSeconds": 22.042,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "O mesmo tipo de interrupção ocorre entre a loja e a praça."
+        }
+      ]
+    },
+    {
+      "id": "humor-material-and-scale-contrast",
+      "name": "Contraste entre o desenho e um objeto realista",
+      "category": "humor",
+      "description": "Estabeleça uma situação legível e dê peso à quebra com um objeto de acabamento ou escala diferente. Deixe a reação do pato apontar a incongruência depois que o objeto puder ser entendido.",
+      "narrativePurpose": "Tornar um erro, uma desproporção ou uma consequência absurda visível em uma única situação.",
+      "pattern": "crossChannel",
+      "priority": "p1",
+      "complexity": "medium",
+      "confidence": "high",
+      "externalGeneration": "conditional",
+      "proposedLibraryItems": [
+        {
+          "id": "DuckReaction",
+          "kind": "animation"
+        },
+        {
+          "id": "PropAnchor",
+          "kind": "component"
+        }
+      ],
+      "documentation": "humor.md#humor-material-and-scale-contrast",
+      "references": [
+        {
+          "videoId": "ref-001",
+          "startSeconds": 3.133,
+          "endSeconds": 6.5,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Objeto realista, gesto recortado e efeito gráfico aparecem junto à figura 2D, antes do corte de reação."
+        },
+        {
+          "videoId": "ref-005",
+          "startSeconds": 11,
+          "endSeconds": 16.667,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Uma camada de acabamento e escala diferentes interrompe uma cena com figuras lineares."
+        },
+        {
+          "videoId": "ref-011",
+          "startSeconds": 12.262,
+          "endSeconds": 18.852,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "A entrevista recebe múltiplos recortes e imagens de hardware antes de passar ao gráfico."
+        }
+      ]
+    },
+    {
+      "id": "humor-delayed-second-reveal",
+      "name": "Revelação tardia com reação contida",
+      "category": "humor",
+      "description": "Deixe a primeira informação formar uma expectativa. Preserve um espaço para a segunda e faça a reação mudar quando o contraste se torna legível.",
+      "narrativePurpose": "Construir humor seco ou surpresa por ordem de apresentação.",
+      "pattern": "withinChannel",
+      "priority": "p2",
+      "complexity": "low",
+      "confidence": "medium",
+      "externalGeneration": "none",
+      "proposedLibraryItems": [
+        {
+          "id": "DuckReaction",
+          "kind": "animation"
+        }
+      ],
+      "documentation": "humor.md#humor-delayed-second-reveal",
+      "references": [
+        {
+          "videoId": "ref-009",
+          "startSeconds": 194.067,
+          "endSeconds": 205.333,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "A comparação começa com um lado preenchido e ganha o contraste depois."
+        },
+        {
+          "videoId": "ref-010",
+          "startSeconds": 459.833,
+          "endSeconds": 468.733,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "A figura mantém pose semelhante entre amostras antes da entrada tardia da foto."
+        }
+      ]
+    },
+    {
+      "id": "humor-annotation-reframes-meaning",
+      "name": "Anotação que altera a leitura",
+      "category": "humor",
+      "description": "Adicione uma nota, risco, etiqueta ou palavra em escala maior quando ela recontextualizar o que o público já viu. Use a reação como consequência do novo sentido.",
+      "narrativePurpose": "Questionar uma promessa, expor uma contradição ou tornar literal um detalhe absurdo.",
+      "pattern": "crossChannel",
+      "priority": "p2",
+      "complexity": "low",
+      "confidence": "medium",
+      "externalGeneration": "none",
+      "proposedLibraryItems": [
+        {
+          "id": "FocusOverlay",
+          "kind": "component"
+        }
+      ],
+      "documentation": "humor.md#humor-annotation-reframes-meaning",
+      "references": [
+        {
+          "videoId": "ref-001",
+          "startSeconds": 25.8,
+          "endSeconds": 27.8,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Rótulos sucessivos convertem símbolos em cargos num anúncio cômico."
+        },
+        {
+          "videoId": "ref-009",
+          "startSeconds": 25.5,
+          "endSeconds": 27.367,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Riscos negam a leitura anterior antes da passagem ao gráfico."
+        },
+        {
+          "videoId": "ref-013",
+          "startSeconds": 418.208,
+          "endSeconds": 434,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Palavras isoladas ganham escala e a figura passa a apontar para elas."
+        }
+      ]
+    },
+    {
+      "id": "story-evidence-to-model",
+      "name": "Da evidência ao modelo explicativo",
+      "category": "storytelling",
+      "description": "Apresente um registro concreto, destaque o elemento relevante e passe para uma representação que deixe a relação mais visível. Se necessário, retorne ao registro para mostrar a consequência da leitura.",
+      "narrativePurpose": "Converter uma ocorrência documentada em uma explicação que o espectador possa acompanhar e conferir.",
+      "pattern": "crossChannel",
+      "priority": "p1",
+      "complexity": "medium",
+      "confidence": "high",
+      "externalGeneration": "conditional",
+      "proposedLibraryItems": [
+        {
+          "id": "EvidencePanel",
+          "kind": "component"
+        }
+      ],
+      "documentation": "storytelling.md#story-evidence-to-model",
+      "references": [
+        {
+          "videoId": "ref-001",
+          "startSeconds": 274,
+          "endSeconds": 285.167,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "O quadro alterna o objeto inteiro e suas peças para representar o todo e as partes."
+        },
+        {
+          "videoId": "ref-006",
+          "startSeconds": 278.567,
+          "endSeconds": 291,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Tabela de lacunas, busca ilustrada e retorno à tabela."
+        },
+        {
+          "videoId": "ref-008",
+          "startSeconds": 8.967,
+          "endSeconds": 24.5,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "A foto antecede um desenho em perfil e um corte ilustrado."
+        },
+        {
+          "videoId": "ref-015",
+          "startSeconds": 562.028,
+          "endSeconds": 592.025,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Documento e mapa funcionam juntos antes de o resultado ganhar a tela inteira."
+        }
+      ]
+    },
+    {
+      "id": "story-aligned-comparison",
+      "name": "Comparação com escala e variáveis explícitas",
+      "category": "storytelling",
+      "description": "Dê a duas opções posições e unidades consistentes. Mude uma variável por vez, usando objetos, tabela ou ícone para preservar a correspondência entre categorias.",
+      "narrativePurpose": "Ajudar o espectador a perceber uma diferença e entender o que a produz.",
+      "pattern": "crossChannel",
+      "priority": "p1",
+      "complexity": "medium",
+      "confidence": "high",
+      "externalGeneration": "none",
+      "proposedLibraryItems": [
+        {
+          "id": "ComparisonPanel",
+          "kind": "component"
+        }
+      ],
+      "documentation": "storytelling.md#story-aligned-comparison",
+      "references": [
+        {
+          "videoId": "ref-001",
+          "startSeconds": 79.8,
+          "endSeconds": 92,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Tela dividida combina figuras distintas, relógios e etiquetas na mesma comparação."
+        },
+        {
+          "videoId": "ref-003",
+          "startSeconds": 502,
+          "endSeconds": 522.433,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Dois objetos e seus painéis distinguem categorias de custo."
+        },
+        {
+          "videoId": "ref-010",
+          "startSeconds": 2,
+          "endSeconds": 7.633,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Figuras ocupam alturas semelhantes com valores de ordens de grandeza diferentes."
+        },
+        {
+          "videoId": "ref-014",
+          "startSeconds": 23.375,
+          "endSeconds": 29.5,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Duas duplas sucessivas reaproveitam posição e seta."
+        }
+      ]
+    },
+    {
+      "id": "story-revisit-state",
+      "name": "Retorno a um modelo com estado atualizado",
+      "category": "storytelling",
+      "description": "Reapresente o mesmo mapa, objeto, cenário ou tabela em pontos distantes. Preserve a identidade visual do modelo e altere a variável que a história acaba de explicar.",
+      "narrativePurpose": "Mostrar transformação e fechar uma relação que a audiência já viu ser estabelecida.",
+      "pattern": "crossChannel",
+      "priority": "p2",
+      "complexity": "medium",
+      "confidence": "high",
+      "externalGeneration": "none",
+      "proposedLibraryItems": [
+        {
+          "id": "ComparisonPanel",
+          "kind": "component"
+        },
+        {
+          "id": "ModelState",
+          "kind": "data"
+        }
+      ],
+      "documentation": "storytelling.md#story-revisit-state",
+      "references": [
+        {
+          "videoId": "ref-001",
+          "startSeconds": 274,
+          "endSeconds": 285.167,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "A oficina apresenta o carro e suas peças."
+        },
+        {
+          "videoId": "ref-001",
+          "startSeconds": 759,
+          "endSeconds": 759,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "O carro reaparece como âncora visual da explicação."
+        },
+        {
+          "videoId": "ref-001",
+          "startSeconds": 1320,
+          "endSeconds": 1320,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Novo retorno ao carro durante o segmento de estúdio."
+        },
+        {
+          "videoId": "ref-015",
+          "startSeconds": 1016.983,
+          "endSeconds": 1036.002,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Alternância entre mapa regional e personagem no terreno."
+        },
+        {
+          "videoId": "ref-015",
+          "startSeconds": 2174.939,
+          "endSeconds": 2190.588,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "O mapa volta, muda de estado e retorna a uma cena no terreno."
+        }
+      ]
+    },
+    {
+      "id": "retention-visual-question",
+      "name": "Pergunta concreta na abertura",
+      "category": "retention",
+      "description": "Abra com uma ocorrência, contradição ou escolha visual que a pauta explicará. Faça a primeira demonstração confirmar a promessa num marco reconhecível.",
+      "narrativePurpose": "Dar uma razão identificável para acompanhar a explicação.",
+      "pattern": "withinChannel",
+      "priority": "p1",
+      "complexity": "low",
+      "confidence": "medium",
+      "externalGeneration": "none",
+      "proposedLibraryItems": [],
+      "documentation": "retention.md#retention-visual-question",
+      "references": [
+        {
+          "videoId": "ref-001",
+          "startSeconds": 0,
+          "endSeconds": 3.1,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Matéria em tela preparada para leitura."
+        },
+        {
+          "videoId": "ref-001",
+          "startSeconds": 30.667,
+          "endSeconds": 32,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "O título em duas linhas completa a formulação escrita do assunto."
+        },
+        {
+          "videoId": "ref-002",
+          "startSeconds": 5.5,
+          "endSeconds": 12.5,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Vários comentários convergem para uma pergunta em destaque."
+        },
+        {
+          "videoId": "ref-006",
+          "startSeconds": 2.933,
+          "endSeconds": 27.133,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Metas, notificações e avanço dos meses fazem a situação inicial ganhar consequência."
+        }
+      ]
+    },
+    {
+      "id": "retention-progress-checkpoint",
+      "name": "Marco visual de progresso",
+      "category": "retention",
+      "description": "Mostre em que parte da explicação o espectador está quando uma etapa se encerrar ou um verbete começar. Expresse o progresso pela informação já entregue.",
+      "narrativePurpose": "Reorientar o espectador em roteiros com partes reconhecíveis.",
+      "pattern": "crossChannel",
+      "priority": "p2",
+      "complexity": "low",
+      "confidence": "medium",
+      "externalGeneration": "none",
+      "proposedLibraryItems": [
+        {
+          "id": "ProgressCard",
+          "kind": "component"
+        }
+      ],
+      "documentation": "retention.md#retention-progress-checkpoint",
+      "references": [
+        {
+          "videoId": "ref-001",
+          "startSeconds": 408,
+          "endSeconds": 408,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Primeiro estado do mapa de etapas."
+        },
+        {
+          "videoId": "ref-001",
+          "startSeconds": 717,
+          "endSeconds": 717,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Mapa com a primeira etapa concluída."
+        },
+        {
+          "videoId": "ref-001",
+          "startSeconds": 786,
+          "endSeconds": 786,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Mapa com duas etapas concluídas e outra em destaque."
+        },
+        {
+          "videoId": "ref-007",
+          "startSeconds": 304,
+          "endSeconds": 306,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "A grade volta entre dois verbetes."
+        },
+        {
+          "videoId": "ref-008",
+          "startSeconds": 405.4,
+          "endSeconds": 408,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "O painel reaparece antes do novo verbete."
+        }
+      ]
+    },
+    {
+      "id": "retention-intermediate-answer",
+      "name": "Resposta intermediária materializada",
+      "category": "retention",
+      "description": "Entregue ao longo do percurso um resultado que responda a uma pergunta menor e continue útil quando a explicação avançar. Pode ser uma medição, uma decisão, uma simulação curta ou uma síntese visual.",
+      "narrativePurpose": "Tornar perceptível o que o espectador já pode compreender ou fazer antes do desfecho.",
+      "pattern": "withinChannel",
+      "priority": "p1",
+      "complexity": "low",
+      "confidence": "medium",
+      "externalGeneration": "none",
+      "proposedLibraryItems": [],
+      "documentation": "retention.md#retention-intermediate-answer",
+      "references": [
+        {
+          "videoId": "ref-001",
+          "startSeconds": 330,
+          "endSeconds": 338.733,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "A situação passa de tela de pagamento a grafismo, terminal e consequência na cena."
+        },
+        {
+          "videoId": "ref-002",
+          "startSeconds": 348.1,
+          "endSeconds": 362.967,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Tabela transforma categorias em contagem e depois em percentuais legíveis."
+        },
+        {
+          "videoId": "ref-006",
+          "startSeconds": 876.533,
+          "endSeconds": 882.433,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Escolha apresentada no menu e sequência de ações em diagrama."
+        }
+      ]
+    },
+    {
+      "id": "anim-pose-gaze-reaction",
+      "name": "Pose-chave, olhar e reação",
+      "category": "animation",
+      "description": "Organize a atuação em repouso, foco do olhar, pose de ação e reação. Comece pelos estados que mudam o sentido da cena e articule cabeça, pupilas, pálpebras, sobrancelhas, bico e asas conforme as pranchas oficiais.",
+      "narrativePurpose": "Dar intenção ao pato com movimentos legíveis e facilitar o ajuste de timing por cena.",
+      "pattern": "crossChannel",
+      "priority": "p1",
+      "complexity": "medium",
+      "confidence": "high",
+      "externalGeneration": "none",
+      "proposedLibraryItems": [
+        {
+          "id": "DuckRig",
+          "kind": "component"
+        },
+        {
+          "id": "DuckReaction",
+          "kind": "animation"
+        }
+      ],
+      "documentation": "animation.md#anim-pose-gaze-reaction",
+      "references": [
+        {
+          "videoId": "ref-001",
+          "startSeconds": 19.267,
+          "endSeconds": 20.4,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Mudança de feições e direção frontal formam um close de reação."
+        },
+        {
+          "videoId": "ref-001",
+          "startSeconds": 27.833,
+          "endSeconds": 29.6,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Braço junto à cabeça e nova entrada em primeiro plano."
+        },
+        {
+          "videoId": "ref-004",
+          "startSeconds": 4.5,
+          "endSeconds": 13.208,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Boca, inclinação e gesto mudam na aproximação."
+        },
+        {
+          "videoId": "ref-014",
+          "startSeconds": 7.542,
+          "endSeconds": 10.667,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "A figura muda o estado do braço mantendo a silhueta no quadro."
+        }
+      ]
+    },
+    {
+      "id": "anim-prop-anchoring",
+      "name": "Objeto em camada com ponto de contato",
+      "category": "animation",
+      "description": "Ancore um objeto ao gesto ou ao cenário. Defina seu ponto de contato, escala, perspectiva e ordem de camada para a composição parecer uma só.",
+      "narrativePurpose": "Fazer adereços 2D ou realistas participarem da ação e preservarem continuidade quando a câmera muda.",
+      "pattern": "withinChannel",
+      "priority": "p1",
+      "complexity": "medium",
+      "confidence": "high",
+      "externalGeneration": "conditional",
+      "proposedLibraryItems": [
+        {
+          "id": "PropAnchor",
+          "kind": "component"
+        }
+      ],
+      "documentation": "animation.md#anim-prop-anchoring",
+      "references": [
+        {
+          "videoId": "ref-001",
+          "startSeconds": 18.4,
+          "endSeconds": 19.233,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Telefone central com braço desenhado por cima da vista de mesa."
+        },
+        {
+          "videoId": "ref-003",
+          "startSeconds": 7.5,
+          "endSeconds": 17.4,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "O insert vertical fica preso à moldura do telefone enquanto a ação segue atrás."
+        },
+        {
+          "videoId": "ref-006",
+          "startSeconds": 0,
+          "endSeconds": 2.9,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "A figura divide o plano noturno com um copo e um gesto em destaque."
+        }
+      ]
+    },
+    {
+      "id": "anim-detail-inset",
+      "name": "Ampliação com vínculo à cena",
+      "category": "animation",
+      "description": "Mostre uma parte ampliada em uma janela ou máscara ligada ao ponto de origem. Mantenha referências de posição e escala quando elas forem necessárias à compreensão.",
+      "narrativePurpose": "Expor um detalhe sem perder a localização dentro do conjunto.",
+      "pattern": "crossChannel",
+      "priority": "p2",
+      "complexity": "medium",
+      "confidence": "high",
+      "externalGeneration": "none",
+      "proposedLibraryItems": [
+        {
+          "id": "DetailInset",
+          "kind": "component"
+        }
+      ],
+      "documentation": "animation.md#anim-detail-inset",
+      "references": [
+        {
+          "videoId": "ref-006",
+          "startSeconds": 280,
+          "endSeconds": 290.967,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "A lupa desloca o foco entre coluna e interface de busca."
+        },
+        {
+          "videoId": "ref-008",
+          "startSeconds": 11.7,
+          "endSeconds": 24.5,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Representações em perfil e corte isolam detalhes mantendo o assunto identificado."
+        },
+        {
+          "videoId": "ref-014",
+          "startSeconds": 114,
+          "endSeconds": 125.792,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Um recorte circular ligado ao objeto amplia um detalhe dentro da dramatização."
+        }
+      ]
+    },
+    {
+      "id": "anim-group-pose-variants",
+      "name": "Grupo com variantes de pose e destaque",
+      "category": "animation",
+      "description": "Distribua figuras secundárias em camadas e mantenha claras as figuras que conduzem uma ação. Varie postura e profundidade conforme a composição pedir, com reações em grupos apenas quando elas tiverem função.",
+      "narrativePurpose": "Dar escala social à cena e preservar a leitura de quem age ou reage.",
+      "pattern": "crossChannel",
+      "priority": "p3",
+      "complexity": "high",
+      "confidence": "medium",
+      "externalGeneration": "conditional",
+      "proposedLibraryItems": [],
+      "documentation": "animation.md#anim-group-pose-variants",
+      "references": [
+        {
+          "videoId": "ref-001",
+          "startSeconds": 8.233,
+          "endSeconds": 10.967,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Figuras em alturas diferentes organizadas no mesmo plano."
+        },
+        {
+          "videoId": "ref-004",
+          "startSeconds": 22.5,
+          "endSeconds": 29.5,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "O grupo permanece em lados do plano e gestos, texto e composição deslocam a ênfase."
+        },
+        {
+          "videoId": "ref-015",
+          "startSeconds": 23.457,
+          "endSeconds": 44.011,
+          "evidenceType": "frame",
+          "evidenceRole": "observation",
+          "note": "Uma sala cheia alterna estados de expressão com poucos protagonistas em foco."
+        }
+      ]
+    },
+    {
+      "id": "sound-scene-cue-map",
+      "name": "Mapa de eventos sonoros por cena",
+      "category": "sound-design",
+      "description": "Anote cada evento com função, gatilho de cena, duração, posição relativa, asset e origem. Relacione a fala a marcas próprias de cada idioma e mantenha identificadores compartilhados da cena.",
+      "narrativePurpose": "Dar à montagem pontos verificáveis para voz, gesto, revelação e passagem de cena.",
+      "pattern": "proposal",
+      "priority": "p1",
+      "complexity": "low",
+      "confidence": "low",
+      "externalGeneration": "none",
+      "proposedLibraryItems": [
+        {
+          "id": "SceneCue",
+          "kind": "data"
+        }
+      ],
+      "documentation": "sound-design.md#sound-scene-cue-map",
+      "references": [
+        {
+          "videoId": "ref-001",
+          "startSeconds": 18.4,
+          "endSeconds": 19.267,
+          "evidenceType": "frame",
+          "evidenceRole": "context",
+          "note": "A troca de enquadramento e a volta ao rosto são marcos visuais utilizáveis como exemplo."
+        },
+        {
+          "videoId": "ref-006",
+          "startSeconds": 18.7,
+          "endSeconds": 20.467,
+          "evidenceType": "frame",
+          "evidenceRole": "context",
+          "note": "O avanço do calendário fornece outros gatilhos visuais possíveis."
+        }
+      ]
+    },
+    {
+      "id": "sound-audition-reaction-gap",
+      "name": "Escuta comparativa de uma pausa de reação",
+      "category": "sound-design",
+      "description": "Teste uma pequena janela entre preparação, ação e reação. Compare voz contínua, pausa de locução com ambiência e redução do som de fundo conforme a necessidade de leitura.",
+      "narrativePurpose": "Dar espaço à consequência visual e verificar se voz e reação se completam.",
+      "pattern": "proposal",
+      "priority": "p2",
+      "complexity": "low",
+      "confidence": "low",
+      "externalGeneration": "none",
+      "proposedLibraryItems": [],
+      "documentation": "sound-design.md#sound-audition-reaction-gap",
+      "references": [
+        {
+          "videoId": "ref-001",
+          "startSeconds": 14.878435,
+          "endSeconds": 15.106417,
+          "evidenceType": "audio",
+          "evidenceRole": "measurement",
+          "note": "Baixo nível da mixagem junto à passagem do preto para a figura."
+        },
+        {
+          "videoId": "ref-002",
+          "startSeconds": 5.183832,
+          "endSeconds": 5.646327,
+          "evidenceType": "audio",
+          "evidenceRole": "measurement",
+          "note": "Baixo nível detectado perto da montagem de comentários."
+        },
+        {
+          "videoId": "ref-013",
+          "startSeconds": 2.117891,
+          "endSeconds": 2.359637,
+          "evidenceType": "audio",
+          "evidenceRole": "measurement",
+          "note": "Baixo nível da mixagem perto da troca inicial para preto."
+        },
+        {
+          "videoId": "ref-015",
+          "startSeconds": 22.099048,
+          "endSeconds": 23.475714,
+          "evidenceType": "audio",
+          "evidenceRole": "measurement",
+          "note": "Intervalo de baixo nível é parcialmente simultâneo à troca para o plano de grupo."
+        }
+      ]
+    },
+    {
+      "id": "sound-dialogue-first-mix",
+      "name": "Separação de voz, música e efeitos",
+      "category": "sound-design",
+      "description": "Trabalhe com voz, música, ambiente e efeitos em faixas separadas. Use ganho e automação em função da inteligibilidade. Um efeito ocupa o espaço da ação que ele reforça.",
+      "narrativePurpose": "Permitir revisão por idioma, proteger a leitura da locução e isolar problemas no render.",
+      "pattern": "proposal",
+      "priority": "p2",
+      "complexity": "medium",
+      "confidence": "low",
+      "externalGeneration": "none",
+      "proposedLibraryItems": [
+        {
+          "id": "AudioStems",
+          "kind": "data"
+        }
+      ],
+      "documentation": "sound-design.md#sound-dialogue-first-mix",
+      "references": [
+        {
+          "videoId": "ref-001",
+          "startSeconds": 5.667,
+          "endSeconds": 6.467,
+          "evidenceType": "frame",
+          "evidenceRole": "context",
+          "note": "Gesto e efeito visual fornecem um exemplo de ação com gatilho possível."
+        },
+        {
+          "videoId": "ref-004",
+          "startSeconds": 13.25,
+          "endSeconds": 13.667,
+          "evidenceType": "frame",
+          "evidenceRole": "context",
+          "note": "Mudança gráfica de situação oferece exemplo de passagem a avaliar."
+        },
+        {
+          "videoId": "ref-011",
+          "startSeconds": 12.262,
+          "endSeconds": 18.894,
+          "evidenceType": "frame",
+          "evidenceRole": "context",
+          "note": "Colagem e gráfico alternam rapidamente. O WAV disponível contém uma única faixa estéreo."
+        }
+      ]
+    }
+  ]
+}

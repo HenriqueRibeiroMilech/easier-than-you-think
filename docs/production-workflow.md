@@ -2,6 +2,8 @@
 
 O fluxo abaixo orienta as futuras etapas. A meta é trabalhar dois temas originais por semana e publicar duas versões longas por idioma, acompanhadas de três cortes verticais por vídeo longo.
 
+Use o [fluxo entre skills](skills-workflow.md) para identificar as responsabilidades e as entregas que ligam essas atividades.
+
 1. **Pauta e pesquisa.** Selecione o tema, defina a pergunta que o vídeo responde e registre fontes, afirmações verificáveis e referências em `research.md`. Use o Notion para planejamento editorial quando disponível.
 2. **Roteiro e storyboard.** Escreva o roteiro e estruture a ordem das cenas. Indique o que será reutilizado e onde entram personagem, gráficos, imagens, clipes, textos, movimentos de câmera e transições. Valide o storyboard antes da montagem.
 3. **Preparação dos assets.** Consulte o acervo do projeto e do episódio. Use o [manifesto da marca](../brand/manifest.json) para localizar a referência do pato e as versões de logo e banner de cada canal. Registre origem e licença. Para imagens ou clipes novos, estime o custo e siga a política de orçamento antes de usar Higgsfield.
