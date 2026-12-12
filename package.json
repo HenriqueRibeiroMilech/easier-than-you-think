@@ -23,6 +23,7 @@
     "render:ai-opening": "remotion render AiOpeningLandscape output/ai-opening-landscape.mp4 --codec=h264",
     "render:ai-opening:vertical": "remotion render AiOpeningPortrait output/ai-opening-portrait.mp4 --codec=h264",
     "test:storyboard": "node --test scripts/storyboard/storyboard.test.ts",
+    "test:character": "node --test scripts/character/*.test.ts",
     "reference:scan": "node scripts/references/cli.ts scan",
     "reference:prepare": "node scripts/references/cli.ts prepare",
     "reference:transcribe": "node scripts/references/cli.ts transcribe",

@@ -24,6 +24,8 @@ Consulte o [manual audiovisual](../../../brand/audiovisual-guidelines.md#estilo-
 
 Quando a cena depender do encaixe entre revelação e reação, anote o gatilho visual e a frase ou ação correspondente. Registre como estimados os tempos que ainda dependem da locução. [Timing cômico](../../../brand/audiovisual-guidelines.md#timing-cômico)
 
+Passe as marcas locais de ação ao renderizador React quando a cena usar o rig. Use o mesmo identificador na montagem completa e na cena isolada. Marque a narração externa e reserve eventos de visema para os trechos em que o pato fala. [Motor de storyboard](../../../docs/storyboard-engine.md) · [Contrato de fala](../../../docs/character-speech.md)
+
 ## Saída e critérios de qualidade
 
 Entregue `storyboard.json` compartilhado e a ligação com os dados locais por cena. A equipe deve conseguir identificar o que entra, o que acontece e quais materiais ou decisões ainda faltam para cada cena.

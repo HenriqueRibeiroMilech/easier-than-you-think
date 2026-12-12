@@ -20,6 +20,17 @@ Teste uma cena curta que tenha evidência, demonstração e reação do pato. Us
 
 No `SceneCue`, associe os retornos narrativos à marca da fala e à ação que devolve o foco ao objeto, com revisão por idioma. Para uma revelação tardia, compare o resultado com fala em curso e com um respiro curto. Teste o encaixe em prévia com a voz do projeto. [Retomada de uma objeção](../references/techniques/storytelling.md#story-answer-returning-objection) · [Revelação tardia](../references/techniques/humor.md#humor-delayed-second-reveal)
 
+### Estado após a auditoria da Etapa 6
+
+| Prioridade            | Disponível na biblioteca                                                                                                                                      | Próxima validação                                                                                                                                                |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Essenciais 1–3        | A abertura usa rig, olhar e gesto em dois formatos. A transferência de adereços entre asa e superfície foi validada na bancada de demonstração.               | Aplicar a transferência quando um objeto do episódio pedir contato com a asa.                                                                                    |
+| Essenciais 4–6        | `EvidencePanel`, `FocusOverlay`, `CameraFrame`, `LayeredReveal` e `ComparisonPanel` combináveis. A abertura já alterna contexto, detalhe da bandeja e reação. | Conferir origem, unidades, duração de leitura e reenquadramento em cenas que usem evidência de pesquisa.                                                         |
+| Essencial 7           | Marcos do motor de storyboard e amostragem de visemas fornecidos por cena e idioma, com pausas e cortes explícitos.                                           | Revisar com locução humana e textos localizados. Reconhecimento fonético automático permanece futuro.                                                            |
+| Importantes e futuras | `DetailInset`, diagramas progressivos, chaves de movimento, parallax, chapéu e jaleco.                                                                        | Avaliar uma segunda ocorrência real antes de extrair novos componentes de estado ou ampliar o figurino. Partículas e variantes de grupos continuam situacionais. |
+
+[API e demonstrações da biblioteca](animation-library.md) · [Marcas de fala por idioma](character-speech.md) · [Auditoria do personagem](character-animation-audit.md)
+
 ## Importantes para produção regular
 
 Use os resultados do piloto e uma segunda ocorrência real antes de generalizar os controles. Registre ajustes de tempo, recorte e assets pelo identificador da cena.

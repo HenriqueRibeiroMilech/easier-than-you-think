@@ -20,6 +20,7 @@ Para voz editorial e atuação, consulte o [manual audiovisual](../../../brand/a
 1. Compare silhueta, proporções e contorno com a pose neutra e as vistas oficiais. Preserve corpo branco, bico e pés amarelos, sobrancelhas expressivas e traço 2D mesmo com figurino ou fotografia.
 2. Escolha expressões e gestos que transmitam a intenção do pato questionador, impaciente, inteligente e sarcástico. Confira como o humor funciona no idioma da peça.
 3. Aplique as funções da paleta e da tipografia previstas no manual. Confira o contraste, o recorte e a variante de marca do canal no tamanho de uso.
+4. Ao revisar SVG animado, compare a vista em repouso e um quadro de ação com a prancha correspondente. Confira os traços reconhecíveis após recorte, figurino ou sobreposição de adereço. [Rig e referências](../../../docs/character-rig.md) · [Auditoria visual](../../../docs/character-animation-audit.md)
 
 ## Saída e critérios de qualidade
 

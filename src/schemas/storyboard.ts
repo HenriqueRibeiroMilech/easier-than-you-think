@@ -1,7 +1,7 @@
 import { z } from 'zod';
 
 export const sceneIdSchema = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
-const languageSchema = z.enum(['pt-BR', 'en-US', 'es']);
+export const languageSchema = z.enum(['pt-BR', 'en-US', 'es']);
 const formatSchema = z.enum(['landscape', 'portrait']);
 const frame = z.int().nonnegative();
 const frameCount = z.int().positive();

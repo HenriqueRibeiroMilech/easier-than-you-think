@@ -7,11 +7,21 @@ import {
   useVideoConfig,
 } from 'remotion';
 import palette from '../../brand/colors/palette.json' with { type: 'json' };
+import {
+  changeGaze,
+  composeDuckMotion,
+  judgmentLook,
+  naturalBlink,
+  pointAtObject,
+  tiltHead,
+} from '../animations/character/index.ts';
 import { AnimatedText } from '../components/animated-text.tsx';
-import { BrandDuck } from '../components/brand-duck.tsx';
-import { brandDuckExpressions } from '../components/brand-media.ts';
+import {
+  DuckRig,
+  holdDuckMouth,
+  restingMouth,
+} from '../components/character/duck-rig.tsx';
 import { CameraFrame, SceneFrame } from '../components/scene-frame.tsx';
-import { SceneImage } from '../components/scene-image.tsx';
 import { LayeredReveal } from '../components/scene-timing.tsx';
 import { VisualLayer, type LayerBox } from '../components/visual-layer.tsx';
 import type { PreparedScene } from '../compositions/storyboard-plan.ts';
@@ -29,15 +39,15 @@ const wide = {
   exhibit: { x: 970, y: 405, width: 705, height: 470 },
   model: { x: 811, y: 205, width: 985, height: 508 },
   modelTitle: { x: 109, y: 165, width: 666, height: 244 },
-  modelDuck: { x: 45, y: 402, width: 350, height: 385 },
-  modelPrinter: { x: 320, y: 508, width: 440, height: 300 },
+  modelDuck: { x: 45, y: 464, width: 350, height: 385 },
+  modelPrinter: { x: 320, y: 560, width: 440, height: 300 },
   definition: { x: 845, y: 735, width: 905, height: 112 },
 };
 
 const tall: typeof wide = {
   worktop: 1320,
   monitor: { x: 99, y: 273, width: 882, height: 327 },
-  duck: { x: 32, y: 657, width: 660, height: 733 },
+  duck: { x: 16, y: 689, width: 596, height: 686 },
   printer: { x: 469, y: 977, width: 570, height: 411 },
   detail: { x: 36, y: 573, width: 1008, height: 755 },
   evidence: { x: 102, y: 377, width: 776, height: 130 },
@@ -220,20 +230,69 @@ function OpeningTray({
   return <PrinterArt opening={opening} paper={frame >= reveal} />;
 }
 
-function ReactionCrop({ width }: { width: number }) {
-  const scale = width / 281;
+const restingBill = holdDuckMouth(restingMouth);
+const fittedDuck = {
+  position: 'absolute',
+  inset: 0,
+  width: '100%',
+  height: '100%',
+} as const;
+
+function DeskDuck({ cut }: { cut: number }) {
+  const frame = useCurrentFrame();
+  const pose = composeDuckMotion('three-quarter', frame, [
+    changeGaze({
+      start: Math.max(0, cut - 27),
+      duration: 21,
+      target: [0.85, 0.27],
+    }),
+    naturalBlink({ start: Math.max(0, cut - 52) }),
+  ]);
   return (
-    <SceneImage
-      path={brandDuckExpressions}
-      alt="Pato com expressão debochada"
+    <DuckRig
+      view="three-quarter"
+      pose={pose}
+      mouth={restingBill}
+      style={fittedDuck}
+    />
+  );
+}
+
+function ReactionCrop({
+  width,
+  punchline,
+}: {
+  width: number;
+  punchline: number;
+}) {
+  const frame = useCurrentFrame();
+  const scale = width / 420;
+  const pose = composeDuckMotion(
+    'three-quarter',
+    frame,
+    [
+      judgmentLook({
+        start: punchline,
+        duration: 44,
+        direction: 1,
+        intensity: 0.85,
+      }),
+      naturalBlink({ start: punchline + 21 }),
+    ],
+    { expression: 'debochado' },
+  );
+  return (
+    <DuckRig
+      view="three-quarter"
+      label="Pato com expressão debochada"
+      pose={pose}
+      mouth={restingBill}
       style={{
         position: 'absolute',
-        left: -310 * scale,
-        top: -24 * scale,
-        width: 1199 * scale,
-        height: 1312 * scale,
-        objectFit: 'fill',
-        mixBlendMode: 'multiply',
+        left: -39 * scale,
+        top: 4,
+        width: 450 * scale,
+        height: 620 * scale,
       }}
     />
   );
@@ -247,7 +306,7 @@ export function PrintContradiction({ scene }: { scene: PreparedScene }) {
   const cut = events['tray-cut'];
   const reaction = events['reaction-cut'];
   const portraitFrame = layout.reaction;
-  const photoInset: LayerBox = {
+  const faceInset: LayerBox = {
     x: 27,
     y: 27,
     width: portraitFrame.width - 54,
@@ -294,7 +353,7 @@ export function PrintContradiction({ scene }: { scene: PreparedScene }) {
               easing: 'ease-out',
             }}
           >
-            <BrandDuck />
+            <DeskDuck cut={cut} />
           </VisualLayer>
         </Workbench>
       </LayeredReveal>
@@ -360,8 +419,11 @@ export function PrintContradiction({ scene }: { scene: PreparedScene }) {
               easing: 'ease-out',
             }}
           >
-            <VisualLayer box={photoInset} style={{ overflow: 'hidden' }}>
-              <ReactionCrop width={photoInset.width} />
+            <VisualLayer box={faceInset} style={{ overflow: 'hidden' }}>
+              <ReactionCrop
+                width={faceInset.width}
+                punchline={events.punchline - reaction}
+              />
             </VisualLayer>
           </VisualLayer>
           <VisualLayer box={layout.exhibit}>
@@ -525,6 +587,43 @@ function TextRail({
   );
 }
 
+function ModelDuck({
+  events,
+  portrait,
+}: {
+  events: PreparedScene['events'];
+  portrait: boolean;
+}) {
+  const frame = useCurrentFrame();
+  const pose = composeDuckMotion('three-quarter', frame, [
+    changeGaze({
+      start: events['rail-start'],
+      target: [0.78, portrait ? -0.72 : -0.38],
+    }),
+    pointAtObject({
+      start: Math.max(0, events.piece - 11),
+      duration: 43,
+      target: portrait ? [620, -95] : [644, 87],
+      intensity: 0.82,
+    }),
+    tiltHead({
+      start: events.definition,
+      duration: 37,
+      direction: -1,
+      intensity: 0.62,
+    }),
+    naturalBlink({ start: events.definition + 28 }),
+  ]);
+  return (
+    <DuckRig
+      view="three-quarter"
+      pose={pose}
+      mouth={restingBill}
+      style={fittedDuck}
+    />
+  );
+}
+
 export function TokenDefinition({ scene }: { scene: PreparedScene }) {
   const { width, height } = useVideoConfig();
   const portrait = height > width;
@@ -542,7 +641,7 @@ export function TokenDefinition({ scene }: { scene: PreparedScene }) {
           />
         </VisualLayer>
         <VisualLayer box={layout.modelDuck}>
-          <BrandDuck />
+          <ModelDuck events={events} portrait={portrait} />
         </VisualLayer>
         <VisualLayer box={layout.modelPrinter}>
           <PrinterArt opening={1} paper />

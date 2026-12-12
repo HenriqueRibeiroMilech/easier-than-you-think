@@ -18,3 +18,6 @@ export const brandFonts = [
 
 export const brandDuckImage = `brand/${manifest.character.neutral}`;
 export const brandDuckExpressions = `brand/${manifest.character.expressions}`;
+export const brandDuckTurnaround = `brand/${manifest.character.turnaround}`;
+export const brandDuckMouths = `brand/${manifest.character.mouths}`;
+export const brandDuckScenes = `brand/${manifest.visualReferences.characterScenes}`;

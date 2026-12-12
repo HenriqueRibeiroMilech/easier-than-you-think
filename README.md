@@ -14,7 +14,7 @@ O personagem oficial dos três canais é um pato antropomórfico, ainda sem nome
 
 ## Ambiente
 
-O ambiente validado na Etapa 5 é Windows com PowerShell. Os comandos de desenvolvimento foram escritos para Windows e macOS. A execução no macOS continua pendente.
+As Etapas 5 e 6 foram auditadas no Windows com PowerShell. Os comandos de desenvolvimento usam Node.js e a CLI do Remotion. A execução no macOS continua pendente.
 
 - Node.js 26 e pnpm 12.28.0.
 - Git para versionamento e FFmpeg e FFprobe no PATH para análise audiovisual e conferência das exportações.
@@ -33,15 +33,15 @@ Use `pnpm format` para aplicar a formatação. A fundação funciona sem configu
 
 ## Motor de edição
 
-A Etapa 5 entrega um motor local em Remotion com storyboards por idioma, cenas React personalizadas, composições horizontais e verticais e exportação de cenas isoladas. A auditoria da Etapa 5.5 conferiu as nove composições no Windows e a exportação da demonstração nos três idiomas. A Etapa 6 aguarda autorização. [Relatório da auditoria](docs/editing-audit.md)
+A Etapa 5 entrega um motor local em Remotion com storyboards por idioma, cenas React personalizadas, composições horizontais e verticais e exportação de cenas isoladas. A auditoria da Etapa 5.5 conferiu as composições originais no Windows e a exportação da demonstração nos três idiomas. [Auditoria do motor de edição](docs/editing-audit.md)
 
 A prévia técnica tem cinco segundos a 30 FPS e usa a pose neutra do pato, a paleta e as fontes Bangers, Inter e Kalam de `brand/`.
 
-| Comando                        | Resultado                                               |
-| ------------------------------ | ------------------------------------------------------- |
-| `pnpm studio`                  | Abre as nove composições da Etapa 5 no Remotion Studio. |
-| `pnpm render:preview`          | Gera `output/preview-landscape.mp4` em 1920 × 1080.     |
-| `pnpm render:preview:vertical` | Gera `output/preview-portrait.mp4` em 1080 × 1920.      |
+| Comando                        | Resultado                                                            |
+| ------------------------------ | -------------------------------------------------------------------- |
+| `pnpm studio`                  | Abre o motor e as composições de desenvolvimento no Remotion Studio. |
+| `pnpm render:preview`          | Gera `output/preview-landscape.mp4` em 1920 × 1080.                  |
+| `pnpm render:preview:vertical` | Gera `output/preview-portrait.mp4` em 1080 × 1920.                   |
 
 O idioma padrão é `pt-BR`. Alterar `language` no painel de propriedades do Studio atualiza o padrão da composição no código. Para renderizar em outro idioma sem alterar o padrão, crie um arquivo JSON com `{"language":"es"}` ou `{"language":"en-US"}` e passe seu caminho, como em `pnpm render:preview --props=./preview-props.json`.
 
@@ -77,7 +77,13 @@ Abra `AiOpeningLandscape` ou `AiOpeningPortrait` na pasta `Storyboards/Piloto-IA
 | `pnpm render:ai-opening`          | `output/ai-opening-landscape.mp4` |
 | `pnpm render:ai-opening:vertical` | `output/ai-opening-portrait.mp4`  |
 
-A versão atual usa um guia de fala com tempos estimados e dois efeitos locais. [Storyboard, mapa de eventos e locução temporária](episodes/ep-001/README.md)
+A abertura usa o rig vetorial, reações ligadas às marcas do storyboard, um guia de fala com tempos estimados e dois efeitos locais. As duas cenas podem ser exportadas isoladamente por `StoryboardScene`, com `episodeId: "ep-001"` e o ID da cena. [Storyboard, mapa de eventos e locução temporária](episodes/ep-001/README.md)
+
+## Personagem e animação
+
+Na pasta Desenvolvimento do Studio, abra `CharacterVectorReview`, `CharacterRigControls`, `CharacterExpressions` ou `CharacterRigPlayground` para revisar vistas, articulação e expressões. `CharacterMovementGallery` cobre o repertório de atuação. `CharacterSpeechDemo` mostra oito formas de bico e eventos de fala fornecidos. `AnimationLibraryDemo`, `ObjectInteractionDemo` e `ObjectInteractionPortrait` demonstram foco, diagramas, adereços e figurino.
+
+Execute `pnpm test:character` para verificar pose, atuação, âncoras e eventos de fala. A sincronização com locução humana permanece pendente. O reconhecimento fonético automático é trabalho futuro. [API do rig](docs/character-rig.md) · [Atuação](docs/character-movement.md) · [Eventos de fala](docs/character-speech.md) · [Biblioteca de animações](docs/animation-library.md)
 
 ## Organização
 
@@ -97,6 +103,7 @@ A versão atual usa um guia de fala com tempos estimados e dois efeitos locais. 
 - [Arquitetura](docs/architecture.md)
 - [Roadmap](docs/roadmap.md)
 - [Auditoria da Etapa 5](docs/editing-audit.md)
+- [Auditoria da Etapa 6](docs/character-animation-audit.md)
 - [Fluxo de produção](docs/production-workflow.md)
 - [Fluxo entre skills](docs/skills-workflow.md)
 - [Biblioteca de referências](references/README.md)

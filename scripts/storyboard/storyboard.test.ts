@@ -20,6 +20,7 @@ import {
   loadStoryboard,
 } from '../../src/compositions/storyboard-plan.ts';
 import type { StoryboardProps } from '../../src/schemas/storyboard.ts';
+import { aiOpeningRequirements } from '../../src/scenes/ai-opening-requirements.ts';
 import { preparePublicMedia } from './public-media.ts';
 
 const episodeId = 'storyboard-demo';
@@ -43,6 +44,51 @@ function fixture(language: StoryboardProps['language'] = 'pt-BR') {
     demo.localized[language],
   );
 }
+
+test('the vector pilot keeps its scene-local marks in both formats and in isolation', () => {
+  const source = episodeCatalog.get('ep-001');
+  assert.ok(source);
+  const { storyboard, localized } = loadStoryboard(
+    'ep-001',
+    'pt-BR',
+    source.shared,
+    source.localized['pt-BR'],
+  );
+  const pilotRenderers = new Map(Object.entries(aiOpeningRequirements));
+  for (const format of ['landscape', 'portrait'] as const) {
+    const props = { episodeId: 'ep-001', language: 'pt-BR', format } as const;
+    const complete = compileStoryboard(
+      storyboard,
+      localized,
+      props,
+      pilotRenderers,
+    );
+    const isolated = compileStoryboard(
+      storyboard,
+      localized,
+      {
+        ...props,
+        sceneId: 'ai-print-contradiction',
+      },
+      pilotRenderers,
+    );
+    const [opening, model] = complete.sequence;
+    assert.equal(complete.durationInFrames, 450);
+    assert.equal(model.from, 210);
+    assert.equal(opening.scene.events['reaction-cut'], 144);
+    assert.equal(opening.scene.events.punchline, 153);
+    assert.equal(model.scene.events.piece, 122);
+    assert.deepEqual(opening.scene.rendererMedia, []);
+    assert.deepEqual(isolated.sequence[0], opening);
+
+    const invalid = structuredClone(localized);
+    invalid.scenes['ai-print-contradiction'].timing.events.punchline = 140;
+    assert.throws(
+      () => compileStoryboard(storyboard, invalid, props, pilotRenderers),
+      /punchline.*reaction-cut/,
+    );
+  }
+});
 
 test('localized timelines and the portrait override keep independent frame counts', () => {
   const timings = {

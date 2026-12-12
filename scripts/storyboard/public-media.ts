@@ -13,6 +13,9 @@ import { episodeCatalog } from '../../episodes/catalog.ts';
 import {
   brandDuckExpressions,
   brandDuckImage,
+  brandDuckMouths,
+  brandDuckScenes,
+  brandDuckTurnaround,
   brandFonts,
 } from '../../src/components/brand-media.ts';
 import { editingDemoAudio } from '../../src/compositions/editing-demo-assets.ts';
@@ -31,7 +34,10 @@ export function preparePublicMedia(root: string) {
 
   const paths = new Set([
     brandDuckImage,
+    brandDuckMouths,
+    brandDuckScenes,
     brandDuckExpressions,
+    brandDuckTurnaround,
     ...brandFonts.map(({ path }) => path),
     ...Object.values(editingDemoAudio),
   ]);

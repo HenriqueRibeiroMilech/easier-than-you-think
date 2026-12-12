@@ -34,15 +34,28 @@ O piloto usa os primeiros 15 segundos de «Como a inteligência artificial realm
 
 ### Etapa 5.5 — Auditoria do motor de edição
 
-Concluída no Windows. O motor passou pelas verificações estáticas, seis testes do storyboard e onze exportações locais, incluindo as nove composições padrão e duas variações de idioma. A auditoria corrigiu o isolamento de cenas, a validação das marcas em React e a preparação das mídias. A base está pronta para a Etapa 6 quando autorizada. A execução no macOS e a conferência da montagem com locução humana permanecem pendentes. [Relatório e evidências](editing-audit.md)
+Concluída no Windows. O motor passou pelas verificações estáticas, seis testes do storyboard e onze exportações locais, incluindo as nove composições padrão e duas variações de idioma. A auditoria corrigiu o isolamento de cenas, a validação das marcas em React e a preparação das mídias. A execução no macOS e a conferência da montagem com locução humana permanecem pendentes. [Relatório e evidências](editing-audit.md)
+
+## Etapa 6 — Biblioteca de animações e personagem oficial
+
+| Entrega                       | Situação                                                                                                                                                                                  |
+| ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 6.1 · Vetores                 | Frontal, três quartos e lateral implementados e aprovados para a Etapa 6. [Revisão](character-vector.md)                                                                                  |
+| 6.2 · Rig e expressões        | Hierarquia e articulações em SVG, controles por pose e 16 presets. [API](character-rig.md)                                                                                                |
+| 6.3 · Atuação                 | Movimentos e reações reproduzíveis por frame, com camadas optativas. [Repertório](character-movement.md)                                                                                  |
+| 6.4 · Fala                    | Oito formas de bico e amostragem de eventos manuais ou fornecidos por idioma. Encaixe com voz humana pendente. Reconhecimento fonético automático futuro. [Contrato](character-speech.md) |
+| 6.5 · Biblioteca e interações | Movimento de elementos, evidência, fluxo, adereços e duas peças de figurino. [Recursos](animation-library.md)                                                                             |
+| Integração com o piloto       | Rig e atuação ligada ao storyboard da abertura em `pt-BR`, em dois formatos. A integração foi verificada e ajustada na auditoria 6.7. [Abertura](../episodes/ep-001/README.md)            |
+
+### Etapa 6.7 — Auditoria do personagem e das animações
+
+Auditoria local realizada no Windows. O projeto está preparado para iniciar o desenho da integração Higgsfield após autorização. Restam a execução em macOS, a revisão com voz humana e a atuação em cenas adicionais do episódio. [Resultados e limites](character-animation-audit.md)
 
 ## Etapas propostas
 
-Cada etapa abaixo depende de autorização antes de começar.
+### Etapa 7 — Integração Higgsfield
 
-### Etapa 6 — Biblioteca de animações e personagem oficial
-
-Implementar o personagem animável de acordo com o manual da marca e priorizar as poses, expressões e movimentos exigidos pelo piloto. Reaproveitar os componentes da Etapa 5 e validar a atuação nos dois formatos. [Requisitos da marca](../brand/guidelines.md#requisitos-para-futuras-animações-svg) · [Backlog de animações](animation-backlog.md)
+Depende de autorização explícita. Planejar a interface de geração fora do renderizador, o registro de origem e licença, o custo por episódio, a reutilização de assets e os limites de novas tentativas. A autorização e os limites para chamadas pagas são definidos na própria etapa. [Arquitetura](architecture.md) · [Política de orçamento](budget.md)
 
 ### Continuação do piloto local
 
@@ -51,5 +64,5 @@ Conferir a edição com uma leitura humana e ajustar as marcas de fala. A partir
 ### Depois do piloto local
 
 1. **Episódio e localização.** Produzir um piloto em `pt-BR`, adaptá-lo para `en-US` e `es` e conferir o reaproveitamento de visuais com sincronização própria por idioma. Experimentar três cortes verticais por versão.
-2. **Geração assistida.** Conectar Higgsfield e ElevenLabs em incrementos, com estimativa de custo, registros, cache e limites de novas tentativas antes de autorizar chamadas pagas.
+2. **Locução assistida.** Avaliar uma integração própria para voz e alinhamento, com estimativas, cache e limites de orçamento. Cada conexão depende da autorização correspondente.
 3. **Rotina de produção.** Experimentar as skills em episódios autorizados, medir custos e tempo e ajustar o fluxo antes de aumentar a frequência. Ampliar a biblioteca e as ferramentas de análise quando houver novos materiais, evidência e autorização.

@@ -1,10 +1,6 @@
 import type { ComponentType } from 'react';
 import { AbsoluteFill, OffthreadVideo, staticFile } from 'remotion';
 import { AnimatedText } from '../components/animated-text.tsx';
-import {
-  brandDuckExpressions,
-  brandDuckImage,
-} from '../components/brand-media.ts';
 import { SceneAudio } from '../components/scene-audio.tsx';
 import { CameraFrame, SceneFrame } from '../components/scene-frame.tsx';
 import { SceneImage } from '../components/scene-image.tsx';
@@ -15,6 +11,7 @@ import type {
   SceneRequirements,
 } from '../compositions/storyboard-plan.ts';
 import { PrintContradiction, TokenDefinition } from './ai-opening.tsx';
+import { aiOpeningRequirements } from './ai-opening-requirements.ts';
 import { SignalMeter } from './signal-meter.tsx';
 
 type SceneRenderer = SceneRequirements & {
@@ -34,48 +31,14 @@ export const storyboardRenderers: ReadonlyMap<string, SceneRenderer> = new Map([
     'ai-print-contradiction',
     {
       Component: PrintContradiction,
-      texts: [
-        'chatbot',
-        'simulation',
-        'diagnosis',
-        'witness',
-        'paper-evidence',
-        'guide',
-        'voice-diagnosis',
-        'voice-punchline',
-      ],
-      media: [brandDuckImage, brandDuckExpressions],
-      events: ['paper-visible', 'punchline', 'witness'],
-      orderedEvents: [
-        ['voice-start', 'tray-cut', 'reaction-cut', 'witness'],
-        ['tray-start', 'tray-stop'],
-      ],
+      ...aiOpeningRequirements['ai-print-contradiction'],
     },
   ],
   [
     'ai-token-definition',
     {
       Component: TokenDefinition,
-      texts: [
-        'chatbot',
-        'model-title',
-        'phrase',
-        'next-piece',
-        'example',
-        'paper-word',
-        'possible',
-        'definition-title',
-        'definition-text',
-        'guide',
-        'voice-bridge',
-        'voice-prediction',
-        'voice-definition',
-      ],
-      media: [brandDuckImage],
-      orderedEvents: [
-        ['rail-start', 'rail-stop', 'piece'],
-        ['voice-start', 'prediction', 'definition'],
-      ],
+      ...aiOpeningRequirements['ai-token-definition'],
     },
   ],
 ]);

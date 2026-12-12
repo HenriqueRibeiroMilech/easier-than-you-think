@@ -1,33 +1,40 @@
+import { useId } from 'react';
 import palette from '../../brand/colors/palette.json' with { type: 'json' };
+import { arrowGeometry, type MarkPoint } from '../animations/mark-motion.ts';
 import type { LayerBox } from './visual-layer.tsx';
 
-type Point = { x: number; y: number };
 type Mark =
   | { kind: 'outline' | 'underline'; box: LayerBox }
-  | { kind: 'arrow'; from: Point; to: Point };
+  | { kind: 'arrow'; from: MarkPoint; to: MarkPoint; progress?: number }
+  | { kind: 'spotlight'; box: LayerBox; radius?: number };
 
-function Arrow({
+export function ArrowMark({
   from,
   to,
   thickness,
+  progress,
 }: {
-  from: Point;
-  to: Point;
+  from: MarkPoint;
+  to: MarkPoint;
   thickness: number;
+  progress?: number;
 }) {
-  const dx = to.x - from.x;
-  const dy = to.y - from.y;
-  const length = Math.hypot(dx, dy);
-  if (length === 0) return null;
-  const head = Math.min(thickness * 3, length / 2);
-  const x = (dx / length) * head;
-  const y = (dy / length) * head;
-  const left = `${to.x - x + y * 0.7},${to.y - y - x * 0.7}`;
-  const right = `${to.x - x - y * 0.7},${to.y - y + x * 0.7}`;
+  const geometry = arrowGeometry(from, to, thickness, progress);
+  if (!geometry) return null;
+  const { tip, left, right } = geometry;
   return (
     <>
-      <line x1={from.x} y1={from.y} x2={to.x} y2={to.y} />
-      <polyline points={`${left} ${to.x},${to.y} ${right}`} />
+      <line
+        x1={from.x}
+        y1={from.y}
+        x2={tip.x}
+        y2={tip.y}
+        strokeWidth={thickness}
+      />
+      <polyline
+        points={`${left.x},${left.y} ${tip.x},${tip.y} ${right.x},${right.y}`}
+        strokeWidth={thickness}
+      />
     </>
   );
 }
@@ -43,6 +50,7 @@ export function FocusOverlay({
   thickness?: number;
   opacity?: number;
 }) {
+  const spotlight = useId();
   return (
     <svg
       aria-hidden="true"
@@ -62,7 +70,34 @@ export function FocusOverlay({
       strokeLinejoin="round"
     >
       {mark.kind === 'arrow' && (
-        <Arrow from={mark.from} to={mark.to} thickness={thickness} />
+        <ArrowMark
+          from={mark.from}
+          to={mark.to}
+          thickness={thickness}
+          progress={mark.progress}
+        />
+      )}
+      {mark.kind === 'spotlight' && (
+        <>
+          <defs>
+            <mask id={spotlight}>
+              <rect width="100%" height="100%" fill="#fff" stroke="none" />
+              <rect
+                {...mark.box}
+                rx={mark.radius ?? 12}
+                fill="#000"
+                stroke="none"
+              />
+            </mask>
+          </defs>
+          <rect
+            width="100%"
+            height="100%"
+            fill={color}
+            stroke="none"
+            mask={`url(#${spotlight})`}
+          />
+        </>
       )}
       {mark.kind === 'outline' && <rect {...mark.box} rx={12} />}
       {mark.kind === 'underline' && (

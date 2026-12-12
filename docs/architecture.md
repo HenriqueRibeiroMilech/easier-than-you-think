@@ -52,6 +52,18 @@ Versione fontes, dados, identificadores, caminhos relativos, licenças e assets 
 
 ## Implementado e planejado
 
-Remotion, React, Zod e SVG gerado em código já compõem a edição local. FFmpeg e FFprobe atendem à preparação de mídia, à análise de referências e à inspeção das exportações. O piloto usa imagens oficiais do pato e atuação provisória em React.
+Remotion, React, Zod e SVG gerado em código compõem a edição local. FFmpeg e FFprobe atendem à preparação de mídia, à análise de referências e à inspeção das exportações. Os assets oficiais continuam acessíveis pelas composições de revisão e pelos exemplos da Etapa 5.
 
-O personagem animável oficial e a expansão da biblioteca pertencem à Etapa 6. A locução humana da abertura, a adaptação do piloto para os outros idiomas e as integrações externas aparecem no roadmap conforme a etapa. [Roadmap](roadmap.md)
+A Etapa 6.1 acrescenta a geometria estática do personagem oficial em `src/components/character/`. As vistas frontal, em três quartos e lateral receberam aprovação visual após revisão na composição `CharacterVectorReview`, na pasta Desenvolvimento do Studio. [Construção e validação do personagem](character-vector.md)
+
+A Etapa 6.2 acrescenta o `DuckRig` sobre essas três vistas. Os controles de pose e as expressões são resolvidos em TypeScript, e as composições de desenvolvimento mostram amostras determinísticas por frame. [API e validação do rig](character-rig.md)
+
+A Etapa 6.3 organiza os movimentos e as reações em `src/animations/character/`. Cada cena escolhe as camadas de atuação e define as marcas de objeto, pausa e revelação. A galeria `CharacterMovementGallery` demonstra os gestos, o apoio dos pés e a composição dos controles. [Biblioteca de atuação](character-movement.md)
+
+A Etapa 6.4 acrescenta as oito formas oficiais de bico e o contrato de fala por cena e idioma. As marcas manuais ou importadas controlam o bico em diálogo. A expressão, o olhar e os gestos continuam em canais próprios durante a fala e a escuta. [Formas de boca e trilhas de fala](character-speech.md)
+
+A Etapa 6.5 amplia a amostragem de movimento e os componentes de foco e evidência da Etapa 5. O rig expõe matrizes de ancoragem para adereços e figurinos. As camadas e as transferências entre asa e superfície são decididas na cena React. [Biblioteca de animações e interações](animation-library.md)
+
+Na abertura do piloto, o roteiro localizado fornece as marcas. `compileStoryboard` valida a ordem exigida pelo renderizador e entrega tempos locais. As cenas React em `src/scenes/ai-opening.tsx` escolhem enquadramento por formato e amostram o `DuckRig` nas marcas de diagnóstico, reação, previsão e definição. A composição completa e `StoryboardScene` usam o mesmo plano. A trilha de visemas é opcional por cena e permanece na API de atuação. A abertura usa bico em repouso, efeitos locais e guia estimado. [Auditoria da Etapa 6](character-animation-audit.md)
+
+A expansão da biblioteca, a locução humana da abertura, a adaptação do piloto para os outros idiomas e as integrações externas aparecem no roadmap conforme a etapa. [Roadmap](roadmap.md)

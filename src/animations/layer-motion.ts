@@ -24,6 +24,24 @@ export type LayerMotion = {
   easing?: keyof typeof easings;
 };
 
+export type FrameWindow = Pick<
+  LayerMotion,
+  'startFrame' | 'endFrame' | 'easing'
+>;
+
+export function sampleProgress(
+  frame: number,
+  { startFrame, endFrame, easing = 'linear' }: FrameWindow,
+) {
+  return endFrame > startFrame
+    ? interpolate(frame, [startFrame, endFrame], [0, 1], {
+        extrapolateLeft: 'clamp',
+        extrapolateRight: 'clamp',
+        easing: easings[easing],
+      })
+    : Number(frame >= startFrame);
+}
+
 export function transformStyle(transform: LayerTransform = {}): CSSProperties {
   const { x, y, scale, rotation, opacity } = transform;
   return {
@@ -36,31 +54,33 @@ export function transformStyle(transform: LayerTransform = {}): CSSProperties {
   };
 }
 
-export function useLayerMotion(
-  { startFrame, endFrame, from, to, easing = 'linear' }: LayerMotion,
+export function sampleLayerMotion(
+  frame: number,
+  { from, to, ...window }: LayerMotion,
   transform?: LayerTransform,
-) {
-  const frame = useCurrentFrame();
+): Required<LayerTransform> {
+  const progress = sampleProgress(frame, window);
   const tween = (key: keyof LayerTransform) => {
     const base = transform?.[key] ?? neutral[key];
     const initial = from?.[key] ?? base;
     const final = to?.[key] ?? base;
-    return endFrame > startFrame
-      ? interpolate(frame, [startFrame, endFrame], [initial, final], {
-          extrapolateLeft: 'clamp',
-          extrapolateRight: 'clamp',
-          easing: easings[easing],
-        })
-      : frame < startFrame
-        ? initial
-        : final;
+    return initial + (final - initial) * progress;
   };
 
-  return transformStyle({
+  return {
     x: tween('x'),
     y: tween('y'),
     scale: tween('scale'),
     rotation: tween('rotation'),
     opacity: tween('opacity'),
-  });
+  };
+}
+
+export function useLayerMotion(
+  motion: LayerMotion,
+  transform?: LayerTransform,
+) {
+  return transformStyle(
+    sampleLayerMotion(useCurrentFrame(), motion, transform),
+  );
 }

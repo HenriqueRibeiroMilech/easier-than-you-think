@@ -1,6 +1,6 @@
 ---
 name: character-animation
-description: Planeje poses, movimentos e sincronização labial do pato para futuras cenas em SVG, React, TypeScript e Remotion.
+description: Planeje, implemente e revise poses, movimentos, adereços e eventos de fala do pato em SVG, React, TypeScript e Remotion.
 ---
 
 # Animação do personagem
@@ -23,8 +23,8 @@ Consulte o [manual audiovisual](../../../brand/audiovisual-guidelines.md#movimen
 
 ## Saída e critérios de qualidade
 
-Entregue uma especificação para a futura implementação em SVG, React, TypeScript e Remotion, com camadas, poses e marcas de tempo. Confira a intenção do gesto, os encaixes do desenho e a leitura da silhueta nos enquadramentos previstos.
+Use o [rig](../../../docs/character-rig.md), o [repertório de atuação](../../../docs/character-movement.md) e as [âncoras de adereços](../../../docs/animation-library.md#adereços-e-superfícies) nas cenas autorizadas. Parta das marcas locais do storyboard. Confira a intenção do gesto, o apoio e a oclusão nos enquadramentos previstos. Separe a articulação de fala dos canais de expressão e gesto. [Contrato de fala](../../../docs/character-speech.md)
 
 ## Restrições e ferramentas indisponíveis
 
-Nesta etapa, a entrega é documental. Sem áudio ou prévia animada, descreva os quadros-chave, use tempos estimados e registre a checagem de continuidade e sincronização como pendente.
+Use as composições de desenvolvimento e renderize amostras de entrada, contato e saída. Compare as amostras com as pranchas. Com áudio ausente, registre as marcas como estimadas. A trilha atual amostra visemas fornecidos por cena e idioma. Alinhamento com voz humana e reconhecimento fonético automático têm validações próprias. [Auditoria](../../../docs/character-animation-audit.md)
