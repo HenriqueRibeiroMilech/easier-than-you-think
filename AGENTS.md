@@ -2,8 +2,9 @@
 
 ## Escopo desta etapa
 
-- Limite a Etapa 4 às skills de produção, à biblioteca de referências e à documentação da identidade audiovisual, incluindo o planejamento do backlog. Preserve os materiais aprovados e use o [manual da marca](brand/guidelines.md) como autoridade visual e o [manual audiovisual](brand/audiovisual-guidelines.md) como autoridade de roteiro, atuação, montagem, voz e som.
-- Use as [ferramentas locais de referências](references/README.md#preparação-local) para preparar, transcrever e comparar evidências audiovisuais. Aguarde autorização para avançar à Etapa 5. Nesta etapa, ficam fora do escopo a instalação de Remotion, React, Zod, plugins e MCPs externos, o motor de edição, o personagem SVG, as integrações com Higgsfield e ElevenLabs, as chamadas pagas e o download de vídeos de terceiros. Commit e push dependem de solicitação explícita.
+- A autorização atual cobre a [Etapa 5.5](docs/roadmap.md#etapa-55--auditoria-do-motor-de-edição), incluindo a revisão do motor, as correções no escopo existente e a validação das composições. Aguarde autorização para iniciar a Etapa 6, implementar o rig definitivo, expandir a biblioteca de animações ou ampliar a produção.
+- Preserve os materiais aprovados. Use o [manual da marca](brand/guidelines.md) como autoridade visual e o [manual audiovisual](brand/audiovisual-guidelines.md) como autoridade de roteiro, atuação, montagem, voz e som. As skills oficiais do Remotion orientam a implementação técnica.
+- Use as [ferramentas locais de referências](references/README.md#preparação-local) para preparar, transcrever e comparar evidências audiovisuais. Instalação de plugins e MCPs externos, integrações com Higgsfield e ElevenLabs, chamadas pagas e download de vídeos de terceiros ficam fora do escopo. Commit e push dependem de solicitação explícita.
 - Confira o estado do repositório e leia arquivos existentes antes de alterá-los. Preserve mudanças do usuário. Use `.gitkeep` somente em diretórios vazios cuja estrutura precise ser versionada.
 
 ## Seleção de skills
@@ -18,7 +19,7 @@
 - Mantenha um repositório para os três idiomas. Centralize a pesquisa, o storyboard e os visuais compartilhados em uma pasta por episódio. Mantenha roteiro, narração, textos e sincronização nas respectivas pastas de idioma.
 - Separe o motor de edição, o conteúdo dos episódios, a identidade visual, as integrações e as renderizações. Use identificadores estáveis para as cenas e caminhos relativos para os assets.
 - Reaproveite componentes e animações quando fizer sentido. Preserve espaço para cenas específicas e para revisão ou reprocessamento de uma cena isolada.
-- Valide storyboards estruturados antes de renderizar quando o motor existir. Adicione dependências conforme a etapa exigir e prefira APIs multiplataforma do Node.js.
+- Valide os dados de entrada antes de renderizar. Adicione dependências conforme a etapa exigir e prefira APIs multiplataforma do Node.js.
 - Mantenha os comandos portáveis entre Windows e macOS. Fora do escopo desta fase estão Docker, WSL, banco de dados, Python, n8n e infraestrutura adicional.
 
 ## Conteúdo, mídia e custos
@@ -30,4 +31,4 @@
 
 ## Verificação
 
-Execute `pnpm lint`, `pnpm format:check` e `pnpm typecheck` antes de concluir mudanças na base. Atualize o `pnpm-lock.yaml` junto com qualquer alteração de dependências.
+Execute `pnpm lint`, `pnpm format:check` e `pnpm typecheck` antes de concluir mudanças na base. Para mudanças no motor, rode `pnpm test:storyboard` e valide as composições afetadas no Studio e por renderização. Registre o sistema operacional, os comandos e os resultados observados. Atualize o `pnpm-lock.yaml` junto com qualquer alteração de dependências.

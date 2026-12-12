@@ -1,6 +1,6 @@
 # Fluxo de trabalho com skills
 
-As 19 skills em `.agents/skills/` usam o formato de [Agent Skills do Codex](https://learn.chatgpt.com/docs/build-skills). Selecione as que correspondem às entregas solicitadas e leia as referências de cada uma conforme a necessidade. A tabela descreve as passagens de trabalho para um episódio completo. Em uma tarefa pontual, parta do material já aprovado.
+As 19 skills personalizadas em `.agents/skills/` usam o formato de [Agent Skills do Codex](https://learn.chatgpt.com/docs/build-skills). Selecione as que correspondem às entregas solicitadas e leia as referências de cada uma conforme a necessidade. A tabela descreve as passagens de trabalho para um episódio completo. Em uma tarefa pontual, parta do material já aprovado.
 
 Use o [manual da marca](../brand/guidelines.md) como autoridade visual, o [manual audiovisual](../brand/audiovisual-guidelines.md) como autoridade de linguagem e o [manifesto](../brand/manifest.json) para localizar os materiais oficiais. Siga o [fluxo de produção](production-workflow.md), a [estrutura do episódio](architecture.md) e a [política de orçamento](budget.md).
 
@@ -41,6 +41,8 @@ Leia a seção do manual audiovisual indicada pela skill. Quando a cena pedir um
 5. Localize a partir dos materiais revisados. Use a locução e a montagem de cada versão para conferir as durações e mantenha os visuais reaproveitáveis na pasta compartilhada do episódio.
 6. Planeje três cortes verticais por vídeo longo e os conceitos de thumbnail de cada idioma. Repita a revisão de cada formato com os [critérios audiovisuais](../brand/audiovisual-guidelines.md#critérios-de-qualidade-audiovisual) e registre as verificações pendentes.
 
-## Alcance da Etapa 4
+## Uso no motor de edição
 
-As skills, o manual audiovisual, o catálogo e o backlog orientam o planejamento. Use os [comandos da biblioteca](../references/README.md#preparação-local) para preparar referências audiovisuais locais. Quando houver transcrição, consulte a [timeline sincronizada e o guia de revisão](reference-transcription.md) para cruzar fala estimada, quadros e medições. A [Etapa 5](roadmap.md#etapa-5--motor-de-edição-com-remotion) propõe verificar os critérios de produção numa primeira cena, quando autorizada. O motor, o personagem SVG, as integrações e as chamadas pagas pertencem a etapas futuras.
+As skills oficiais do Remotion em `.agents/skills/remotion-*/` orientam tarefas técnicas como escrever composições, usar o Studio e renderizar prévias. A Etapa 5.2 valida cenas declarativas e personalizadas, formatos e sincronização numa demonstração de três cenas. A primeira cena do piloto depende de nova autorização. [Contrato do storyboard](storyboard-engine.md)
+
+Use os [comandos da biblioteca](../references/README.md#preparação-local) para preparar referências audiovisuais locais. Quando houver transcrição, consulte a [timeline sincronizada e o guia de revisão](reference-transcription.md) para cruzar fala estimada, quadros e medições.

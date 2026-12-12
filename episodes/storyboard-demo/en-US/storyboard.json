@@ -1,0 +1,95 @@
+{
+  "episodeId": "storyboard-demo",
+  "language": "en-US",
+  "fps": 30,
+  "scenes": {
+    "observe": {
+      "narration": "What changed? Watch the marks.",
+      "texts": {
+        "title": "What\nchanged?",
+        "aside": "Watch the marks."
+      },
+      "timing": {
+        "durationInFrames": 76,
+        "events": {}
+      }
+    },
+    "compare-marks": {
+      "narration": "There’s the third mark.",
+      "texts": {
+        "title": "Two… or three?",
+        "observation": "The third mark appears."
+      },
+      "timing": {
+        "durationInFrames": 95,
+        "events": {
+          "reveal": 36,
+          "camera-settles": 54
+        },
+        "soundEffects": [
+          {
+            "asset": "tap",
+            "at": "reveal",
+            "durationInFrames": 6,
+            "volume": 0.65
+          }
+        ],
+        "camera": {
+          "start": "reveal",
+          "end": "camera-settles",
+          "to": {
+            "x": 0,
+            "y": -8,
+            "scale": 1.055
+          }
+        },
+        "transitionOut": {
+          "kind": "crossfade",
+          "durationInFrames": 10
+        }
+      },
+      "portraitTiming": {
+        "durationInFrames": 103,
+        "events": {
+          "reveal": 42,
+          "camera-settles": 60
+        },
+        "soundEffects": [
+          {
+            "asset": "tap",
+            "at": "reveal",
+            "durationInFrames": 6,
+            "volume": 0.65
+          }
+        ],
+        "camera": {
+          "start": "reveal",
+          "end": "camera-settles",
+          "to": {
+            "x": 0,
+            "y": -8,
+            "scale": 1.055
+          }
+        },
+        "transitionOut": {
+          "kind": "crossfade",
+          "durationInFrames": 10
+        }
+      }
+    },
+    "read-signal": {
+      "narration": "One more mark changes the reading.",
+      "texts": {
+        "title": "One more mark\nchanges the reading.",
+        "explanation": "All three marks are visible."
+      },
+      "timing": {
+        "durationInFrames": 91,
+        "events": {
+          "meter-start": 12,
+          "meter-stop": 38
+        }
+      }
+    }
+  }
+}

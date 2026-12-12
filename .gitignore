@@ -39,6 +39,10 @@ coverage/
 *.[mM]4[vV]
 *.[mM][pP][eE][gG]
 *.[mM][pP][gG]
+!/episodes/storyboard-demo/assets/demo-tap.wav
+!/assets/demo/editing-narration.wav
+!/episodes/ep-001/assets/tray-tap.wav
+!/episodes/ep-001/assets/paper-slide.wav
 
 # Biblioteca de referências externas
 /references/channels/*/*

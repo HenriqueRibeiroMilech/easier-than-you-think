@@ -1,0 +1,255 @@
+{
+  "episodeId": "storyboard-demo",
+  "assets": {
+    "duck": {
+      "kind": "image",
+      "path": "brand/character/character-neutral.png"
+    },
+    "tap": {
+      "kind": "audio",
+      "path": "episodes/storyboard-demo/assets/demo-tap.wav"
+    }
+  },
+  "scenes": [
+    {
+      "id": "observe",
+      "background": "#FAF6ED",
+      "visuals": [
+        {
+          "id": "highlight",
+          "kind": "shape",
+          "zIndex": 1,
+          "layout": {
+            "landscape": {
+              "x": 1180,
+              "y": 240,
+              "width": 560,
+              "height": 560
+            },
+            "portrait": {
+              "x": 230,
+              "y": 755,
+              "width": 620,
+              "height": 620
+            }
+          },
+          "fill": "#FFD600",
+          "radius": 500
+        },
+        {
+          "id": "duck",
+          "kind": "image",
+          "zIndex": 2,
+          "layout": {
+            "landscape": {
+              "x": 1000,
+              "y": 118,
+              "width": 900,
+              "height": 850
+            },
+            "portrait": {
+              "x": 100,
+              "y": 660,
+              "width": 880,
+              "height": 900,
+              "scale": 0.97
+            }
+          },
+          "asset": "duck"
+        },
+        {
+          "id": "title",
+          "kind": "text",
+          "zIndex": 5,
+          "layout": {
+            "landscape": {
+              "x": 118,
+              "y": 300,
+              "width": 880,
+              "height": 310
+            },
+            "portrait": {
+              "x": 104,
+              "y": 265,
+              "width": 872,
+              "height": 250
+            }
+          },
+          "text": "title",
+          "font": "Bangers",
+          "fontSize": 126,
+          "color": "#171717"
+        },
+        {
+          "id": "aside",
+          "kind": "text",
+          "zIndex": 6,
+          "layout": {
+            "landscape": {
+              "x": 125,
+              "y": 650,
+              "width": 680,
+              "height": 125
+            },
+            "portrait": {
+              "x": 110,
+              "y": 530,
+              "width": 850,
+              "height": 95
+            }
+          },
+          "text": "aside",
+          "font": "Kalam",
+          "fontSize": 54,
+          "color": "#171717"
+        }
+      ]
+    },
+    {
+      "id": "compare-marks",
+      "background": "#171717",
+      "visuals": [
+        {
+          "id": "title",
+          "kind": "text",
+          "zIndex": 5,
+          "layout": {
+            "landscape": {
+              "x": 150,
+              "y": 135,
+              "width": 1620,
+              "height": 150
+            },
+            "portrait": {
+              "x": 108,
+              "y": 240,
+              "width": 864,
+              "height": 220
+            }
+          },
+          "text": "title",
+          "font": "Bangers",
+          "fontSize": 100,
+          "color": "#FAF6ED",
+          "align": "center"
+        },
+        {
+          "id": "first-mark",
+          "kind": "shape",
+          "zIndex": 2,
+          "layout": {
+            "landscape": {
+              "x": 460,
+              "y": 355,
+              "width": 1000,
+              "height": 100
+            },
+            "portrait": {
+              "x": 165,
+              "y": 630,
+              "width": 750,
+              "height": 112
+            }
+          },
+          "fill": "#FAF6ED",
+          "radius": 20
+        },
+        {
+          "id": "second-mark",
+          "kind": "shape",
+          "zIndex": 2,
+          "layout": {
+            "landscape": {
+              "x": 460,
+              "y": 505,
+              "width": 1000,
+              "height": 100
+            },
+            "portrait": {
+              "x": 165,
+              "y": 810,
+              "width": 750,
+              "height": 112
+            }
+          },
+          "fill": "#FAF6ED",
+          "radius": 20
+        },
+        {
+          "id": "track",
+          "kind": "shape",
+          "zIndex": 1,
+          "layout": {
+            "landscape": {
+              "x": 460,
+              "y": 655,
+              "width": 1000,
+              "height": 100
+            },
+            "portrait": {
+              "x": 165,
+              "y": 990,
+              "width": 750,
+              "height": 112
+            }
+          },
+          "fill": "#3C3C3C",
+          "radius": 20
+        },
+        {
+          "id": "third-mark",
+          "kind": "shape",
+          "zIndex": 3,
+          "layout": {
+            "landscape": {
+              "x": 460,
+              "y": 655,
+              "width": 1000,
+              "height": 100
+            },
+            "portrait": {
+              "x": 165,
+              "y": 990,
+              "width": 750,
+              "height": 112
+            }
+          },
+          "fill": "#FFD600",
+          "radius": 20,
+          "revealAt": "reveal"
+        },
+        {
+          "id": "observation",
+          "kind": "text",
+          "zIndex": 5,
+          "layout": {
+            "landscape": {
+              "x": 300,
+              "y": 835,
+              "width": 1320,
+              "height": 100
+            },
+            "portrait": {
+              "x": 120,
+              "y": 1280,
+              "width": 840,
+              "height": 150
+            }
+          },
+          "text": "observation",
+          "font": "Inter",
+          "fontSize": 52,
+          "color": "#FAF6ED",
+          "align": "center",
+          "revealAt": "reveal"
+        }
+      ]
+    },
+    {
+      "id": "read-signal",
+      "background": "#FFD600",
+      "renderer": "signal-meter",
+      "visuals": []
+    }
+  ]
+}

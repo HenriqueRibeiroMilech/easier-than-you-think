@@ -1,0 +1,84 @@
+{
+  "episodeId": "ep-001",
+  "language": "pt-BR",
+  "fps": 30,
+  "assets": {
+    "temporary-voice": {
+      "kind": "audio",
+      "path": "episodes/ep-001/pt-BR/audio/temporary-narration.wav"
+    }
+  },
+  "scenes": {
+    "ai-print-contradiction": {
+      "narration": "A IA diz que a impressora tá sem papel. E essa resma aqui veio depor?",
+      "texts": {
+        "chatbot": "Chatbot",
+        "simulation": "Simulação",
+        "diagnosis": "“Está sem papel.”",
+        "witness": "Testemunha A",
+        "paper-evidence": "A bandeja está cheia",
+        "guide": "Guia de fala · tempos estimados",
+        "voice-diagnosis": "A IA diz que a impressora tá sem papel.",
+        "voice-punchline": "E essa resma aqui veio depor?"
+      },
+      "timing": {
+        "durationInFrames": 210,
+        "events": {
+          "voice-start": 0,
+          "tray-cut": 78,
+          "tray-start": 85,
+          "paper-visible": 97,
+          "tray-stop": 103,
+          "reaction-cut": 144,
+          "punchline": 153,
+          "witness": 164
+        },
+        "soundEffects": [
+          {
+            "asset": "tray-tap",
+            "at": "tray-stop",
+            "durationInFrames": 6,
+            "volume": 0.64
+          }
+        ]
+      }
+    },
+    "ai-token-definition": {
+      "narration": "Pra entender essa IA, olha um chatbot por dentro. Ele prevê o próximo pedaço de texto. Isso é um token.",
+      "texts": {
+        "chatbot": "Chatbot",
+        "model-title": "Por dentro\ndo chatbot",
+        "phrase": "A impressora está sem…",
+        "next-piece": "Próximo pedaço",
+        "example": "Exemplo ilustrativo",
+        "paper-word": "papel",
+        "possible": "Continuação possível",
+        "definition-title": "Token",
+        "definition-text": "pedaço de texto",
+        "guide": "Guia de fala · tempos estimados",
+        "voice-bridge": "Pra entender essa IA, olha um chatbot por dentro.",
+        "voice-prediction": "Ele prevê o próximo pedaço de texto.",
+        "voice-definition": "Isso é um token."
+      },
+      "timing": {
+        "durationInFrames": 240,
+        "events": {
+          "voice-start": 0,
+          "rail-start": 42,
+          "rail-stop": 67,
+          "prediction": 91,
+          "piece": 122,
+          "definition": 163
+        },
+        "soundEffects": [
+          {
+            "asset": "paper-slide",
+            "at": "rail-start",
+            "durationInFrames": 12,
+            "volume": 0.52
+          }
+        ]
+      }
+    }
+  }
+}

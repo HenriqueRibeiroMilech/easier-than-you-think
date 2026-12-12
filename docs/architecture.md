@@ -1,6 +1,6 @@
 # Arquitetura
 
-O projeto usa um único pacote Node.js com pnpm e TypeScript estrito. O ambiente principal é Windows com PowerShell, com suporte previsto para macOS. Utilize caminhos relativos nos dados e as APIs de caminho e arquivos do Node.js quando houver scripts.
+O projeto usa um único pacote Node.js com pnpm e TypeScript estrito. Os comandos usam a CLI do Remotion e scripts Node.js com APIs de caminhos e arquivos multiplataforma. O Windows foi validado. A confirmação em macOS 15 ou posterior depende de uma execução nesse sistema. [Auditoria da Etapa 5](editing-audit.md)
 
 ## Limites entre as partes
 
@@ -12,17 +12,23 @@ O projeto usa um único pacote Node.js com pnpm e TypeScript estrito. O ambiente
 | `src/components/` e `src/animations/` | Elementos visuais e movimentos reutilizáveis                                                |
 | `src/scenes/` e `src/templates/`      | Cenas personalizadas e modelos opcionais para sequências recorrentes                        |
 | `src/compositions/`                   | Montagem das cenas na ordem e tempos definidos para cada idioma e formato                   |
-| `src/schemas/`                        | Futura validação dos dados de produção com Zod                                              |
+| `src/schemas/`                        | Validação de dados de entrada com Zod                                                       |
 | `integrations/`                       | Futuras operações de geração com Higgsfield e ElevenLabs, separadas da renderização         |
 | `scripts/` e `output/`                | Operação local e resultados das renderizações                                               |
 
-O motor de edição receberá o storyboard validado, os dados do idioma e os assets locais. Uma cena poderá usar componentes reutilizáveis ou código específico. Identificadores estáveis permitirão revisar, renderizar ou substituir uma cena sem regenerar os insumos das demais. Para corrigir duração em um idioma, ajuste sua sincronização e remonte a composição correspondente.
+O motor de edição recebe o storyboard validado, os dados do idioma e os assets locais. Uma cena pode usar elementos declarativos, código React específico ou ambos. Identificadores estáveis permitem revisar, renderizar ou substituir uma cena sem regenerar os insumos das demais. Para corrigir duração em um idioma, ajuste sua sincronização e remonte a composição correspondente.
 
-O [manifesto da marca](../brand/manifest.json) reúne os arquivos oficiais para uso futuro pelo motor e pelas skills. Resolva os caminhos a partir da pasta do manifesto, `brand/`. As variações de logo e banner usam as chaves `pt-BR`, `en-US` e `es`.
+O [manifesto da marca](../brand/manifest.json) reúne os arquivos oficiais usados pelo motor e pelas skills. Resolva os caminhos a partir da pasta do manifesto, `brand/`. As variações de logo e banner usam as chaves `pt-BR`, `en-US` e `es`.
+
+## Entrada do Remotion
+
+`remotion.config.ts` aponta para `src/index.ts`, que registra as composições. `scripts/storyboard/public-media.ts` prepara a pasta pública temporária com as fontes e imagens da marca usadas pelo motor, as amostras do laboratório e os assets declarados nos storyboards. Cada arquivo conserva seu caminho relativo ao projeto, com uma única cópia por caminho. A cópia aceita arquivos regulares nos caminhos declarados e ignora redirecionamentos por links simbólicos ou junções. `staticFile()` fornece os URLs e as composições esperam o carregamento dos TTF locais.
+
+Os schemas em `src/schemas/` validam a estrutura. `src/compositions/storyboard-plan.ts` resolve as referências, valida as marcas locais e calcula as sobreposições. `calculateMetadata` confere a mídia da renderização pedida e entrega dimensões, FPS e duração ao Remotion. A sequência completa valida as emendas entre cenas. A cena isolada mantém as marcas locais, começa no frame zero e pode ser trabalhada enquanto a edição vizinha ainda está em andamento. [Contrato e decisões](storyboard-engine.md) · [Comandos do motor](../README.md#motor-de-edição)
 
 ## Estrutura de um episódio
 
-O exemplo descreve como organizar o primeiro piloto quando sua produção for autorizada.
+A abertura `ep-001` já tem storyboard compartilhado, efeitos locais e timing em `pt-BR`. A estrutura prevista para um episódio com todas as versões segue abaixo.
 
 ```text
 episodes/
@@ -44,6 +50,8 @@ episodes/
 
 Versione fontes, dados, identificadores, caminhos relativos, licenças e assets leves. Para cada insumo pesado necessário, registre a origem, o local de recuperação e o caminho em que ele deve ser restaurado. A pasta ignorada `.local-media/` está disponível para mídia pesada fora dos formatos já cobertos pelo Git. Guarde cópias recuperáveis dos insumos usados na edição e grave as exportações em `output/`.
 
-## Tecnologias previstas
+## Implementado e planejado
 
-Remotion, React e SVG comporão a edição programática. FFmpeg será usado na preparação de mídia e nas exportações que precisarem de conversão. Higgsfield fornecerá imagens e clipes sob demanda. ElevenLabs fornecerá narração. Codex, skills e MCP poderão apoiar etapas específicas. Notion servirá à organização editorial externa, Git e GitHub ao versionamento e DaVinci Resolve a ajustes manuais ocasionais.
+Remotion, React, Zod e SVG gerado em código já compõem a edição local. FFmpeg e FFprobe atendem à preparação de mídia, à análise de referências e à inspeção das exportações. O piloto usa imagens oficiais do pato e atuação provisória em React.
+
+O personagem animável oficial e a expansão da biblioteca pertencem à Etapa 6. A locução humana da abertura, a adaptação do piloto para os outros idiomas e as integrações externas aparecem no roadmap conforme a etapa. [Roadmap](roadmap.md)

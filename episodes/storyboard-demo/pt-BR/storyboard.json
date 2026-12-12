@@ -1,0 +1,95 @@
+{
+  "episodeId": "storyboard-demo",
+  "language": "pt-BR",
+  "fps": 30,
+  "scenes": {
+    "observe": {
+      "narration": "O que mudou? Olhe para os traços.",
+      "texts": {
+        "title": "O que\nmudou?",
+        "aside": "Olhe para os traços."
+      },
+      "timing": {
+        "durationInFrames": 84,
+        "events": {}
+      }
+    },
+    "compare-marks": {
+      "narration": "E lá vem o terceiro traço.",
+      "texts": {
+        "title": "Dois… ou três?",
+        "observation": "Entrou o terceiro traço."
+      },
+      "timing": {
+        "durationInFrames": 105,
+        "events": {
+          "reveal": 42,
+          "camera-settles": 60
+        },
+        "soundEffects": [
+          {
+            "asset": "tap",
+            "at": "reveal",
+            "durationInFrames": 6,
+            "volume": 0.65
+          }
+        ],
+        "camera": {
+          "start": "reveal",
+          "end": "camera-settles",
+          "to": {
+            "x": 0,
+            "y": -8,
+            "scale": 1.055
+          }
+        },
+        "transitionOut": {
+          "kind": "crossfade",
+          "durationInFrames": 10
+        }
+      },
+      "portraitTiming": {
+        "durationInFrames": 114,
+        "events": {
+          "reveal": 50,
+          "camera-settles": 68
+        },
+        "soundEffects": [
+          {
+            "asset": "tap",
+            "at": "reveal",
+            "durationInFrames": 6,
+            "volume": 0.65
+          }
+        ],
+        "camera": {
+          "start": "reveal",
+          "end": "camera-settles",
+          "to": {
+            "x": 0,
+            "y": -8,
+            "scale": 1.055
+          }
+        },
+        "transitionOut": {
+          "kind": "crossfade",
+          "durationInFrames": 10
+        }
+      }
+    },
+    "read-signal": {
+      "narration": "Mais um traço, outra leitura.",
+      "texts": {
+        "title": "Uma pista muda\na leitura.",
+        "explanation": "Os três traços ficaram visíveis."
+      },
+      "timing": {
+        "durationInFrames": 93,
+        "events": {
+          "meter-start": 12,
+          "meter-stop": 38
+        }
+      }
+    }
+  }
+}

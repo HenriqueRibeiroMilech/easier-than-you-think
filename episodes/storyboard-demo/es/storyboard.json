@@ -1,0 +1,95 @@
+{
+  "episodeId": "storyboard-demo",
+  "language": "es",
+  "fps": 30,
+  "scenes": {
+    "observe": {
+      "narration": "¿Qué cambió? Fíjate en las marcas.",
+      "texts": {
+        "title": "¿Qué\ncambió?",
+        "aside": "Fíjate en las marcas."
+      },
+      "timing": {
+        "durationInFrames": 88,
+        "events": {}
+      }
+    },
+    "compare-marks": {
+      "narration": "Ahí aparece la tercera marca.",
+      "texts": {
+        "title": "¿Dos… o tres?",
+        "observation": "Aparece la tercera marca."
+      },
+      "timing": {
+        "durationInFrames": 111,
+        "events": {
+          "reveal": 47,
+          "camera-settles": 65
+        },
+        "soundEffects": [
+          {
+            "asset": "tap",
+            "at": "reveal",
+            "durationInFrames": 6,
+            "volume": 0.65
+          }
+        ],
+        "camera": {
+          "start": "reveal",
+          "end": "camera-settles",
+          "to": {
+            "x": 0,
+            "y": -8,
+            "scale": 1.055
+          }
+        },
+        "transitionOut": {
+          "kind": "crossfade",
+          "durationInFrames": 10
+        }
+      },
+      "portraitTiming": {
+        "durationInFrames": 120,
+        "events": {
+          "reveal": 54,
+          "camera-settles": 72
+        },
+        "soundEffects": [
+          {
+            "asset": "tap",
+            "at": "reveal",
+            "durationInFrames": 6,
+            "volume": 0.65
+          }
+        ],
+        "camera": {
+          "start": "reveal",
+          "end": "camera-settles",
+          "to": {
+            "x": 0,
+            "y": -8,
+            "scale": 1.055
+          }
+        },
+        "transitionOut": {
+          "kind": "crossfade",
+          "durationInFrames": 10
+        }
+      }
+    },
+    "read-signal": {
+      "narration": "Una marca más cambia la lectura.",
+      "texts": {
+        "title": "Una pista cambia\nla lectura.",
+        "explanation": "Las tres marcas se ven."
+      },
+      "timing": {
+        "durationInFrames": 98,
+        "events": {
+          "meter-start": 12,
+          "meter-stop": 38
+        }
+      }
+    }
+  }
+}

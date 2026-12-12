@@ -1,0 +1,27 @@
+{
+  "episodeId": "ep-001",
+  "assets": {
+    "tray-tap": {
+      "kind": "audio",
+      "path": "episodes/ep-001/assets/tray-tap.wav"
+    },
+    "paper-slide": {
+      "kind": "audio",
+      "path": "episodes/ep-001/assets/paper-slide.wav"
+    }
+  },
+  "scenes": [
+    {
+      "id": "ai-print-contradiction",
+      "renderer": "ai-print-contradiction",
+      "background": "#FAF6ED",
+      "visuals": []
+    },
+    {
+      "id": "ai-token-definition",
+      "renderer": "ai-token-definition",
+      "background": "#FAF6ED",
+      "visuals": []
+    }
+  ]
+}

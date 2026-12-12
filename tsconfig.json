@@ -2,12 +2,22 @@
   "compilerOptions": {
     "target": "ES2022",
     "module": "NodeNext",
+    "jsx": "react-jsx",
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
     "strict": true,
     "noEmit": true,
     "allowImportingTsExtensions": true,
     "allowJs": true,
     "checkJs": true,
-    "types": []
+    "types": ["node"]
   },
-  "include": ["eslint.config.mjs", "src", "integrations", "episodes", "scripts"]
+  "include": [
+    "eslint.config.mjs",
+    "remotion.config.ts",
+    "src",
+    "integrations",
+    "episodes",
+    "scripts"
+  ]
 }

@@ -4,6 +4,7 @@ import tseslint from 'typescript-eslint';
 
 export default defineConfig(
   globalIgnores([
+    '.agents/skills/remotion-*/',
     '.local-media/',
     'coverage/',
     'dist/',
